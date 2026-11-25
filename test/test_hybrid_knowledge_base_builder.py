@@ -72,3 +72,45 @@ def test_creates_complete_image_free_hybrid_bundle(tmp_path: Path) -> None:
     assert manifest["merge"]["conflict_policy"] == "curated_wins"
     assert manifest["merge"]["images_included"] is False
     assert manifest["counts"]["dish_count"] == 2
+
+def test_cuisine_ingredient_relations_are_unique(
+    tmp_path: Path,
+) -> None:
+    """Verifies hybrid typicality relations have unique composite keys."""
+    curated = create_bundle(
+        tmp_path / "curated",
+        "curated",
+        "curated tomato",
+    )
+    imported = create_bundle(
+        tmp_path / "world",
+        "world",
+        "imported tomato",
+    )
+    destination = tmp_path / "hybrid"
+
+    HybridKnowledgeBaseBuilder().build(
+        curated,
+        imported,
+        destination,
+        ontology_base_iri="urn:cuisine:hybrid#",
+    )
+
+    path = destination / "cuisine_ingredients.csv"
+
+    with path.open(
+        encoding="utf-8-sig",
+        newline="",
+    ) as source:
+        rows = list(csv.DictReader(source))
+
+    keys = [
+        (
+            row["cuisine_id"],
+            row["ingredient_id"],
+        )
+        for row in rows
+    ]
+
+    assert len(keys) == len(set(keys))
+    assert keys == [("italian", "tomato")]

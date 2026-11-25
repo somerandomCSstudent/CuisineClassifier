@@ -5,7 +5,7 @@
   "source": "curated+world_cuisines",
   "language": "en",
   "ontology_base_iri": "urn:cuisine:hybrid#",
-  "created_at": "2026-11-16T22:18:09.085247+00:00",
+  "created_at": "2026-11-25T15:19:45.385793+00:00",
   "merge": {
     "curated_bundle": "curated",
     "imported_bundle": "world_cuisines",
@@ -16,7 +16,7 @@
     "dish_count": 504,
     "ingredient_count": 13,
     "cuisine_count": 207,
-    "triple_count": 2139
+    "triple_count": 2140
   },
   "files": {
     "ontology": "cuisine.rdf",

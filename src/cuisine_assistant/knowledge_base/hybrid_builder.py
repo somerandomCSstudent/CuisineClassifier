@@ -63,6 +63,33 @@ class HybridKnowledgeBaseBuilder:
             shutil.rmtree(temporary, ignore_errors=True)
             raise
         return destination
+    
+    @staticmethod
+    def _merge_cuisine_ingredient_rows(
+        curated_rows: list[dict[str, str]],
+        imported_rows: list[dict[str, str]],
+    ) -> list[dict[str, str]]:
+        """Merges cuisine-ingredient relations with curated records winning conflicts."""
+        merged: dict[tuple[str, str], dict[str, str]] = {}
+
+        for row in imported_rows:
+            key = (
+                row["cuisine_id"].strip(),
+                row["ingredient_id"].strip(),
+            )
+            merged[key] = row
+
+        for row in curated_rows:
+            key = (
+                row["cuisine_id"].strip(),
+                row["ingredient_id"].strip(),
+            )
+            merged[key] = row
+
+        return [
+            merged[key]
+            for key in sorted(merged)
+        ]
 
     def _merge_csv_files(self, curated, imported, target: Path) -> dict[str, int]:
         counts: dict[str, int] = {}
@@ -76,17 +103,41 @@ class HybridKnowledgeBaseBuilder:
             counts[file_name] = len(merged)
 
         for file_name in self._RELATIONS:
-            curated_rows, curated_fields = self._read_csv(curated.paths.root / file_name)
-            imported_rows, imported_fields = self._read_csv(imported.paths.root / file_name)
-            fields = self._union_fields(curated_fields, imported_fields)
-            merged: list[dict[str, str]] = []
-            seen: set[tuple[str, ...]] = set()
-            for row in (*curated_rows, *imported_rows):
-                signature = tuple((row.get(field) or "").strip() for field in fields)
-                if signature not in seen:
-                    seen.add(signature)
-                    merged.append(row)
-            self._write_csv(target / file_name, fields, merged)
+            curated_rows, curated_fields = self._read_csv(
+                curated.paths.root / file_name
+            )
+            imported_rows, imported_fields = self._read_csv(
+                imported.paths.root / file_name
+            )
+            fields = self._union_fields(
+                curated_fields,
+                imported_fields,
+            )
+
+            if file_name == "cuisine_ingredients.csv":
+                merged = self._merge_cuisine_ingredient_rows(
+                    curated_rows=curated_rows,
+                    imported_rows=imported_rows,
+                )
+            else:
+                merged = []
+                seen: set[tuple[str, ...]] = set()
+
+                for row in (*curated_rows, *imported_rows):
+                    signature = tuple(
+                        (row.get(field) or "").strip()
+                        for field in fields
+                    )
+
+                    if signature not in seen:
+                        seen.add(signature)
+                        merged.append(row)
+
+            self._write_csv(
+                target / file_name,
+                fields,
+                merged,
+            )
         return counts
 
     def _generate_rdf(self, root: Path, base_iri: str) -> int:

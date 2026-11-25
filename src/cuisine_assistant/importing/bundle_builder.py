@@ -10,6 +10,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 from uuid import uuid4
 from xml.etree import ElementTree as ET
+from cuisine_assistant.domain.models import IngredientCategory
+from rdflib import Graph
 
 from cuisine_assistant.importing.models import TextualImportBatch
 
@@ -83,6 +85,7 @@ class ImportedKnowledgeBaseBundleBuilder:
         cuisine_dish_counts: Counter[str] = Counter()
         ingredient_aliases: set[tuple[str, str]] = set()
         cuisine_aliases: set[tuple[str, str]] = set()
+        used_dish_ontology_ids: set[str] = set()
 
         for record in batch.records:
             dish_id = record.external_id
@@ -91,7 +94,12 @@ class ImportedKnowledgeBaseBundleBuilder:
                 if record.cuisines
                 else "uncategorized"
             )
-            ontology_id = self._ontology_id(record.name, "Dish")
+            ontology_id = self._unique_ontology_id(
+                value=record.name,
+                suffix="Dish",
+                stable_identifier=dish_id,
+                used_identifiers=used_dish_ontology_ids,
+            )
             category = record.categories[0] if record.categories else "Dish"
             dishes[dish_id] = {
                 "dish_id": dish_id,
@@ -120,7 +128,7 @@ class ImportedKnowledgeBaseBundleBuilder:
                     {
                         "ingredient_id": ingredient_id,
                         "canonical_name": mention.canonical_text.replace("_", " "),
-                        "ingredient_category": "Ingredient",
+                        "ingredient_category": IngredientCategory.OTHER.value,
                         "description": "",
                         "ontology_id": self._ontology_id(mention.canonical_text),
                     },
@@ -444,12 +452,21 @@ class ImportedKnowledgeBaseBundleBuilder:
                 )
                 triple_count += 1
 
+        ontology_path = root / "cuisine.rdf"
+
         ET.ElementTree(root_element).write(
-            root / "cuisine.rdf",
+            ontology_path,
             encoding="utf-8",
             xml_declaration=True,
         )
-        return triple_count
+
+        generated_graph = Graph()
+        generated_graph.parse(
+            ontology_path,
+            format="xml",
+        )
+
+        return len(generated_graph)
 
     def _write_manifest(
         self,
@@ -548,6 +565,42 @@ class ImportedKnowledgeBaseBundleBuilder:
     def _slugify(value: str) -> str:
         import re
         return re.sub(r"[^a-z0-9]+", "_", value.lower()).strip("_")
+    
+    @staticmethod
+    def _unique_ontology_id(
+        value: str,
+        suffix: str,
+        stable_identifier: str,
+        used_identifiers: set[str],
+    ) -> str:
+        """Returns a stable ontology identifier that is unique in one bundle."""
+        base_identifier = (
+            ImportedKnowledgeBaseBundleBuilder
+            ._ontology_id(value, suffix)
+        )
+
+        if base_identifier not in used_identifiers:
+            used_identifiers.add(base_identifier)
+            return base_identifier
+
+        stable_suffix = (
+            ImportedKnowledgeBaseBundleBuilder
+            ._ontology_id(stable_identifier)
+        )
+        candidate = f"{base_identifier}{stable_suffix}"
+
+        numeric_suffix = 2
+
+        while candidate in used_identifiers:
+            candidate = (
+                f"{base_identifier}"
+                f"{stable_suffix}"
+                f"{numeric_suffix}"
+            )
+            numeric_suffix += 1
+
+        used_identifiers.add(candidate)
+        return candidate
 
     @staticmethod
     def _ontology_id(value: str, suffix: str = "") -> str:
