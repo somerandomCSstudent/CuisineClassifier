@@ -27,6 +27,15 @@ from .ports import (
 from .cuisine_alias_enriching_mapper import (
     CuisineAliasEnrichingRecordMapper,
 )
+from .description_ingredient_extractor import (
+    ImportedIngredientExtractor,
+    RuleBasedDescriptionIngredientExtractor,
+)
+from .description_ingredient_extractor import (
+    ImportedIngredientExtractor,
+    RuleBasedDescriptionIngredientExtractor,
+)
+from .cuisine_aliases import CuisineAliasGenerator
 from .cuisine_aliases import CuisineAliasGenerator
 from .world_cuisines_mapper import WorldCuisinesRecordMapper
 
@@ -55,4 +64,8 @@ __all__ = [
     "CuisineAliasGenerator",
     "CuisineAliasEnrichingRecordMapper",
     "CuisineAliasGenerator",
+    "CuisineAliasEnrichingRecordMapper",
+    "CuisineAliasGenerator",
+    "ImportedIngredientExtractor",
+    "RuleBasedDescriptionIngredientExtractor",
 ]

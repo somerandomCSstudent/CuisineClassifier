@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from cuisine_assistant.importing import (
     ImportSourceType,
+    RuleBasedDescriptionIngredientExtractor,
     TextualImportOptions,
     TextualImportSource,
     WorldCuisinesRecordMapper,
@@ -27,8 +28,15 @@ def rawon_record() -> dict:
         "coarse_categories": ["soup"],
         "fine_categories": ["beef soup"],
         "cuisines": ["Indonesian"],
-        "associated_cuisines": ["Indonesian", "Singaporean"],
-        "area": ["Surabaya", "Malang", "East Java"],
+        "associated_cuisines": [
+            "Indonesian",
+            "Singaporean",
+        ],
+        "area": [
+            "Surabaya",
+            "Malang",
+            "East Java",
+        ],
         "countries": ["Indonesia"],
         "region1": "South Eastern Asia",
         "region2": "nan",
@@ -36,16 +44,19 @@ def rawon_record() -> dict:
         "region4": None,
         "region5": None,
         "text_description": (
-            "The soup is composed of garlic, shallots, ginger and turmeric."
+            "The soup is composed of garlic, shallots, "
+            "ginger and turmeric."
         ),
         "image1": {"bytes": "must be ignored"},
-        "image1_url": "https://example.invalid/rawon.jpg",
+        "image1_url": (
+            "https://example.invalid/rawon.jpg"
+        ),
         "image1_license": "CC BY-SA 4.0",
     }
 
 
 def test_maps_world_cuisines_schema_to_normalized_record() -> None:
-    """Verifies names, aliases, categories, cuisines, places, and source metadata."""
+    """Verifies names, aliases, categories, cuisines, places, and metadata."""
     mapped = WorldCuisinesRecordMapper().map_record(
         rawon_record(),
         source(),
@@ -56,27 +67,122 @@ def test_maps_world_cuisines_schema_to_normalized_record() -> None:
     assert mapped.external_id == "rawon__indonesian"
     assert mapped.name == "Rawon"
     assert mapped.aliases == ("ꦫꦮꦺꦴꦤ꧀",)
-    assert mapped.categories == ("soup", "beef soup")
-    assert tuple(item.cuisine_id for item in mapped.cuisines) == (
+    assert mapped.categories == (
+        "soup",
+        "beef soup",
+    )
+    assert tuple(
+        item.cuisine_id
+        for item in mapped.cuisines
+    ) == (
         "indonesian",
         "singaporean",
     )
-    assert mapped.cuisines[0].ontology_id == "IndonesianCuisine"
-    assert mapped.cuisines[0].origin_place_id == "indonesia"
-    assert any(item.place_id == "indonesia" for item in mapped.places)
-    assert any(item.place_id == "south_eastern_asia" for item in mapped.places)
+    assert (
+        mapped.cuisines[0].ontology_id
+        == "IndonesianCuisine"
+    )
+    assert (
+        mapped.cuisines[0].origin_place_id
+        == "indonesia"
+    )
+    assert any(
+        item.place_id == "indonesia"
+        for item in mapped.places
+    )
+    assert any(
+        item.place_id
+        == "south_eastern_asia"
+        for item in mapped.places
+    )
     assert mapped.source_url == (
-        "https://huggingface.co/datasets/worldcuisines/food-kb"
+        "https://huggingface.co/datasets/"
+        "worldcuisines/food-kb"
     )
     assert mapped.source_license == "CC BY-SA 4.0"
+
+
+def test_extracts_import_specific_ingredients_from_description() -> None:
+    """Verifies new external ingredients are retained as normalized mentions."""
+    mapped = WorldCuisinesRecordMapper(
+        imported_ingredient_extractor=(
+            RuleBasedDescriptionIngredientExtractor()
+        )
+    ).map_record(
+        rawon_record(),
+        source(),
+        TextualImportOptions(maximum_records=500),
+    )
+
+    assert mapped is not None
+    assert tuple(
+        mention.canonical_text
+        for mention in mapped.ingredients
+    ) == (
+        "garlic",
+        "shallots",
+        "ginger",
+        "turmeric",
+    )
+
+
+def test_extracts_fish_and_multiword_starch_from_description() -> None:
+    """Verifies phrases missing from the curated catalog survive import mapping."""
+    record = rawon_record()
+    record["name"] = "Test fish dish"
+    record["text_description"] = (
+        "The dish is made with potato starch, "
+        "corn starch and fish."
+    )
+    mapped = WorldCuisinesRecordMapper(
+        imported_ingredient_extractor=(
+            RuleBasedDescriptionIngredientExtractor()
+        )
+    ).map_record(
+        record,
+        source(),
+        TextualImportOptions(maximum_records=500),
+    )
+
+    assert mapped is not None
+    assert tuple(
+        mention.canonical_text
+        for mention in mapped.ingredients
+    ) == (
+        "potato_starch",
+        "corn_starch",
+        "fish",
+    )
+
+
+def test_respects_disabled_description_extraction() -> None:
+    """Verifies import options can disable both ingredient extraction paths."""
+    mapped = WorldCuisinesRecordMapper(
+        imported_ingredient_extractor=(
+            RuleBasedDescriptionIngredientExtractor()
+        )
+    ).map_record(
+        rawon_record(),
+        source(),
+        TextualImportOptions(
+            maximum_records=500,
+            extract_ingredients_from_description=False,
+        ),
+    )
+
+    assert mapped is not None
+    assert mapped.ingredients == ()
 
 
 def test_ignores_all_image_columns_even_when_mapper_is_used_directly() -> None:
     """Verifies image fields cannot leak into the normalized record."""
     record = rawon_record()
-    record["image8_url"] = "https://example.invalid/other.png"
-    record["thumbnail"] = "https://example.invalid/thumb.webp"
-
+    record["image8_url"] = (
+        "https://example.invalid/other.png"
+    )
+    record["thumbnail"] = (
+        "https://example.invalid/thumb.webp"
+    )
     mapped = WorldCuisinesRecordMapper().map_record(
         record,
         source(),
@@ -84,7 +190,9 @@ def test_ignores_all_image_columns_even_when_mapper_is_used_directly() -> None:
     )
 
     assert mapped is not None
-    assert mapped.source_url.endswith("worldcuisines/food-kb")
+    assert mapped.source_url.endswith(
+        "worldcuisines/food-kb"
+    )
     assert ".jpg" not in str(mapped)
     assert ".png" not in str(mapped)
     assert ".webp" not in str(mapped)
@@ -123,7 +231,6 @@ def test_handles_no_alias_marker_and_nan_regions() -> None:
     record = rawon_record()
     record["alias"] = [{"no_alias": True}]
     record["region1"] = "nan"
-
     mapped = WorldCuisinesRecordMapper().map_record(
         record,
         source(),
@@ -132,4 +239,7 @@ def test_handles_no_alias_marker_and_nan_regions() -> None:
 
     assert mapped is not None
     assert mapped.aliases == ()
-    assert all(item.name.lower() != "nan" for item in mapped.places)
+    assert all(
+        item.name.lower() != "nan"
+        for item in mapped.places
+    )
