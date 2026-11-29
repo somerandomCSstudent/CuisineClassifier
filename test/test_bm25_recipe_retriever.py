@@ -11,7 +11,7 @@ from cuisine_assistant.retrieval import (
 
 
 class InMemoryRecipeDocumentRepository(RecipeDocumentRepository):
-    """Provides deterministic recipe documents for BM25 retriever tests."""
+    """Provides deterministic recipe documents for BM25 retriever tests"""
 
     def __init__(self) -> None:
         self._documents = (
@@ -58,7 +58,7 @@ class InMemoryRecipeDocumentRepository(RecipeDocumentRepository):
 
 
 def create_retriever(**kwargs) -> Bm25RecipeRetriever:
-    """Creates the BM25 retriever with a deterministic document collection."""
+    """Creates the BM25 retriever with a deterministic document collection"""
     return Bm25RecipeRetriever(
         InMemoryRecipeDocumentRepository(),
         **kwargs,
@@ -66,7 +66,7 @@ def create_retriever(**kwargs) -> Bm25RecipeRetriever:
 
 
 def test_ranks_most_relevant_recipe_first() -> None:
-    """Verifies rare matching terms and title matches influence ranking."""
+    """Verifies rare matching terms and title matches influence ranking"""
     result = create_retriever().search(
         RecipeSearchQuery("chicken paprika sour cream", maximum_results=3)
     )
@@ -82,7 +82,7 @@ def test_ranks_most_relevant_recipe_first() -> None:
 
 
 def test_applies_cuisine_filter() -> None:
-    """Verifies explicit cuisine constraints exclude other cuisines."""
+    """Verifies explicit cuisine constraints exclude other cuisines"""
     result = create_retriever().search(
         RecipeSearchQuery(
             "chicken",
@@ -96,7 +96,7 @@ def test_applies_cuisine_filter() -> None:
 
 
 def test_boosts_required_ingredient_coverage() -> None:
-    """Verifies semantic ingredient evidence is included in final ranking."""
+    """Verifies semantic ingredient evidence is included in final ranking"""
     result = create_retriever().search(
         RecipeSearchQuery(
             "chicken recipe",
@@ -114,7 +114,7 @@ def test_boosts_required_ingredient_coverage() -> None:
 
 
 def test_returns_only_requested_number_of_hits() -> None:
-    """Verifies the retriever respects the query's top-k limit."""
+    """Verifies the retriever respects the query's top-k limit"""
     result = create_retriever().search(
         RecipeSearchQuery("chicken", maximum_results=1)
     )
@@ -124,7 +124,7 @@ def test_returns_only_requested_number_of_hits() -> None:
 
 
 def test_returns_empty_result_for_unknown_terms() -> None:
-    """Verifies unrelated queries do not produce zero-score documents."""
+    """Verifies unrelated queries do not produce zero-score documents"""
     result = create_retriever().search(
         RecipeSearchQuery("sushi seaweed wasabi")
     )
@@ -133,7 +133,7 @@ def test_returns_empty_result_for_unknown_terms() -> None:
 
 
 def test_tie_breaking_is_deterministic_by_recipe_id() -> None:
-    """Verifies equal-score documents are ordered by stable recipe ID."""
+    """Verifies equal-score documents are ordered by stable recipe ID"""
     first = RecipeDocument(
         "r2", "dish_two", "Same", "shared token", "", "", None, "manual"
     )
@@ -142,7 +142,7 @@ def test_tie_breaking_is_deterministic_by_recipe_id() -> None:
     )
 
     class EqualScoreRepository(RecipeDocumentRepository):
-        """Provides equal-score documents in reverse identifier order."""
+        """Provides equal-score documents in reverse identifier order"""
 
         def get_by_id(self, recipe_id: str):
             return next(
@@ -161,10 +161,37 @@ def test_tie_breaking_is_deterministic_by_recipe_id() -> None:
 
 
 def test_rejects_invalid_bm25_configuration() -> None:
-    """Verifies BM25 and boost parameters stay within valid ranges."""
+    """Verifies BM25 and boost parameters stay within valid ranges"""
     with pytest.raises(ValueError, match="k1"):
         create_retriever(k1=0)
     with pytest.raises(ValueError, match="b"):
         create_retriever(b=1.5)
     with pytest.raises(ValueError, match="title_weight"):
         create_retriever(title_weight=-0.1)
+        
+def test_tokenizer_ignores_common_query_stop_words() -> None:
+    """Verifies generic English query words are excluded from retrieval."""
+    tokens = Bm25RecipeRetriever._tokenize(
+        "find a dish with chicken and paprika"
+    )
+
+    assert tokens == (
+        "chicken",
+        "paprika",
+    )
+    
+def test_search_evidence_excludes_common_query_stop_words() -> None:
+    """Verifies stop words do not appear in BM25 match evidence."""
+    result = create_retriever().search(
+        RecipeSearchQuery(
+            "find a dish with chicken and paprika",
+            maximum_results=3,
+        )
+    )
+
+    assert result.best_hit is not None
+    assert result.best_hit.document.recipe_id == "r1"
+    assert result.best_hit.evidence.matched_terms == (
+        "chicken",
+        "paprika",
+    )

@@ -1,0 +1,578 @@
+﻿Folder PATH listing
+Volume serial number is 2435-37F8
+C:.
+|   export_project_for_review.ps1
+|   pyproject.toml
+|   README.md
+|   
++---.pytest_cache
+|   |   .gitignore
+|   |   CACHEDIR.TAG
+|   |   README.md
+|   |   
+|   \---v
+|       \---cache
+|               lastfailed
+|               nodeids
+|               
++---copilot_review
+|       01_project_tree.txt
+|       
++---data
+|   +---evaluation
+|   |       cuisine_classification_examples.json
+|   |       dish_recommendation_examples.json
+|   |       grounded_qa_examples.json
+|   |       ingredient_extraction_examples.json
+|   |       recipe_retrieval_examples.json
+|   |       
+|   +---indices
+|   +---processed
+|   |       cuisines.csv
+|   |       cuisine_aliases.csv
+|   |       cuisine_ingredients.csv
+|   |       dishes.csv
+|   |       dish_ingredients.csv
+|   |       ingredients.csv
+|   |       ingredient_aliases.csv
+|   |       recipes.csv
+|   |       search_index.csv
+|   |       
+|   \---recipe_data_model_package
+|           cuisines.csv
+|           cuisine_ingredients.csv
+|           dishes.csv
+|           dish_ingredients.csv
+|           extracted_ingredients.csv
+|           ingredients.csv
+|           ingredient_aliases.csv
+|           places.csv
+|           README_data_model.md
+|           recipes.csv
+|           recipe_data_model.xlsx
+|           search_index.csv
+|           vector_index.csv
+|           
++---knowledge_bases
+|   +---curated
+|   |       cuisine.rdf
+|   |       cuisines.csv
+|   |       cuisine_aliases.csv
+|   |       cuisine_ingredients.csv
+|   |       dishes.csv
+|   |       dish_ingredients.csv
+|   |       ingredients.csv
+|   |       ingredient_aliases.csv
+|   |       knowledge_base.json
+|   |       recipes.csv
+|   |       search_index.csv
+|   |       
+|   +---curated.backup-1219a49458d641a8b87a2d0f3954cd66
+|   +---curated.backup-cae058d2280f4758b00ad0ae581b5b61
+|   +---hybrid
+|   |       cuisine.rdf
+|   |       cuisines.csv
+|   |       cuisine_aliases.csv
+|   |       cuisine_ingredients.csv
+|   |       dishes.csv
+|   |       dish_ingredients.csv
+|   |       ingredients.csv
+|   |       ingredient_aliases.csv
+|   |       knowledge_base.json
+|   |       recipes.csv
+|   |       search_index.csv
+|   |       
+|   +---hybrid.backup-1cb177bb42704f0583fd4e1f363633e8
+|   +---hybrid.backup-229f5dba288a4c27becfbd811b5e7160
+|   +---hybrid.backup-b23183ec99cb4546a4e1bde95650f38b
+|   +---hybrid.backup-c3ac9a2c5f8841048db70988eab96fe2
+|   +---world_cuisines
+|   |       cuisine.rdf
+|   |       cuisines.csv
+|   |       cuisine_aliases.csv
+|   |       cuisine_ingredients.csv
+|   |       dishes.csv
+|   |       dish_ingredients.csv
+|   |       ingredients.csv
+|   |       ingredient_aliases.csv
+|   |       knowledge_base.json
+|   |       recipes.csv
+|   |       search_index.csv
+|   |       
+|   +---world_cuisines.backup-181b19f7359b44e8a031e104dac1286f
+|   +---world_cuisines.backup-7da25f9ccb444a898c59996650490d03
+|   +---world_cuisines.backup-b36aae7a7f3d4d659e85fb00284d55ce
+|   \---world_cuisines.backup-cec404ee0ee04a68a3a9a0ef1ad4995c
++---ontology
+|       cuisine.rdf
+|       
++---scripts
+|   |   build_hybrid_knowledge_base.py
+|   |   build_world_cuisines_bundle.py
+|   |   evaluate_cuisine_classifier.py
+|   |   evaluate_dish_recommender.py
+|   |   evaluate_grounded_qa.py
+|   |   evaluate_recipe_retrieval.py
+|   |   evaluation_runtime.py
+|   |   package_curated_knowledge_base.py
+|   |   synchronize_curated_ontology.py
+|   |   validate_knowledge_base.py
+|   |   
+|   \---__pycache__
+|           build_hybrid_knowledge_base.cpython-312.pyc
+|           build_world_cuisines_bundle.cpython-312.pyc
+|           evaluate_cuisine_classifier.cpython-312.pyc
+|           evaluate_dish_recommender.cpython-312.pyc
+|           evaluate_grounded_qa.cpython-312.pyc
+|           evaluate_recipe_retrieval.cpython-312.pyc
+|           evaluation_runtime.cpython-312.pyc
+|           package_curated_knowledge_base.cpython-312.pyc
+|           synchronize_curated_ontology.cpython-312.pyc
+|           validate_knowledge_base.cpython-312.pyc
+|           
++---src
+|   +---cuisine_assistant
+|   |   |   bootstrap.py
+|   |   |   main.py
+|   |   |   qa_bootstrap.py
+|   |   |   retrieval_factory.py
+|   |   |   retrieval_strategy.py
+|   |   |   __init__.py
+|   |   |   
+|   |   +---application
+|   |   |   |   ask_cuisine_question.py
+|   |   |   |   classify_recipe.py
+|   |   |   |   extract_ingredients.py
+|   |   |   |   link_ingredients.py
+|   |   |   |   recommend_dishes.py
+|   |   |   |   resolve_knowledge_base.py
+|   |   |   |   search_recipes.py
+|   |   |   |   select_knowledge_base.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           ask_cuisine_question.cpython-312.pyc
+|   |   |           classify_recipe.cpython-312.pyc
+|   |   |           extract_ingredients.cpython-312.pyc
+|   |   |           link_ingredients.cpython-312.pyc
+|   |   |           recommend_dishes.cpython-312.pyc
+|   |   |           resolve_knowledge_base.cpython-312.pyc
+|   |   |           search_recipes.cpython-312.pyc
+|   |   |           select_knowledge_base.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---catalog
+|   |   |   |   csv_cuisine_catalog.py
+|   |   |   |   csv_cuisine_preference_catalog.py
+|   |   |   |   csv_cuisine_typicality_repository.py
+|   |   |   |   csv_dish_catalog.py
+|   |   |   |   csv_ingredient_catalog.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           csv_cuisine_catalog.cpython-312.pyc
+|   |   |           csv_cuisine_preference_catalog.cpython-312.pyc
+|   |   |           csv_cuisine_typicality_repository.cpython-312.pyc
+|   |   |           csv_dish_catalog.cpython-312.pyc
+|   |   |           csv_ingredient_catalog.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---classification
+|   |   |   |   typicality_classifier.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           typicality_classifier.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---cli
+|   |   |   |   classification_result_formatter.py
+|   |   |   |   console.py
+|   |   |   |   grounded_answer_formatter.py
+|   |   |   |   knowledge_base_selector.py
+|   |   |   |   link_result_formatter.py
+|   |   |   |   recipe_search_result_formatter.py
+|   |   |   |   recommendation_result_formatter.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           classification_result_formatter.cpython-312.pyc
+|   |   |           console.cpython-312.pyc
+|   |   |           grounded_answer_formatter.cpython-312.pyc
+|   |   |           knowledge_base_selector.cpython-312.pyc
+|   |   |           link_result_formatter.cpython-312.pyc
+|   |   |           recipe_search_result_formatter.cpython-312.pyc
+|   |   |           recommendation_result_formatter.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---domain
+|   |   |   |   models.py
+|   |   |   |   ports.py
+|   |   |   |   recommendation_models.py
+|   |   |   |   recommendation_ports.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           models.cpython-312.pyc
+|   |   |           ports.cpython-312.pyc
+|   |   |           recommendation_models.cpython-312.pyc
+|   |   |           recommendation_ports.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---evaluation
+|   |   |   |   cuisine_classification.py
+|   |   |   |   dataset.py
+|   |   |   |   dish_recommendation.py
+|   |   |   |   evaluate_extractor.py
+|   |   |   |   grounded_qa.py
+|   |   |   |   grounded_qa_dataset.py
+|   |   |   |   grounded_qa_report.py
+|   |   |   |   metrics.py
+|   |   |   |   recipe_retrieval.py
+|   |   |   |   recipe_retrieval_dataset.py
+|   |   |   |   recipe_retrieval_report.py
+|   |   |   |   recommendation_dataset.py
+|   |   |   |   recommendation_report.py
+|   |   |   |   report.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           cuisine_classification.cpython-312.pyc
+|   |   |           dataset.cpython-312.pyc
+|   |   |           dish_recommendation.cpython-312.pyc
+|   |   |           evaluate_extractor.cpython-312.pyc
+|   |   |           grounded_qa.cpython-312.pyc
+|   |   |           grounded_qa_dataset.cpython-312.pyc
+|   |   |           grounded_qa_report.cpython-312.pyc
+|   |   |           metrics.cpython-312.pyc
+|   |   |           recipe_retrieval.cpython-312.pyc
+|   |   |           recipe_retrieval_dataset.cpython-312.pyc
+|   |   |           recipe_retrieval_report.cpython-312.pyc
+|   |   |           recommendation_dataset.cpython-312.pyc
+|   |   |           recommendation_report.cpython-312.pyc
+|   |   |           report.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---importing
+|   |   |   |   bundle_builder.py
+|   |   |   |   default_importer.py
+|   |   |   |   hugging_face_source.py
+|   |   |   |   models.py
+|   |   |   |   ports.py
+|   |   |   |   world_cuisines_mapper.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           bundle_builder.cpython-312.pyc
+|   |   |           default_importer.cpython-312.pyc
+|   |   |           hugging_face_source.cpython-312.pyc
+|   |   |           models.cpython-312.pyc
+|   |   |           ports.cpython-312.pyc
+|   |   |           world_cuisines_mapper.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---knowledge_base
+|   |   |   |   consistency_validator.py
+|   |   |   |   file_registry.py
+|   |   |   |   file_validator.py
+|   |   |   |   hybrid_builder.py
+|   |   |   |   manifest_loader.py
+|   |   |   |   models.py
+|   |   |   |   ports.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           consistency_validator.cpython-312.pyc
+|   |   |           file_registry.cpython-312.pyc
+|   |   |           file_validator.cpython-312.pyc
+|   |   |           hybrid_builder.cpython-312.pyc
+|   |   |           manifest_loader.cpython-312.pyc
+|   |   |           models.cpython-312.pyc
+|   |   |           ports.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---knowledge_graph
+|   |   |   |   rdflib_repository.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           rdflib_repository.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---linking
+|   |   |   |   ingredient_entity_linker.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           ingredient_entity_linker.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---nlp
+|   |   |   |   alias_extractor.py
+|   |   |   |   composite_extractor.py
+|   |   |   |   ingredient_line_parser.py
+|   |   |   |   lexical_cuisine_preference_extractor.py
+|   |   |   |   normalizer.py
+|   |   |   |   spacy_extractor.py
+|   |   |   |   structured_extractor.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           alias_extractor.cpython-312.pyc
+|   |   |           composite_extractor.cpython-312.pyc
+|   |   |           ingredient_line_parser.cpython-312.pyc
+|   |   |           lexical_cuisine_preference_extractor.cpython-312.pyc
+|   |   |           normalizer.cpython-312.pyc
+|   |   |           spacy_extractor.cpython-312.pyc
+|   |   |           structured_extractor.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---rag
+|   |   |   |   answer_models.py
+|   |   |   |   answer_ports.py
+|   |   |   |   context_builder.py
+|   |   |   |   models.py
+|   |   |   |   ports.py
+|   |   |   |   rdflib_fact_provider.py
+|   |   |   |   template_answer_generator.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           answer_models.cpython-312.pyc
+|   |   |           answer_ports.cpython-312.pyc
+|   |   |           context_builder.cpython-312.pyc
+|   |   |           models.cpython-312.pyc
+|   |   |           ports.cpython-312.pyc
+|   |   |           rdflib_fact_provider.cpython-312.pyc
+|   |   |           template_answer_generator.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---recommendation
+|   |   |   |   knowledge_based_recommender.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           knowledge_based_recommender.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---retrieval
+|   |   |   |   bm25_retriever.py
+|   |   |   |   csv_repository.py
+|   |   |   |   embedding_retriever.py
+|   |   |   |   hybrid_retriever.py
+|   |   |   |   models.py
+|   |   |   |   ports.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           bm25_retriever.cpython-312.pyc
+|   |   |           csv_repository.cpython-312.pyc
+|   |   |           embedding_retriever.cpython-312.pyc
+|   |   |           hybrid_retriever.cpython-312.pyc
+|   |   |           models.cpython-312.pyc
+|   |   |           ports.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   +---search
+|   |   |   |   lexical_search.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           lexical_search.cpython-312.pyc
+|   |   |           __init__.cpython-312.pyc
+|   |   |           
+|   |   \---__pycache__
+|   |           bootstrap.cpython-312.pyc
+|   |           main.cpython-312.pyc
+|   |           qa_bootstrap.cpython-312.pyc
+|   |           retrieval_factory.cpython-312.pyc
+|   |           retrieval_strategy.cpython-312.pyc
+|   |           __init__.cpython-312.pyc
+|   |           
+|   \---cuisine_assistant.egg-info
+|           dependency_links.txt
+|           PKG-INFO
+|           requires.txt
+|           SOURCES.txt
+|           top_level.txt
+|           
+\---test
+    |   test_ask_cuisine_question.py
+    |   test_baseline.py
+    |   test_bm25_recipe_retriever.py
+    |   test_build_world_cuisines_bundle_script.py
+    |   test_bundle_based_bootstrap.py
+    |   test_classification_dataset_loader.py
+    |   test_classification_result_formatter.py
+    |   test_classify_recipe.py
+    |   test_csv_cuisine_catalog.py
+    |   test_csv_cuisine_preference_catalog.py
+    |   test_csv_cuisine_typicality_repository.py
+    |   test_csv_dish_catalog.py
+    |   test_csv_ingredient_catalog.py
+    |   test_csv_recipe_document_repository.py
+    |   test_cuisine_classification_evaluation.py
+    |   test_cuisine_domain_models.py
+    |   test_default_textual_knowledge_importer.py
+    |   test_dish_recommendation_evaluation.py
+    |   test_domain_models.py
+    |   test_embedding_recipe_retriever.py
+    |   test_file_knowledge_base_registry.py
+    |   test_grounded_answer_formatter.py
+    |   test_grounded_answer_models.py
+    |   test_grounded_qa_dataset_loader.py
+    |   test_grounded_qa_evaluation.py
+    |   test_hugging_face_retry.py
+    |   test_hugging_face_textual_record_source.py
+    |   test_hybrid_knowledge_base_builder.py
+    |   test_hybrid_recipe_retriever.py
+    |   test_imported_knowledge_base_bundle_builder.py
+    |   test_ingredient_catalog_port.py
+    |   test_ingredient_entity_linker.py
+    |   test_ingredient_extraction.py
+    |   test_knowledge_based_dish_recommender.py
+    |   test_knowledge_base_bundle.py
+    |   test_knowledge_base_consistency_validator.py
+    |   test_knowledge_base_manifest_loader.py
+    |   test_knowledge_base_selector.py
+    |   test_knowledge_graph_repository_port.py
+    |   test_lexical_cuisine_preference_extractor.py
+    |   test_link_ingredients.py
+    |   test_link_result_formatter.py
+    |   test_package_curated_knowledge_base.py
+    |   test_question_answer_bootstrap.py
+    |   test_question_answer_cli.py
+    |   test_rag_context_builder.py
+    |   test_rdflib_rag_fact_provider.py
+    |   test_rdflib_repository.py
+    |   test_real_project_integration.py
+    |   test_real_recommendation_integration.py
+    |   test_recipe_retrieval_dataset_loader.py
+    |   test_recipe_retrieval_domain.py
+    |   test_recipe_retrieval_evaluation.py
+    |   test_recipe_retriever_factory.py
+    |   test_recipe_search_bootstrap.py
+    |   test_recipe_search_result_formatter.py
+    |   test_recommendation_dataset_loader.py
+    |   test_recommendation_domain_models.py
+    |   test_recommendation_ports.py
+    |   test_recommendation_result_formatter.py
+    |   test_recommend_dishes.py
+    |   test_resolve_knowledge_base.py
+    |   test_search_recipes.py
+    |   test_select_knowledge_base.py
+    |   test_template_grounded_answer_generator.py
+    |   test_textual_import_models.py
+    |   test_typicality_cuisine_classifier.py
+    |   test_world_cuisines_record_mapper.py
+    |   __init__.py
+    |   
+    \---__pycache__
+            test_ask_cuisine_question.cpython-312-pytest-9.1.1.pyc
+            test_ask_cuisine_question.cpython-312-pytest-9.2.0.pyc
+            test_baseline.cpython-312-pytest-9.2.0.pyc
+            test_bm25_recipe_retriever.cpython-312-pytest-9.1.1.pyc
+            test_bm25_recipe_retriever.cpython-312-pytest-9.2.0.pyc
+            test_bm25_recipe_retriever.cpython-312.pyc
+            test_bootstrap.cpython-312-pytest-9.2.0.pyc
+            test_build_world_cuisines_bundle_script.cpython-312-pytest-9.2.0.pyc
+            test_bundle_based_bootstrap.cpython-312-pytest-9.2.0.pyc
+            test_classification_dataset_loader.cpython-312-pytest-9.1.1.pyc
+            test_classification_dataset_loader.cpython-312-pytest-9.2.0.pyc
+            test_classification_result_formatter.cpython-312-pytest-9.2.0.pyc
+            test_classify_recipe.cpython-312-pytest-9.2.0.pyc
+            test_csv_cuisine_catalog.cpython-312-pytest-9.1.1.pyc
+            test_csv_cuisine_catalog.cpython-312-pytest-9.2.0.pyc
+            test_csv_cuisine_preference_catalog.cpython-312-pytest-9.2.0.pyc
+            test_csv_cuisine_typicality_repository.cpython-312-pytest-9.1.1.pyc
+            test_csv_cuisine_typicality_repository.cpython-312-pytest-9.2.0.pyc
+            test_csv_dish_catalog.cpython-312-pytest-9.2.0.pyc
+            test_csv_ingredient_catalog.cpython-312-pytest-9.1.1.pyc
+            test_csv_ingredient_catalog.cpython-312-pytest-9.2.0.pyc
+            test_csv_recipe_document_repository.cpython-312-pytest-9.1.1.pyc
+            test_csv_recipe_document_repository.cpython-312-pytest-9.2.0.pyc
+            test_cuisine_classification_evaluation.cpython-312-pytest-9.1.1.pyc
+            test_cuisine_classification_evaluation.cpython-312-pytest-9.2.0.pyc
+            test_cuisine_domain_models.cpython-312-pytest-9.1.1.pyc
+            test_cuisine_domain_models.cpython-312-pytest-9.2.0.pyc
+            test_default_textual_knowledge_importer.cpython-312-pytest-9.1.1.pyc
+            test_default_textual_knowledge_importer.cpython-312-pytest-9.2.0.pyc
+            test_dish_recommendation_evaluation.cpython-312-pytest-9.2.0.pyc
+            test_domain_models.cpython-312-pytest-9.1.1.pyc
+            test_domain_models.cpython-312-pytest-9.2.0.pyc
+            test_embedding_recipe_retriever.cpython-312-pytest-9.1.1.pyc
+            test_embedding_recipe_retriever.cpython-312-pytest-9.2.0.pyc
+            test_file_knowledge_base_registry.cpython-312-pytest-9.1.1.pyc
+            test_file_knowledge_base_registry.cpython-312-pytest-9.2.0.pyc
+            test_grounded_answer_formatter.cpython-312-pytest-9.2.0.pyc
+            test_grounded_answer_models.cpython-312-pytest-9.1.1.pyc
+            test_grounded_answer_models.cpython-312-pytest-9.2.0.pyc
+            test_grounded_qa_dataset_loader.cpython-312-pytest-9.2.0.pyc
+            test_grounded_qa_evaluation.cpython-312-pytest-9.2.0.pyc
+            test_hugging_face_retry.cpython-312-pytest-9.1.1.pyc
+            test_hugging_face_retry.cpython-312-pytest-9.2.0.pyc
+            test_hugging_face_textual_record_source.cpython-312-pytest-9.1.1.pyc
+            test_hugging_face_textual_record_source.cpython-312-pytest-9.2.0.pyc
+            test_hybrid_knowledge_base_builder.cpython-312-pytest-9.2.0.pyc
+            test_hybrid_knowledge_base_builder.cpython-312.pyc
+            test_hybrid_recipe_retriever.cpython-312-pytest-9.1.1.pyc
+            test_hybrid_recipe_retriever.cpython-312-pytest-9.2.0.pyc
+            test_imported_knowledge_base_bundle_builder.cpython-312-pytest-9.1.1.pyc
+            test_imported_knowledge_base_bundle_builder.cpython-312-pytest-9.2.0.pyc
+            test_ingredient_catalog_port.cpython-312-pytest-9.1.1.pyc
+            test_ingredient_catalog_port.cpython-312-pytest-9.2.0.pyc
+            test_ingredient_entity_linker.cpython-312-pytest-9.1.1.pyc
+            test_ingredient_entity_linker.cpython-312-pytest-9.2.0.pyc
+            test_ingredient_extraction.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_based_dish_recommender.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_base_bundle.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_base_consistency_validator.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_base_manifest_loader.cpython-312-pytest-9.1.1.pyc
+            test_knowledge_base_manifest_loader.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_base_selector.cpython-312-pytest-9.2.0.pyc
+            test_knowledge_graph_repository_port.cpython-312-pytest-9.1.1.pyc
+            test_knowledge_graph_repository_port.cpython-312-pytest-9.2.0.pyc
+            test_lexical_cuisine_preference_extractor.cpython-312-pytest-9.2.0.pyc
+            test_link_ingredients.cpython-312-pytest-9.1.1.pyc
+            test_link_ingredients.cpython-312-pytest-9.2.0.pyc
+            test_link_result_formatter.cpython-312-pytest-9.2.0.pyc
+            test_package_curated_knowledge_base.cpython-312-pytest-9.1.1.pyc
+            test_package_curated_knowledge_base.cpython-312-pytest-9.2.0.pyc
+            test_part3_remaining.cpython-312-pytest-9.1.1.pyc
+            test_question_answer_bootstrap.cpython-312-pytest-9.2.0.pyc
+            test_question_answer_cli.cpython-312-pytest-9.2.0.pyc
+            test_rag_context_builder.cpython-312-pytest-9.1.1.pyc
+            test_rag_context_builder.cpython-312-pytest-9.2.0.pyc
+            test_rdflib_rag_fact_provider.cpython-312-pytest-9.1.1.pyc
+            test_rdflib_rag_fact_provider.cpython-312-pytest-9.2.0.pyc
+            test_rdflib_repository.cpython-312-pytest-9.2.0.pyc
+            test_real_project_integration.cpython-312-pytest-9.2.0.pyc
+            test_real_recommendation_integration.cpython-312-pytest-9.2.0.pyc
+            test_recipe_retrieval_dataset_loader.cpython-312-pytest-9.2.0.pyc
+            test_recipe_retrieval_domain.cpython-312-pytest-9.1.1.pyc
+            test_recipe_retrieval_domain.cpython-312-pytest-9.2.0.pyc
+            test_recipe_retrieval_evaluation.cpython-312-pytest-9.2.0.pyc
+            test_recipe_retriever_factory.cpython-312-pytest-9.2.0.pyc
+            test_recipe_search_bootstrap.cpython-312-pytest-9.2.0.pyc
+            test_recipe_search_result_formatter.cpython-312-pytest-9.2.0.pyc
+            test_recommendation_bootstrap.cpython-312-pytest-9.2.0.pyc
+            test_recommendation_dataset_loader.cpython-312-pytest-9.2.0.pyc
+            test_recommendation_domain_models.cpython-312-pytest-9.2.0.pyc
+            test_recommendation_ports.cpython-312-pytest-9.2.0.pyc
+            test_recommendation_result_formatter.cpython-312-pytest-9.2.0.pyc
+            test_recommend_dishes.cpython-312-pytest-9.2.0.pyc
+            test_resolve_knowledge_base.cpython-312-pytest-9.2.0.pyc
+            test_search_recipes.cpython-312-pytest-9.1.1.pyc
+            test_search_recipes.cpython-312-pytest-9.2.0.pyc
+            test_select_knowledge_base.cpython-312-pytest-9.1.1.pyc
+            test_select_knowledge_base.cpython-312-pytest-9.2.0.pyc
+            test_template_grounded_answer_generator.cpython-312-pytest-9.1.1.pyc
+            test_template_grounded_answer_generator.cpython-312-pytest-9.2.0.pyc
+            test_textual_import_models.cpython-312-pytest-9.1.1.pyc
+            test_textual_import_models.cpython-312-pytest-9.2.0.pyc
+            test_typicality_cuisine_classifier.cpython-312-pytest-9.1.1.pyc
+            test_typicality_cuisine_classifier.cpython-312-pytest-9.2.0.pyc
+            test_world_cuisines_record_mapper.cpython-312-pytest-9.1.1.pyc
+            test_world_cuisines_record_mapper.cpython-312-pytest-9.2.0.pyc
+            __init__.cpython-312.pyc
+            

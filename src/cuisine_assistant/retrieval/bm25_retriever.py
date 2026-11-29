@@ -18,7 +18,30 @@ from cuisine_assistant.retrieval.ports import (
 
 
 class Bm25RecipeRetriever(RecipeRetriever):
-    """Ranks recipe documents with BM25 and optional cuisine and ingredient signals."""
+    """Ranks recipe documents with BM25 and optional cuisine and ingredient signals"""
+    
+    _STOP_WORDS = frozenset(
+        {
+            "a",
+            "an",
+            "and",
+            "are",
+            "dish",
+            "find",
+            "for",
+            "in",
+            "is",
+            "of",
+            "on",
+            "please",
+            "recipe",
+            "recommend",
+            "show",
+            "the",
+            "to",
+            "with",
+        }
+    )
 
     _TOKEN_PATTERN = re.compile(r"[a-z0-9]+", re.IGNORECASE)
 
@@ -172,10 +195,20 @@ class Bm25RecipeRetriever(RecipeRetriever):
         return score, matched_terms
 
     @classmethod
-    def _tokenize(cls, text: str) -> tuple[str, ...]:
-        return tuple(
+    def _tokenize(
+        cls,
+        text: str,
+    ) -> tuple[str, ...]:
+        """Returns normalized searchable terms without generic query words"""
+        tokens = (
             token.lower()
             for token in cls._TOKEN_PATTERN.findall(text)
+        )
+
+        return tuple(
+            token
+            for token in tokens
+            if token not in cls._STOP_WORDS
         )
 
     @staticmethod

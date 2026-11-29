@@ -24,7 +24,13 @@ from .ports import (
     TextualRecordMapper,
     TextualRecordSource,
 )
+from .cuisine_alias_enriching_mapper import (
+    CuisineAliasEnrichingRecordMapper,
+)
+from .cuisine_aliases import CuisineAliasGenerator
 from .world_cuisines_mapper import WorldCuisinesRecordMapper
+
+from .cuisine_aliases import CuisineAliasGenerator
 
 __all__ = [
     "BundleBuildConfiguration",
@@ -46,4 +52,7 @@ __all__ = [
     "TextualRecordSource",
     "WorldCuisinesBundleBuilder",
     "WorldCuisinesRecordMapper",
+    "CuisineAliasGenerator",
+    "CuisineAliasEnrichingRecordMapper",
+    "CuisineAliasGenerator",
 ]
