@@ -62,14 +62,14 @@ class ConsoleApplication:
             f"Active knowledge base: {self._knowledge_base.name} "
             f"({self._knowledge_base.version})"
         )
-        print("1 - Link recipe ingredients to the knowledge graph")
-        print("2 - Classify a recipe by cultural cuisine")
-        print("3 - Recommend dishes")
-        print("4 - Search recipe documents")
-        print("5 - Ask a grounded cuisine question")
-        print("6 - Exit\n")
-
         while True:
+            print("1 - Link recipe ingredients to the knowledge graph")
+            print("2 - Classify a recipe by cultural cuisine")
+            print("3 - Recommend dishes")
+            print("4 - Search recipe documents")
+            print("5 - Ask a grounded cuisine question")
+            print("6 - Exit\n")
+
             choice = input("Select an option: ").strip()
             if choice == "1":
                 self._run_linking()
@@ -114,7 +114,7 @@ class ConsoleApplication:
         print()
 
     def _run_recipe_search(self) -> None:
-        query_text = input("Enter an English recipe search query:\n> ").strip()
+        query_text = input("Enter a recipe search query:\n> ").strip()
         result = self._search_recipes.execute(query_text)
         print(self._link_formatter.format(result.linking))
         print()
@@ -122,9 +122,9 @@ class ConsoleApplication:
         print()
         
     def _run_grounded_question_answering(self) -> None:
-        """Answers one English cuisine question from bundle evidence."""
+        """Answers one cuisine question from bundle evidence."""
         question = input(
-            "Enter an English cuisine question:\n> "
+            "Enter a cuisine question:\n> "
         ).strip()
 
         result = self._ask_cuisine_question.execute(
@@ -140,4 +140,4 @@ class ConsoleApplication:
 
     @staticmethod
     def _read_recipe_text() -> str:
-        return input("Enter an English recipe or ingredient list:\n> ").strip()
+        return input("Enter a recipe or ingredient list:\n> ").strip()
