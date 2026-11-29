@@ -7,6 +7,18 @@ from cuisine_assistant.domain.ports import EntitySearch, IngredientExtractor, Te
 
 
 class AliasIngredientExtractor(IngredientExtractor):
+    _EXCLUDED_PREPARATION_TERMS = frozenset(
+        {
+            "fried",
+            "stir-fried",
+            "stir fried",
+            "boiled",
+            "steamed",
+            "roasted",
+            "baked",
+            "grilled",
+        }
+    )
     def __init__(self, normalizer: TextNormalizer, search: EntitySearch) -> None:
         self._normalizer = normalizer
         self._search = search
@@ -28,6 +40,11 @@ class AliasIngredientExtractor(IngredientExtractor):
         for match in self._pattern.finditer(normalized_recipe):
             surface = match.group(0)
             normalized = self._normalizer.normalize(surface)
+            if (
+                surface.lower() in self._EXCLUDED_PREPARATION_TERMS
+                or normalized in self._EXCLUDED_PREPARATION_TERMS
+            ):
+                continue
             candidates = self._search.find(normalized)
             if not candidates:
                 continue

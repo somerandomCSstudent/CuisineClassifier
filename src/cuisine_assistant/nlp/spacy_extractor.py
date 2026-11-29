@@ -12,6 +12,19 @@ from cuisine_assistant.domain.ports import EntitySearch, IngredientExtractor, Te
 
 class SpacyPhraseIngredientExtractor(IngredientExtractor):
     """Uses spaCy tokenization and PhraseMatcher with the search index terms."""
+    
+    _EXCLUDED_PREPARATION_TERMS = frozenset(
+        {
+            "fried",
+            "stir-fried",
+            "stir fried",
+            "boiled",
+            "steamed",
+            "roasted",
+            "baked",
+            "grilled",
+        }
+    )
 
     def __init__(
         self,
@@ -36,6 +49,11 @@ class SpacyPhraseIngredientExtractor(IngredientExtractor):
         results: list[ExtractedIngredient] = []
         for span in spans:
             normalized = self._normalizer.normalize(span.text)
+            if (
+                span.text.lower() in self._EXCLUDED_PREPARATION_TERMS
+                or normalized in self._EXCLUDED_PREPARATION_TERMS
+            ):
+                continue
             candidates = self._search.find(normalized)
             if not candidates:
                 continue

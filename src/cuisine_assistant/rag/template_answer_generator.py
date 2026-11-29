@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import re
+
 from cuisine_assistant.rag.answer_models import (
     GroundedAnswer,
     GroundedCitation,
@@ -9,10 +11,16 @@ from cuisine_assistant.rag.models import RagContext, RagDocumentEvidence
 
 
 class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
-    """Builds deterministic answers exclusively from retrieved documents and RDF facts."""
+    """Builds deterministic answers exclusively from retrieved documents and RDF facts"""
 
     _INSUFFICIENT_TEXT = (
-        "I could not find enough grounded evidence to answer the question."
+        "I could not find enough grounded evidence to answer the question"
+    )
+    _QUESTION_INGREDIENT_PATTERN = re.compile(
+        r"\b(?:uses?|use|with|has|have|contains?|containing)\s+"
+        r"([a-z0-9]+(?:[\s-]+[a-z0-9]+){0,4})"
+        r"(?=\s+(?:and|or|but|in|for|from)\b|[?.!]|$)",
+        re.IGNORECASE,
     )
 
     def __init__(self, maximum_graph_facts: int = 4) -> None:
@@ -21,7 +29,7 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         self._maximum_graph_facts = maximum_graph_facts
 
     def generate(self, context: RagContext) -> GroundedAnswer:
-        """Returns a concise answer whose claims point to context evidence IDs."""
+        """Returns a concise answer whose claims point to context evidence IDs"""
         if context.is_empty or not context.documents:
             return GroundedAnswer(
                 text=self._INSUFFICIENT_TEXT,
@@ -29,6 +37,32 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
             )
 
         best_document = context.documents[0]
+        document_text = " ".join(
+            (
+                best_document.title,
+                best_document.excerpt,
+                " ".join(best_document.ingredients),
+                best_document.cuisine_id or "",
+            )
+        )
+        fact_descriptions = tuple(
+            f"{fact.subject_id} {fact.predicate} {fact.object_value}"
+            for fact in context.graph_facts
+        )
+        candidate_ingredients = self._effective_ingredients(
+            context.question,
+            context.linked_ingredient_ids,
+        )
+        if not self._has_supported_linked_ingredients(
+            candidate_ingredients,
+            document_text,
+            fact_descriptions,
+        ):
+            return GroundedAnswer(
+                text=self._INSUFFICIENT_TEXT,
+                insufficient_evidence=True,
+            )
+
         statements = [self._document_statement(best_document)]
         citations = [
             GroundedCitation(
@@ -92,3 +126,57 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
             "label": "has label",
         }
         return mapping.get(predicate, predicate)
+
+    @classmethod
+    def _effective_ingredients(
+        cls,
+        question: str,
+        linked_ingredient_ids: tuple[str, ...],
+    ) -> tuple[str, ...]:
+        if linked_ingredient_ids:
+            return linked_ingredient_ids
+        extracted = tuple(
+            dict.fromkeys(
+                match.group(1).strip().lower()
+                for match in cls._QUESTION_INGREDIENT_PATTERN.finditer(question)
+                if match.group(1).strip()
+            )
+        )
+        return extracted
+
+    @staticmethod
+    def _normalize_phrase(value: str) -> str:
+        return re.sub(r"\s+", " ", value.replace("_", " ").replace("-", " ").lower()).strip()
+
+    @classmethod
+    def _is_ingredient_supported_in_text(
+        cls,
+        ingredient: str,
+        haystack: str,
+    ) -> bool:
+        normalized_ingredient = cls._normalize_phrase(ingredient)
+        if not normalized_ingredient:
+            return False
+        escaped = re.escape(normalized_ingredient)
+        pattern = re.compile(rf"(?<!\w){escaped}(?!\w)")
+        for match in pattern.finditer(haystack):
+            prefix = haystack[: match.start()].rstrip()
+            if not re.search(r"\b(?:no|without|not)\s*$", prefix):
+                return True
+        return False
+
+    @classmethod
+    def _has_supported_linked_ingredients(
+        cls,
+        linked_ingredient_ids: tuple[str, ...],
+        document_text: str,
+        fact_descriptions: tuple[str, ...],
+    ) -> bool:
+        """Returns whether at least one linked ingredient appears positively in evidence"""
+        if not linked_ingredient_ids:
+            return True
+        haystack = cls._normalize_phrase(f"{document_text} {' '.join(fact_descriptions)}")
+        return any(
+            cls._is_ingredient_supported_in_text(ingredient_id, haystack)
+            for ingredient_id in linked_ingredient_ids
+        )
