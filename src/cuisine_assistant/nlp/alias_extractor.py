@@ -10,8 +10,7 @@ class AliasIngredientExtractor(IngredientExtractor):
     _EXCLUDED_PREPARATION_TERMS = frozenset(
         {
             "fried",
-            "stir-fried",
-            "stir fried",
+            "stir_fried",
             "boiled",
             "steamed",
             "roasted",
@@ -19,6 +18,7 @@ class AliasIngredientExtractor(IngredientExtractor):
             "grilled",
         }
     )
+    
     def __init__(self, normalizer: TextNormalizer, search: EntitySearch) -> None:
         self._normalizer = normalizer
         self._search = search

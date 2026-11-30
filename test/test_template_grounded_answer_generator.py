@@ -261,3 +261,4 @@ def test_rejects_unlinked_question_ingredient_missing_from_evidence() -> None:
 
     assert answer.insufficient_evidence is True
     assert answer.citations == ()
+    

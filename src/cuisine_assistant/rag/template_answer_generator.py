@@ -72,7 +72,10 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
             )
         ]
 
-        selected_facts = context.graph_facts[: self._maximum_graph_facts]
+        selected_facts = self._select_graph_facts(
+            context.graph_facts,
+            candidate_ingredients,
+        )
         for index, fact in enumerate(selected_facts, start=1):
             reference_id = f"G{index}"
             statements.append(
@@ -127,6 +130,51 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         }
         return mapping.get(predicate, predicate)
 
+    def _select_graph_facts(
+        self,
+        graph_facts: tuple[RagGraphFact, ...],
+        ingredient_ids: tuple[str, ...],
+    ) -> tuple[RagGraphFact, ...]:
+        """Prioritizes cuisine and requested ingredient facts."""
+        normalized_ingredients = {
+            self._normalize_phrase(ingredient_id)
+            for ingredient_id in ingredient_ids
+        }
+
+        def priority(
+            indexed_fact: tuple[int, RagGraphFact],
+        ) -> tuple[int, int]:
+            index, fact = indexed_fact
+            object_value = self._normalize_phrase(
+                fact.object_value
+            )
+
+            if fact.predicate == "belongsToCuisine":
+                return 0, index
+            if (
+                fact.predicate == "hasIngredient"
+                and object_value in normalized_ingredients
+            ):
+                return 1, index
+            if fact.predicate == "hasIngredient":
+                return 2, index
+            if fact.predicate == "type":
+                return 3, index
+            if fact.predicate == "label":
+                return 4, index
+            return 5, index
+
+        ordered = sorted(
+            enumerate(graph_facts),
+            key=priority,
+        )
+        return tuple(
+            fact
+            for _, fact in ordered[
+                : self._maximum_graph_facts
+            ]
+        )
+
     @classmethod
     def _effective_ingredients(
         cls,
@@ -172,11 +220,11 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         document_text: str,
         fact_descriptions: tuple[str, ...],
     ) -> bool:
-        """Returns whether at least one linked ingredient appears positively in evidence"""
+        """Returns whether every linked ingredient appears positively in evidence."""
         if not linked_ingredient_ids:
             return True
         haystack = cls._normalize_phrase(f"{document_text} {' '.join(fact_descriptions)}")
-        return any(
+        return all(
             cls._is_ingredient_supported_in_text(ingredient_id, haystack)
             for ingredient_id in linked_ingredient_ids
         )

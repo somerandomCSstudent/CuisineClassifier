@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 
 from cuisine_assistant.domain.models import (
     ClassificationResult,
@@ -23,7 +23,6 @@ class TypicalityCuisineClassifier(CuisineClassifier):
         {
             "fried",
             "stir_fried",
-            "stir-fried",
             "boiled",
             "steamed",
             "roasted",
@@ -33,7 +32,7 @@ class TypicalityCuisineClassifier(CuisineClassifier):
             "cooked",
         }
     )
-    DEFAULT_UBIQUITOUS_PENALTY_WEIGHTS = {
+    DEFAULT_UBIQUITOUS_MULTIPLIERS = {
         "garlic": 0.5,
         "onion": 0.5,
         "onions": 0.5,
@@ -50,12 +49,13 @@ class TypicalityCuisineClassifier(CuisineClassifier):
         maximum_predictions: int = 3,
         minimum_score: float = 0.0,
         excluded_ingredients: Iterable[str] | None = None,
-        ubiquitous_multipliers: dict[str, float] | None = None,
+        ubiquitous_multipliers: Mapping[str, float] | None = None,
     ) -> None:
         if maximum_predictions < 1:
             raise ValueError("maximum_predictions must be at least 1")
         if not 0.0 <= minimum_score <= 1.0:
             raise ValueError("minimum_score must be between 0.0 and 1.0")
+
         self._cuisine_catalog = cuisine_catalog
         self._typicality_repository = typicality_repository
         self._maximum_predictions = maximum_predictions
@@ -66,36 +66,69 @@ class TypicalityCuisineClassifier(CuisineClassifier):
             else excluded_ingredients
         )
         self._excluded_ingredients = frozenset(
-            item.strip().lower().replace("-", "_")
+            self._normalize_identifier(item)
             for item in excluded
             if item and item.strip()
         )
-        self._ubiquitous_multipliers = (
-            dict(self.DEFAULT_UBIQUITOUS_PENALTY_WEIGHTS)
+        configured_multipliers = (
+            self.DEFAULT_UBIQUITOUS_MULTIPLIERS
             if ubiquitous_multipliers is None
-            else {
-                key.strip().lower().replace("-", "_"): float(val)
-                for key, val in ubiquitous_multipliers.items()
-            }
+            else ubiquitous_multipliers
         )
+        self._ubiquitous_multipliers = {
+            self._normalize_identifier(key): float(value)
+            for key, value in configured_multipliers.items()
+            if key and key.strip()
+        }
+
+        for ingredient_id, multiplier in (
+            self._ubiquitous_multipliers.items()
+        ):
+            if not 0.0 <= multiplier <= 1.0:
+                raise ValueError(
+                    "ubiquitous ingredient multipliers must be between "
+                    f"0.0 and 1.0: {ingredient_id}={multiplier}"
+                )
 
     def classify(
         self,
         linked_ingredients: Iterable[LinkedIngredient],
     ) -> ClassificationResult:
+        """Returns ranked cuisine predictions for linked catalog ingredients."""
         items = tuple(linked_ingredients)
         scored_ingredients = self._unique_catalog_ingredients(items)
         unmatched = self._unmatched_surface_forms(items)
+
         if not scored_ingredients:
-            return ClassificationResult(unmatched_ingredients=unmatched)
+            return ClassificationResult(
+                unmatched_ingredients=unmatched
+            )
 
-        candidates: list[tuple[Cuisine, float, tuple[IngredientEvidence, ...]]] = []
+        candidates: list[
+            tuple[
+                Cuisine,
+                float,
+                tuple[IngredientEvidence, ...],
+            ]
+        ] = []
+
         for cuisine in self._cuisine_catalog.list_all():
-            score, evidence = self._score_cuisine(cuisine, scored_ingredients)
-            if score > self._minimum_score:
-                candidates.append((cuisine, score, evidence))
+            score, evidence = self._score_cuisine(
+                cuisine,
+                scored_ingredients,
+            )
 
-        candidates.sort(key=lambda item: (-item[1], item[0].cuisine_id))
+            if score > self._minimum_score:
+                candidates.append(
+                    (cuisine, score, evidence)
+                )
+
+        candidates.sort(
+            key=lambda item: (
+                -item[1],
+                item[0].cuisine_id,
+            )
+        )
         selected = candidates[: self._maximum_predictions]
         predictions = tuple(
             CuisinePrediction(
@@ -104,7 +137,10 @@ class TypicalityCuisineClassifier(CuisineClassifier):
                 rank=rank,
                 evidence=evidence,
             )
-            for rank, (cuisine, score, evidence) in enumerate(selected, start=1)
+            for rank, (cuisine, score, evidence) in enumerate(
+                selected,
+                start=1,
+            )
         )
         return ClassificationResult(
             predictions=predictions,
@@ -115,7 +151,10 @@ class TypicalityCuisineClassifier(CuisineClassifier):
         self,
         cuisine: Cuisine,
         ingredients,
-    ) -> tuple[float, tuple[IngredientEvidence, ...]]:
+    ) -> tuple[
+        float,
+        tuple[IngredientEvidence, ...],
+    ]:
         evidence: list[IngredientEvidence] = []
         total_weight = 0.0
 
@@ -124,25 +163,38 @@ class TypicalityCuisineClassifier(CuisineClassifier):
                 cuisine.cuisine_id,
                 ingredient.ingredient_id,
             )
+
             if raw_weight <= 0.0:
                 continue
 
-            norm_id = ingredient.ingredient_id.strip().lower().replace("-", "_")
-            norm_name = ingredient.canonical_name.strip().lower().replace("-", "_")
-            multiplier = self._ubiquitous_multipliers.get(
-                norm_id,
-                self._ubiquitous_multipliers.get(norm_name, 1.0),
+            normalized_id = self._normalize_identifier(
+                ingredient.ingredient_id
             )
-            effective_weight = min(max(raw_weight * multiplier, 0.0), 1.0)
+            normalized_name = self._normalize_identifier(
+                ingredient.canonical_name
+            )
+            multiplier = self._ubiquitous_multipliers.get(
+                normalized_id,
+                self._ubiquitous_multipliers.get(
+                    normalized_name,
+                    1.0,
+                ),
+            )
+            effective_weight = min(
+                max(raw_weight * multiplier, 0.0),
+                1.0,
+            )
             total_weight += effective_weight
             evidence.append(
                 IngredientEvidence(
                     ingredient_id=ingredient.ingredient_id,
-                    ingredient_ontology_id=ingredient.ontology_id,
+                    ingredient_ontology_id=(
+                        ingredient.ontology_id
+                    ),
                     weight=effective_weight,
                     explanation=(
-                        f"{ingredient.canonical_name} contributes {effective_weight:.2f} "
-                        f"to {cuisine.name}."
+                        f"{ingredient.canonical_name} contributes "
+                        f"{effective_weight:.2f} to {cuisine.name}."
                     ),
                 )
             )
@@ -150,10 +202,15 @@ class TypicalityCuisineClassifier(CuisineClassifier):
         if not evidence:
             return 0.0, ()
 
-        avg_weight = total_weight / len(ingredients)
+        average_weight = total_weight / len(ingredients)
         coverage = len(evidence) / len(ingredients)
-        score = avg_weight * (0.5 + 0.5 * coverage)
-        evidence.sort(key=lambda item: (-item.weight, item.ingredient_id))
+        score = average_weight * (0.5 + 0.5 * coverage)
+        evidence.sort(
+            key=lambda item: (
+                -item.weight,
+                item.ingredient_id,
+            )
+        )
         return score, tuple(evidence)
 
     def _unique_catalog_ingredients(
@@ -161,15 +218,40 @@ class TypicalityCuisineClassifier(CuisineClassifier):
         linked_ingredients: tuple[LinkedIngredient, ...],
     ):
         unique = {}
+
         for item in linked_ingredients:
             if item.ingredient is None:
                 continue
-            norm_id = item.ingredient.ingredient_id.strip().lower().replace("-", "_")
-            norm_name = item.ingredient.canonical_name.strip().lower().replace("-", "_")
-            if norm_id in self._excluded_ingredients or norm_name in self._excluded_ingredients:
+
+            normalized_id = self._normalize_identifier(
+                item.ingredient.ingredient_id
+            )
+            normalized_name = self._normalize_identifier(
+                item.ingredient.canonical_name
+            )
+
+            if (
+                normalized_id in self._excluded_ingredients
+                or normalized_name in self._excluded_ingredients
+            ):
                 continue
-            unique.setdefault(item.ingredient.ingredient_id, item.ingredient)
+
+            unique.setdefault(
+                item.ingredient.ingredient_id,
+                item.ingredient,
+            )
+
         return tuple(unique.values())
+
+    @staticmethod
+    def _normalize_identifier(value: str) -> str:
+        """Returns one stable underscore-separated lookup identifier."""
+        return (
+            value.strip()
+            .casefold()
+            .replace("-", "_")
+            .replace(" ", "_")
+        )
 
     @staticmethod
     def _unmatched_surface_forms(
