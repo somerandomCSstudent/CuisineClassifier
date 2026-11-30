@@ -44,7 +44,6 @@ arros_negre__spanish,crab,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,cuttlefish,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,garlic,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,green_cubanelle_peppers,1.0,false,false,,,worldcuisines/food-kb
-arros_negre__spanish,ingredients_like_squid,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,olive_oil,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,paprika,1.0,false,false,,,worldcuisines/food-kb
 arros_negre__spanish,seafood_broth,1.0,false,false,,,worldcuisines/food-kb
@@ -89,7 +88,6 @@ banh_bot_loc__vietnamese,sweet_chili_fish_sauce,1.0,false,false,,,worldcuisines/
 banh_canh__vietnamese,noodles,1.0,false,false,,,worldcuisines/food-kb
 banh_chung__vietnamese,glutinous_rice,1.0,false,false,,,worldcuisines/food-kb
 banh_chung__vietnamese,mung_beans,1.0,false,false,,,worldcuisines/food-kb
-banh_chung__vietnamese,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 banh_chung__vietnamese,pork,1.0,false,false,,,worldcuisines/food-kb
 banh_chuoi__vietnamese,butter,1.0,false,false,,,worldcuisines/food-kb
 banh_chuoi__vietnamese,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
@@ -171,7 +169,6 @@ bibim_guksu__korean,added_flavorings,1.0,false,false,,,worldcuisines/food-kb
 biko__filipino,brown_sugar,1.0,false,false,,,worldcuisines/food-kb
 biko__filipino,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 biko__filipino,sticky_rice,1.0,false,false,,,worldcuisines/food-kb
-binignit__filipino,among_other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 binignit__filipino,slices_of_bananas,1.0,false,false,,,worldcuisines/food-kb
 binignit__filipino,sweet_potato,1.0,false,false,,,worldcuisines/food-kb
 binignit__filipino,taro,1.0,false,false,,,worldcuisines/food-kb
@@ -211,13 +208,11 @@ boat_noodles__thai,pig_s_liver,1.0,false,false,,,worldcuisines/food-kb
 boudin__french,blood,1.0,false,false,,,worldcuisines/food-kb
 boudin__french,etc,1.0,false,false,,,worldcuisines/food-kb
 boudin__french,onion,1.0,false,false,,,worldcuisines/food-kb
-boudin__french,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 boudin__french,spinach,1.0,false,false,,,worldcuisines/food-kb
 boudin__french,such_as_onions,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,celery,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,chicken,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,condiments_like_chopped_scallion,1.0,false,false,,,worldcuisines/food-kb
-bubur_ayam__indonesian,crispy_fried_shallot,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,crullers,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,preserved_vegetable,1.0,false,false,,,worldcuisines/food-kb
 bubur_ayam__indonesian,soy_sauce,1.0,false,false,,,worldcuisines/food-kb
@@ -228,7 +223,6 @@ bubur_ketan_hitam__indonesian,coconut_milk,1.0,false,false,,,worldcuisines/food-
 bubur_ketan_hitam__indonesian,palm_sugar,1.0,false,false,,,worldcuisines/food-kb
 bun_oc__vietnamese,bean_sprouts,1.0,false,false,,,worldcuisines/food-kb
 bun_oc__vietnamese,broth,1.0,false,false,,,worldcuisines/food-kb
-bun_oc__vietnamese,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 bun_oc__vietnamese,snails,1.0,false,false,,,worldcuisines/food-kb
 bun_oc__vietnamese,tomato,1.0,false,false,,,worldcuisines/food-kb
 bun_oc__vietnamese,tomatoes,1.0,false,false,,,worldcuisines/food-kb
@@ -245,10 +239,8 @@ burrito__mexican,beans_either_whole,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,cheese,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,chicken,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,green_sauce,1.0,false,false,,,worldcuisines/food-kb
-burrito__mexican,often_include_other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,pork,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,refried,1.0,false,false,,,worldcuisines/food-kb
-burrito__mexican,savory_ingredients,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,such_as_lettuce,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,such_as_rice,1.0,false,false,,,worldcuisines/food-kb
 burrito__mexican,tomato,1.0,false,false,,,worldcuisines/food-kb
@@ -275,7 +267,6 @@ chataamari__nepalese,rice_crepe,1.0,false,false,,,worldcuisines/food-kb
 che__vietnamese,puddings,1.0,false,false,,,worldcuisines/food-kb
 che__vietnamese,wide_variety_of_distinct_soups,1.0,false,false,,,worldcuisines/food-kb
 chelow__iranian,rice,1.0,false,false,,,worldcuisines/food-kb
-chelow_kabab__iranian,accompaniments_such_as_butter,1.0,false,false,,,worldcuisines/food-kb
 chelow_kabab__iranian,basil,1.0,false,false,,,worldcuisines/food-kb
 chelow_kabab__iranian,grilled_tomatoes,1.0,false,false,,,worldcuisines/food-kb
 chelow_kabab__iranian,onion,1.0,false,false,,,worldcuisines/food-kb
@@ -291,10 +282,8 @@ chicken_tikka_masala__indian_subcontinent,chicken,1.0,false,false,,,worldcuisine
 chongqing_noodles__chinese,onion,1.0,false,false,,,worldcuisines/food-kb
 chwee_kueh__teochew,preserved_radish,1.0,false,false,,,worldcuisines/food-kb
 ciba_cake__chinese,glutinous_rice_pounded_into_paste,1.0,false,false,,,worldcuisines/food-kb
-ciba_cake__chinese,is_often_fried,1.0,false,false,,,worldcuisines/food-kb
 claypot_rice__chinese,chicken,1.0,false,false,,,worldcuisines/food-kb
 claypot_rice__chinese,finished_in_a_claypot,1.0,false,false,,,worldcuisines/food-kb
-claypot_rice__chinese,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 claypot_rice__chinese,rice,1.0,false,false,,,worldcuisines/food-kb
 claypot_rice__chinese,sausage,1.0,false,false,,,worldcuisines/food-kb
 claypot_rice__chinese,vegetable,1.0,false,false,,,worldcuisines/food-kb
@@ -340,7 +329,6 @@ crumpet__british,flour,1.0,false,false,,,worldcuisines/food-kb
 crumpet__british,milk,1.0,false,false,,,worldcuisines/food-kb
 crumpet__british,unsweetened_batter_of_water,1.0,false,false,,,worldcuisines/food-kb
 crumpet__british,yeast,1.0,false,false,,,worldcuisines/food-kb
-curry_mee__malaysian,accompanied,1.0,false,false,,,worldcuisines/food-kb
 curry_mee__malaysian,chilli,1.0,false,false,,,worldcuisines/food-kb
 curry_mee__malaysian,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 curry_mee__malaysian,sambal_relish,1.0,false,false,,,worldcuisines/food-kb
@@ -371,7 +359,6 @@ dirty_rice__louisiana_creole,white_rice,1.0,false,false,,,worldcuisines/food-kb
 dodol__indonesian,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 dodol__indonesian,jaggery,1.0,false,false,,,worldcuisines/food-kb
 dodol__indonesian,rice_flour,1.0,false,false,,,worldcuisines/food-kb
-doenjang_jjigae__korean,additional_optional_ingredients_vegetable,1.0,false,false,,,worldcuisines/food-kb
 doenjang_jjigae__korean,meat,1.0,false,false,,,worldcuisines/food-kb
 doenjang_jjigae__korean,primary_ingredient_of_soybean_paste,1.0,false,false,,,worldcuisines/food-kb
 doenjang_jjigae__korean,seafood,1.0,false,false,,,worldcuisines/food-kb
@@ -396,7 +383,6 @@ drunken_noodles__thai,oyster_sauce,1.0,false,false,,,worldcuisines/food-kb
 drunken_noodles__thai,seafood,1.0,false,false,,,worldcuisines/food-kb
 drunken_noodles__thai,soy_sauce,1.0,false,false,,,worldcuisines/food-kb
 dubu_kimchi__korean,pork,1.0,false,false,,,worldcuisines/food-kb
-dubu_kimchi__korean,stir_fried_kimchi,1.0,false,false,,,worldcuisines/food-kb
 dubu_kimchi__korean,tofu_dubu,1.0,false,false,,,worldcuisines/food-kb
 dubu_kimchi__korean,well_fermented,1.0,false,false,,,worldcuisines/food-kb
 espasol__filipino,afterwards,1.0,false,false,,,worldcuisines/food-kb
@@ -410,7 +396,6 @@ etouffee__american,crawfish,1.0,false,false,,,worldcuisines/food-kb
 etouffee__american,shellfish,1.0,false,false,,,worldcuisines/food-kb
 etouffee__american,shrimp,1.0,false,false,,,worldcuisines/food-kb
 farinata__italian,chickpea_flour,1.0,false,false,,,worldcuisines/food-kb
-funing_big_cake__chinese,other_ingredients_as_garnishes,1.0,false,false,,,worldcuisines/food-kb
 funing_big_cake__chinese,pine_nuts,1.0,false,false,,,worldcuisines/food-kb
 funing_big_cake__chinese,walnuts,1.0,false,false,,,worldcuisines/food-kb
 gaifan__chinese,fish,1.0,false,false,,,worldcuisines/food-kb
@@ -436,13 +421,10 @@ goto__filipino,soy_sauce,1.0,false,false,,,worldcuisines/food-kb
 gumbo__american,onion,1.0,false,false,,,worldcuisines/food-kb
 gyros__greek,onion,1.0,false,false,,,worldcuisines/food-kb
 gyros__greek,tomato,1.0,false,false,,,worldcuisines/food-kb
-hainanese_chicken_rice__singaporean,accompanied_by_chili_sauce,1.0,false,false,,,worldcuisines/food-kb
 hainanese_chicken_rice__singaporean,chicken,1.0,false,false,,,worldcuisines/food-kb
 hainanese_chicken_rice__singaporean,cucumber,1.0,false,false,,,worldcuisines/food-kb
 hainanese_chicken_rice__singaporean,usually_garnished,1.0,false,false,,,worldcuisines/food-kb
 hash_browns__american,julienned_potatoes,1.0,false,false,,,worldcuisines/food-kb
-hokkien_char_mee__malaysian,cabbage_as_the_main_ingredients,1.0,false,false,,,worldcuisines/food-kb
-hokkien_char_mee__malaysian,cubes_of_pork_fat_fried,1.0,false,false,,,worldcuisines/food-kb
 hokkien_char_mee__malaysian,fish_cake,1.0,false,false,,,worldcuisines/food-kb
 hokkien_char_mee__malaysian,pork,1.0,false,false,,,worldcuisines/food-kb
 hokkien_char_mee__malaysian,squid,1.0,false,false,,,worldcuisines/food-kb
@@ -450,7 +432,6 @@ hokkien_fried_rice__taiwanese,broth,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,cooked,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,meat,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,mushrooms,1.0,false,false,,,worldcuisines/food-kb
-hokkien_fried_rice__taiwanese,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,oyster_sauce,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,soy_sauce,1.0,false,false,,,worldcuisines/food-kb
 hokkien_fried_rice__taiwanese,starch,1.0,false,false,,,worldcuisines/food-kb
@@ -589,7 +570,6 @@ kaiserschmarrn__austrian,sugar,1.0,false,false,,,worldcuisines/food-kb
 kaiserschmarrn__austrian,sweet_batter_using_flour,1.0,false,false,,,worldcuisines/food-kb
 kal_guksu__korean,broth,1.0,false,false,,,worldcuisines/food-kb
 kal_guksu__korean,handmade,1.0,false,false,,,worldcuisines/food-kb
-kal_guksu__korean,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 kalamay__filipino,brown_sugar,1.0,false,false,,,worldcuisines/food-kb
 kalamay__filipino,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 kalamay__filipino,glutinous_rice,1.0,false,false,,,worldcuisines/food-kb
@@ -600,7 +580,6 @@ karaage__japanese,potato_starch,1.0,false,false,,,worldcuisines/food-kb
 kasespatzle__german,onion,1.0,false,false,,,worldcuisines/food-kb
 kat_kyi_kaik__burmese,bean_sprouts,1.0,false,false,,,worldcuisines/food-kb
 kat_kyi_kaik__burmese,dark_soy_sauce,1.0,false,false,,,worldcuisines/food-kb
-kat_kyi_kaik__burmese,flat_rice_noodles_fried,1.0,false,false,,,worldcuisines/food-kb
 kat_kyi_kaik__burmese,onion,1.0,false,false,,,worldcuisines/food-kb
 kat_kyi_kaik__burmese,pepper,1.0,false,false,,,worldcuisines/food-kb
 kat_kyi_kaik__burmese,prawns,1.0,false,false,,,worldcuisines/food-kb
@@ -622,8 +601,6 @@ khao_kan_chin__thai,garlic,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,among_others,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,chili_peppers,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,cr_pe,1.0,false,false,,,worldcuisines/food-kb
-khao_khluk_kapi__thai,deep_fried,1.0,false,false,,,worldcuisines/food-kb
-khao_khluk_kapi__thai,deep_fried_chili_peppers,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,mackerel,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,onion,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,pork_belly_chinese_mu_wan,1.0,false,false,,,worldcuisines/food-kb
@@ -639,8 +616,6 @@ khao_khluk_kapi__thai,thin_egg_omelet,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,thinly_sliced_sour_green_mango,1.0,false,false,,,worldcuisines/food-kb
 khao_khluk_kapi__thai,toppings,1.0,false,false,,,worldcuisines/food-kb
 khao_lam__thai,lengths,1.0,false,false,,,worldcuisines/food-kb
-khao_phat__thai,accompaniments_like_cucumber_slices,1.0,false,false,,,worldcuisines/food-kb
-khao_phat__thai,are_stir_fried_together,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,chicken,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,coriander,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,crab_are_all_common,1.0,false,false,,,worldcuisines/food-kb
@@ -653,7 +628,6 @@ khao_phat__thai,lime_juice,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,meat_chicken,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,onion,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,onions,1.0,false,false,,,worldcuisines/food-kb
-khao_phat__thai,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,phrik_nampla,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,possibly_some_chili_sauce,1.0,false,false,,,worldcuisines/food-kb
 khao_phat__thai,salt,1.0,false,false,,,worldcuisines/food-kb
@@ -726,13 +700,10 @@ klepon__indonesian,glutinous_rice_flour,1.0,false,false,,,worldcuisines/food-kb
 klepon__indonesian,liquid_palm_sugar,1.0,false,false,,,worldcuisines/food-kb
 klepon__indonesian,sometimes_mixed,1.0,false,false,,,worldcuisines/food-kb
 klepon__indonesian,tapioca,1.0,false,false,,,worldcuisines/food-kb
-kluai_khaek__thai,fried,1.0,false,false,,,worldcuisines/food-kb
 kluai_khaek__thai,white_sesame,1.0,false,false,,,worldcuisines/food-kb
 kong_guksu__korean,noodles_made,1.0,false,false,,,worldcuisines/food-kb
 kong_guksu__korean,soup_made_from_ground_soybeans,1.0,false,false,,,worldcuisines/food-kb
 kong_guksu__korean,wheat_flour,1.0,false,false,,,worldcuisines/food-kb
-kongbap__korean,brown_rice_cooked_together,1.0,false,false,,,worldcuisines/food-kb
-kongbap__korean,cooking_together_dried_rice,1.0,false,false,,,worldcuisines/food-kb
 kongbap__korean,more_varieties_of_soybeans,1.0,false,false,,,worldcuisines/food-kb
 kongbap__korean,one,1.0,false,false,,,worldcuisines/food-kb
 kongbap__korean,scratch_by_combining,1.0,false,false,,,worldcuisines/food-kb
@@ -755,7 +726,6 @@ kripik__indonesian,fish,1.0,false,false,,,worldcuisines/food-kb
 kripik__indonesian,salt,1.0,false,false,,,worldcuisines/food-kb
 kripik__indonesian,sugar,1.0,false,false,,,worldcuisines/food-kb
 kripik__indonesian,vegetable,1.0,false,false,,,worldcuisines/food-kb
-krupuk__indonesian,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 krupuk__indonesian,starch,1.0,false,false,,,worldcuisines/food-kb
 kue_lapis__indonesian,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 kue_lapis__indonesian,food_colouring,1.0,false,false,,,worldcuisines/food-kb
@@ -832,7 +802,6 @@ lard_na__lao,either_chicken,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,fish_sauce_nam_pa,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,garlic,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,pork,1.0,false,false,,,worldcuisines/food-kb
-lard_na__lao,stir_fried_wide_rice_noodles,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,straw_mushrooms,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,sugar,1.0,false,false,,,worldcuisines/food-kb
 lard_na__lao,sweet_soy_sauce,1.0,false,false,,,worldcuisines/food-kb
@@ -1009,7 +978,6 @@ murtabak__yemeni,green_onion_scallions,1.0,false,false,,,worldcuisines/food-kb
 murtabak__yemeni,leeks,1.0,false,false,,,worldcuisines/food-kb
 murtabak__yemeni,minced_meat,1.0,false,false,,,worldcuisines/food-kb
 murtabak__yemeni,onion,1.0,false,false,,,worldcuisines/food-kb
-murtabak__yemeni,pan_fried_crepes_usually_stuffed,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,arrowroot_starch_darker_color,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,chewier_than_buckwheat_noodles,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,chik,1.0,false,false,,,worldcuisines/food-kb
@@ -1019,7 +987,6 @@ naengmyeon__korean,kudzu,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,long,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,memil,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,potatoes,1.0,false,false,,,worldcuisines/food-kb
-naengmyeon__korean,starch_of_various_ingredients,1.0,false,false,,,worldcuisines/food-kb
 naengmyeon__korean,sweet_potatoes,1.0,false,false,,,worldcuisines/food-kb
 nagasari__indonesian,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 nagasari__indonesian,rice_flour,1.0,false,false,,,worldcuisines/food-kb
@@ -1046,7 +1013,6 @@ nasi_bakar__indonesian,anchovy,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,beef,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,chicken,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,fish,1.0,false,false,,,worldcuisines/food-kb
-nasi_bakar__indonesian,ingredients_like_fried_chicken,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,mushrooms,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,salted_duck_egg,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,shrimp,1.0,false,false,,,worldcuisines/food-kb
@@ -1054,7 +1020,6 @@ nasi_bakar__indonesian,tempeh,1.0,false,false,,,worldcuisines/food-kb
 nasi_bakar__indonesian,tofu,1.0,false,false,,,worldcuisines/food-kb
 nasi_bogana__indonesian,variety_of_side_dishes,1.0,false,false,,,worldcuisines/food-kb
 nasi_campur__indonesian,eggs,1.0,false,false,,,worldcuisines/food-kb
-nasi_campur__indonesian,fried_shrimp_krupuk,1.0,false,false,,,worldcuisines/food-kb
 nasi_campur__indonesian,meats,1.0,false,false,,,worldcuisines/food-kb
 nasi_campur__indonesian,peanuts,1.0,false,false,,,worldcuisines/food-kb
 nasi_campur__indonesian,vegetable,1.0,false,false,,,worldcuisines/food-kb
@@ -1092,7 +1057,6 @@ nasi_tim__indonesian,rice,1.0,false,false,,,worldcuisines/food-kb
 nasi_tutug_oncom__indonesian,oncom_fermented_beans,1.0,false,false,,,worldcuisines/food-kb
 nasi_tutug_oncom__indonesian,rice_mixed,1.0,false,false,,,worldcuisines/food-kb
 nasi_tutug_oncom__indonesian,side_dishes,1.0,false,false,,,worldcuisines/food-kb
-nasi_ulam__indonesian,accompanied_by_various_side_dishes,1.0,false,false,,,worldcuisines/food-kb
 nasi_ulam__indonesian,basil,1.0,false,false,,,worldcuisines/food-kb
 nasi_ulam__indonesian,herbs,1.0,false,false,,,worldcuisines/food-kb
 nasi_ulam__indonesian,lemon_basil,1.0,false,false,,,worldcuisines/food-kb
@@ -1109,7 +1073,6 @@ neer_dosa__indian,rice_batter,1.0,false,false,,,worldcuisines/food-kb
 neer_dosa__indian,saagu,1.0,false,false,,,worldcuisines/food-kb
 neer_dosa__indian,sambar,1.0,false,false,,,worldcuisines/food-kb
 noodles_with_tomato_egg_sauce__chinese,onion,1.0,false,false,,,worldcuisines/food-kb
-noodles_with_tomato_egg_sauce__chinese,three_main_ingredients,1.0,false,false,,,worldcuisines/food-kb
 noodles_with_tomato_egg_sauce__chinese,tomato,1.0,false,false,,,worldcuisines/food-kb
 nurungji__korean,scorched_rice,1.0,false,false,,,worldcuisines/food-kb
 ohn_no_khao_swe__burmese,chicken,1.0,false,false,,,worldcuisines/food-kb
@@ -1297,7 +1260,6 @@ rat_na__thai,garlic,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,meat_such_as_chicken,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,pork,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,seafood,1.0,false,false,,,worldcuisines/food-kb
-rat_na__thai,stir_fried_wide_rice_noodles,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,stock,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,straw_mushrooms,1.0,false,false,,,worldcuisines/food-kb
 rat_na__thai,tapioca_starch,1.0,false,false,,,worldcuisines/food-kb
@@ -1313,7 +1275,6 @@ rawon__indonesian,shallots,1.0,false,false,,,worldcuisines/food-kb
 rawon__indonesian,star_anise,1.0,false,false,,,worldcuisines/food-kb
 rawon__indonesian,turmeric,1.0,false,false,,,worldcuisines/food-kb
 red_beans_and_rice__american,onion,1.0,false,false,,,worldcuisines/food-kb
-rice_and_curry__indian,but_frequently_fried,1.0,false,false,,,worldcuisines/food-kb
 rice_and_curry__indian,dhal,1.0,false,false,,,worldcuisines/food-kb
 rice_and_curry__indian,large_bowl_of_rice,1.0,false,false,,,worldcuisines/food-kb
 rice_and_curry__indian,meat_curry,1.0,false,false,,,worldcuisines/food-kb
@@ -1322,7 +1283,6 @@ rice_and_curry__indian,sambals,1.0,false,false,,,worldcuisines/food-kb
 rice_and_curry__indian,vegetable_curry,1.0,false,false,,,worldcuisines/food-kb
 rice_krispies__global,crisped_rice,1.0,false,false,,,worldcuisines/food-kb
 rice_noodle_roll__chinese,beef,1.0,false,false,,,worldcuisines/food-kb
-rice_noodle_roll__chinese,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 rice_noodle_roll__chinese,shrimp,1.0,false,false,,,worldcuisines/food-kb
 rice_noodle_roll__chinese,vegetable,1.0,false,false,,,worldcuisines/food-kb
 rijsttafel__indonesian,egg_rolls,1.0,false,false,,,worldcuisines/food-kb
@@ -1350,7 +1310,6 @@ saag__indian_subcontinent,basella,1.0,false,false,,,worldcuisines/food-kb
 saag__indian_subcontinent,broccoli_along,1.0,false,false,,,worldcuisines/food-kb
 saag__indian_subcontinent,collard_greens,1.0,false,false,,,worldcuisines/food-kb
 saag__indian_subcontinent,mustard_greens,1.0,false,false,,,worldcuisines/food-kb
-saag__indian_subcontinent,sometimes_other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 saag__indian_subcontinent,such_as_chhena,1.0,false,false,,,worldcuisines/food-kb
 saffron_rice__iranian,saffron,1.0,false,false,,,worldcuisines/food-kb
 saffron_rice__iranian,usually_vegetable_bouillon,1.0,false,false,,,worldcuisines/food-kb
@@ -1440,7 +1399,6 @@ singapore_hokkien_mee__singaporean,egg,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,egg_noodles,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,pork_bones,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,prawns,1.0,false,false,,,worldcuisines/food-kb
-singapore_hokkien_mee__singaporean,rice_noodles_stir_fried,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,slices_of_pork,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,slowly_simmered_for_many_hours,1.0,false,false,,,worldcuisines/food-kb
 singapore_hokkien_mee__singaporean,squid,1.0,false,false,,,worldcuisines/food-kb
@@ -1475,7 +1433,6 @@ sorbet__iranian,fruit_juice,1.0,false,false,,,worldcuisines/food-kb
 sorbet__iranian,fruit_pur_e,1.0,false,false,,,worldcuisines/food-kb
 sorbet__iranian,honey,1.0,false,false,,,worldcuisines/food-kb
 sorbet__iranian,liqueur,1.0,false,false,,,worldcuisines/food-kb
-sorbet__iranian,other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 sorbet__iranian,such_as_wine,1.0,false,false,,,worldcuisines/food-kb
 soto_banjar__indonesian,potato_cakes,1.0,false,false,,,worldcuisines/food-kb
 soto_betawi__indonesian,beef,1.0,false,false,,,worldcuisines/food-kb
@@ -1495,7 +1452,6 @@ souvlaki__greek,vegetable_such_as_sliced_tomato,1.0,false,false,,,worldcuisines/
 spanish_rice__mexican,chicken,1.0,false,false,,,worldcuisines/food-kb
 spanish_rice__mexican,garlic,1.0,false,false,,,worldcuisines/food-kb
 spanish_rice__mexican,onion,1.0,false,false,,,worldcuisines/food-kb
-spanish_rice__mexican,perhaps_other_ingredients,1.0,false,false,,,worldcuisines/food-kb
 spanish_rice__mexican,tomato,1.0,false,false,,,worldcuisines/food-kb
 spanish_rice__mexican,white_rice,1.0,false,false,,,worldcuisines/food-kb
 su_style_noodles__chinese,chicken,1.0,false,false,,,worldcuisines/food-kb
@@ -1534,7 +1490,6 @@ tahu_gejrot__indonesian,chili,1.0,false,false,,,worldcuisines/food-kb
 tahu_gejrot__indonesian,soy_sauce,1.0,false,false,,,worldcuisines/food-kb
 tahu_gejrot__indonesian,thin,1.0,false,false,,,worldcuisines/food-kb
 tahu_gejrot__indonesian,vinegar,1.0,false,false,,,worldcuisines/food-kb
-tahu_sumedang__indonesian,deep_fried_tofu,1.0,false,false,,,worldcuisines/food-kb
 tahu_sumedang__indonesian,separate_green_chili,1.0,false,false,,,worldcuisines/food-kb
 tangyuan__chinese,glutinous_rice_shaped_into_balls,1.0,false,false,,,worldcuisines/food-kb
 tempura__japanese,seafood,1.0,false,false,,,worldcuisines/food-kb
@@ -1578,7 +1533,6 @@ tofu_skin_roll__chinese,pork,1.0,false,false,,,worldcuisines/food-kb
 tofu_skin_roll__chinese,threes,1.0,false,false,,,worldcuisines/food-kb
 tofu_skin_roll__chinese,tofu_skin,1.0,false,false,,,worldcuisines/food-kb
 tofu_skin_roll__chinese,vegetable,1.0,false,false,,,worldcuisines/food-kb
-tokwa_t_baboy__filipino,deep_fried_tofu,1.0,false,false,,,worldcuisines/food-kb
 tokwa_t_baboy__filipino,onion,1.0,false,false,,,worldcuisines/food-kb
 tokwa_t_baboy__filipino,pork_belly,1.0,false,false,,,worldcuisines/food-kb
 tokwa_t_baboy__filipino,pork_broth,1.0,false,false,,,worldcuisines/food-kb
@@ -1588,7 +1542,6 @@ tokwa_t_baboy__filipino,scallions,1.0,false,false,,,worldcuisines/food-kb
 tokwa_t_baboy__filipino,vinegar,1.0,false,false,,,worldcuisines/food-kb
 tokwa_t_baboy__filipino,white_onions,1.0,false,false,,,worldcuisines/food-kb
 tonkatsu__japanese,breaded,1.0,false,false,,,worldcuisines/food-kb
-tonkatsu__japanese,deep_fried_pork_cutlet,1.0,false,false,,,worldcuisines/food-kb
 tonkotsu_ramen__japanese,chicken,1.0,false,false,,,worldcuisines/food-kb
 tonkotsu_ramen__japanese,chicken_carcasses,1.0,false,false,,,worldcuisines/food-kb
 tonkotsu_ramen__japanese,chili_bean_paste,1.0,false,false,,,worldcuisines/food-kb
@@ -1612,7 +1565,6 @@ tsuivan__mongolian,onions,1.0,false,false,,,worldcuisines/food-kb
 tsukemen__japanese,noodles,1.0,false,false,,,worldcuisines/food-kb
 tteok__korean,especially_glutinous,1.0,false,false,,,worldcuisines/food-kb
 tteok__korean,non_glutinous_rice,1.0,false,false,,,worldcuisines/food-kb
-tube_rice_pudding__taiwanese,stir_fried_glutinous_rice_mixture,1.0,false,false,,,worldcuisines/food-kb
 tupig__filipino,coconut_milk,1.0,false,false,,,worldcuisines/food-kb
 tupig__filipino,coconut_strips,1.0,false,false,,,worldcuisines/food-kb
 tupig__filipino,fermented_soaked_glutinous_rice_mixed,1.0,false,false,,,worldcuisines/food-kb
@@ -1677,7 +1629,6 @@ zosui__japanese,dashi,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,either_soy_sauce,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,miso,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,mushrooms,1.0,false,false,,,worldcuisines/food-kb
-zosui__japanese,other_ingredients_such_as_meat,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,pre_cooked_rice,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,seafood,1.0,false,false,,,worldcuisines/food-kb
 zosui__japanese,vegetable,1.0,false,false,,,worldcuisines/food-kb

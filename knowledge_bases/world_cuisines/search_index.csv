@@ -1,14 +1,8 @@
 normalized_term,entity_type,entity_id,source_text,priority
 4 components,ingredient,4_components,4 components,100
-accompanied,ingredient,accompanied,accompanied,100
-accompanied by chili sauce,ingredient,accompanied_by_chili_sauce,accompanied by chili sauce,100
-accompanied by various side dishes,ingredient,accompanied_by_various_side_dishes,accompanied by various side dishes,100
-accompaniments like cucumber slices,ingredient,accompaniments_like_cucumber_slices,accompaniments like cucumber slices,100
-accompaniments such as butter,ingredient,accompaniments_such_as_butter,accompaniments such as butter,100
 added flavorings,ingredient,added_flavorings,added flavorings,100
 added spices,ingredient,added_spices,added spices,100
 addition of raisins,ingredient,addition_of_raisins,addition of raisins,100
-additional optional ingredients vegetable,ingredient,additional_optional_ingredients_vegetable,additional optional ingredients vegetable,100
 additions,ingredient,additions,additions,100
 advocaat,ingredient,advocaat,advocaat,100
 afterwards,ingredient,afterwards,afterwards,100
@@ -16,13 +10,11 @@ airy texture,ingredient,airy_texture,airy texture,100
 almonds,ingredient,almonds,almonds,100
 along,ingredient,along,along,100
 alternatively,ingredient,alternatively,alternatively,100
-among other ingredients,ingredient,among_other_ingredients,among other ingredients,100
 among others,ingredient,among_others,among others,100
 anchovy,ingredient,anchovy,anchovy,100
 angel hair pasta,ingredient,angel_hair_pasta,angel hair pasta,100
 anko bean paste,ingredient,anko_bean_paste,anko bean paste,100
 annatto extract,ingredient,annatto_extract,annatto extract,100
-are stir fried together,ingredient,are_stir_fried_together,are stir fried together,100
 aromatic rice,ingredient,aromatic_rice,aromatic rice,100
 array of distinct curries,ingredient,array_of_distinct_curries,array of distinct curries,100
 arrowroot starch darker color,ingredient,arrowroot_starch_darker_color,arrowroot starch darker color,100
@@ -84,19 +76,16 @@ broccoli along,ingredient,broccoli_along,broccoli along,100
 broth,ingredient,broth,broth,100
 brown color,ingredient,brown_color,brown color,100
 brown gravy,ingredient,brown_gravy,brown gravy,100
-brown rice cooked together,ingredient,brown_rice_cooked_together,brown rice cooked together,100
 brown sugar,ingredient,brown_sugar,brown sugar,100
 brown sugar sauce,ingredient,brown_sugar_sauce,brown sugar sauce,100
 buckwheat flour,ingredient,buckwheat_flour,buckwheat flour,100
 bulgur,ingredient,bulgur,bulgur,100
 buli,ingredient,buli,buli,100
 burdock,ingredient,burdock,burdock,100
-but frequently fried,ingredient,but_frequently_fried,but frequently fried,100
 but they are not compulsory,ingredient,but_they_are_not_compulsory,but they are not compulsory,100
 butter,ingredient,butter,butter,100
 buttermilk,ingredient,buttermilk,buttermilk,100
 cabbage,ingredient,cabbage,cabbage,100
-cabbage as the main ingredients,ingredient,cabbage_as_the_main_ingredients,cabbage as the main ingredients,100
 cabbages,ingredient,cabbages,cabbages,100
 caciocavallo cheese,ingredient,caciocavallo_cheese,caciocavallo cheese,100
 calamansi,ingredient,calamansi,calamansi,100
@@ -164,7 +153,6 @@ condensed milk,ingredient,condensed_milk,condensed milk,100
 condiments like chopped scallion,ingredient,condiments_like_chopped_scallion,condiments like chopped scallion,100
 cooked,ingredient,cooked,cooked,100
 cooking oil,ingredient,cooking_oil,cooking oil,100
-cooking together dried rice,ingredient,cooking_together_dried_rice,cooking together dried rice,100
 cooled soba,ingredient,cooled_soba,cooled soba,100
 coriander,ingredient,coriander,coriander,100
 corm of the konjac plant,ingredient,corm_of_the_konjac_plant,corm of the konjac plant,100
@@ -185,12 +173,10 @@ cream,ingredient,cream,cream,100
 crisp,ingredient,crisp,crisp,100
 crisped rice,ingredient,crisped_rice,crisped rice,100
 crispy crackers,ingredient,crispy_crackers,crispy crackers,100
-crispy fried shallot,ingredient,crispy_fried_shallot,crispy fried shallot,100
 crispy pork skin,ingredient,crispy_pork_skin,crispy pork skin,100
 crullers,ingredient,crullers,crullers,100
 crumbled crunchy puri,ingredient,crumbled_crunchy_puri,crumbled crunchy puri,100
 crushed chicharr n pork rinds,ingredient,crushed_chicharr_n_pork_rinds,crushed chicharr n pork rinds,100
-cubes of pork fat fried,ingredient,cubes_of_pork_fat_fried,cubes of pork fat fried,100
 cucumber,ingredient,cucumber,cucumber,100
 cumin seeds,ingredient,cumin_seeds,cumin seeds,100
 curd,ingredient,curd,curd,100
@@ -207,10 +193,6 @@ dark soy sauce,ingredient,dark_soy_sauce,dark soy sauce,100
 dashi,ingredient,dashi,dashi,100
 date palm jaggery,ingredient,date_palm_jaggery,date palm jaggery,100
 daylily buds,ingredient,daylily_buds,daylily buds,100
-deep fried,ingredient,deep_fried,deep fried,100
-deep fried chili peppers,ingredient,deep_fried_chili_peppers,deep fried chili peppers,100
-deep fried pork cutlet,ingredient,deep_fried_pork_cutlet,deep fried pork cutlet,100
-deep fried tofu,ingredient,deep_fried_tofu,deep fried tofu,100
 deep frying process,ingredient,deep_frying_process,deep frying process,100
 desiccated coconut,ingredient,desiccated_coconut,desiccated coconut,100
 dhal,ingredient,dhal,dhal,100
@@ -268,15 +250,12 @@ fish sauce as condiments,ingredient,fish_sauce_as_condiments,fish sauce as condi
 fish sauce nam pa,ingredient,fish_sauce_nam_pa,fish sauce nam pa,100
 fishcake,ingredient,fishcake,fishcake,100
 flat rice noodles,ingredient,flat_rice_noodles,flat rice noodles,100
-flat rice noodles fried,ingredient,flat_rice_noodles_fried,flat rice noodles fried,100
 flavoring,ingredient,flavoring,flavoring,100
 flavoured,ingredient,flavoured,flavoured,100
 flour,ingredient,flour,flour,100
 food colouring,ingredient,food_colouring,food colouring,100
 formed into cylinders on skewers,ingredient,formed_into_cylinders_on_skewers,formed into cylinders on skewers,100
 fractured rice grains,ingredient,fractured_rice_grains,fractured rice grains,100
-fried,ingredient,fried,fried,100
-fried shrimp krupuk,ingredient,fried_shrimp_krupuk,fried shrimp krupuk,100
 fruit,ingredient,fruit,fruit,100
 fruit juice,ingredient,fruit_juice,fruit juice,100
 fruit preserves,ingredient,fruit_preserves,fruit preserves,100
@@ -359,12 +338,9 @@ including calabaza,ingredient,including_calabaza,including calabaza,100
 including meats,ingredient,including_meats,including meats,100
 indian bay leaf,ingredient,indian_bay_leaf,indian bay leaf,100
 indian spices,ingredient,indian_spices,indian spices,100
-ingredients like fried chicken,ingredient,ingredients_like_fried_chicken,ingredients like fried chicken,100
-ingredients like squid,ingredient,ingredients_like_squid,ingredients like squid,100
 inside a rolled pita,ingredient,inside_a_rolled_pita,inside a rolled pita,100
 iron,ingredient,iron,iron,100
 is flavoured,ingredient,is_flavoured,is flavoured,100
-is often fried,ingredient,is_often_fried,is often fried,100
 is saut ed,ingredient,is_saut_ed,is saut ed,100
 it is shaped into balls,ingredient,it_is_shaped_into_balls,it is shaped into balls,100
 it may also be made,ingredient,it_may_also_be_made,it may also be made,100
@@ -491,7 +467,6 @@ numerous variations,ingredient,numerous_variations,numerous variations,100
 nuts,ingredient,nuts,nuts,100
 offal,ingredient,offal,offal,100
 often,ingredient,often,often,100
-often include other ingredients,ingredient,often_include_other_ingredients,often include other ingredients,100
 often mixed,ingredient,often_mixed,often mixed,100
 oil,ingredient,oil,oil,100
 oily,ingredient,oily,oily,100
@@ -504,9 +479,6 @@ onion,ingredient,onion,onion,100
 onions,ingredient,onions,onions,100
 other condiments,ingredient,other_condiments,other condiments,100
 other garnishes,ingredient,other_garnishes,other garnishes,100
-other ingredients,ingredient,other_ingredients,other ingredients,100
-other ingredients as garnishes,ingredient,other_ingredients_as_garnishes,other ingredients as garnishes,100
-other ingredients such as meat,ingredient,other_ingredients_such_as_meat,other ingredients such as meat,100
 other meats,ingredient,other_meats,other meats,100
 other pulses,ingredient,other_pulses,other pulses,100
 other spices,ingredient,other_spices,other spices,100
@@ -518,7 +490,6 @@ oyster sauce,ingredient,oyster_sauce,oyster sauce,100
 oysters,ingredient,oysters,oysters,100
 padaek,ingredient,padaek,padaek,100
 palm sugar,ingredient,palm_sugar,palm sugar,100
-pan fried crepes usually stuffed,ingredient,pan_fried_crepes_usually_stuffed,pan fried crepes usually stuffed,100
 pandan leaf,ingredient,pandan_leaf,pandan leaf,100
 pandan leaves,ingredient,pandan_leaves,pandan leaves,100
 pandan leaves to add aroma,ingredient,pandan_leaves_to_add_aroma,pandan leaves to add aroma,100
@@ -529,7 +500,6 @@ peanut oil,ingredient,peanut_oil,peanut oil,100
 peanuts,ingredient,peanuts,peanuts,100
 peas,ingredient,peas,peas,100
 pepper,ingredient,pepper,pepper,100
-perhaps other ingredients,ingredient,perhaps_other_ingredients,perhaps other ingredients,100
 phrik nampla,ingredient,phrik_nampla,phrik nampla,100
 pickled bamboo shoot,ingredient,pickled_bamboo_shoot,pickled bamboo shoot,100
 pickled bean curd,ingredient,pickled_bean_curd,pickled bean curd,100
@@ -614,7 +584,6 @@ rice flour kneaded,ingredient,rice_flour_kneaded,rice flour kneaded,100
 rice mixed,ingredient,rice_mixed,rice mixed,100
 rice noodles,ingredient,rice_noodles,rice noodles,100
 rice noodles rice vermicelli,ingredient,rice_noodles_rice_vermicelli,rice noodles rice vermicelli,100
-rice noodles stir fried,ingredient,rice_noodles_stir_fried,rice noodles stir fried,100
 rice powder,ingredient,rice_powder,rice powder,100
 rice usually basmati,ingredient,rice_usually_basmati,rice usually basmati,100
 rice vermicelli,ingredient,rice_vermicelli,rice vermicelli,100
@@ -653,7 +622,6 @@ sauces,ingredient,sauces,sauces,100
 sausage,ingredient,sausage,sausage,100
 savory filling,ingredient,savory_filling,savory filling,100
 savory filling on the inside,ingredient,savory_filling_on_the_inside,savory filling on the inside,100
-savory ingredients,ingredient,savory_ingredients,savory ingredients,100
 savory sauce,ingredient,savory_sauce,savory sauce,100
 savory stuffing,ingredient,savory_stuffing,savory stuffing,100
 scallion oil,ingredient,scallion_oil,scallion oil,100
@@ -726,7 +694,6 @@ sometimes egg,ingredient,sometimes_egg,sometimes egg,100
 sometimes fish balls,ingredient,sometimes_fish_balls,sometimes fish balls,100
 sometimes mixed,ingredient,sometimes_mixed,sometimes mixed,100
 sometimes nutmeg,ingredient,sometimes_nutmeg,sometimes nutmeg,100
-sometimes other ingredients,ingredient,sometimes_other_ingredients,sometimes other ingredients,100
 sometimes syrup,ingredient,sometimes_syrup,sometimes syrup,100
 sometimes tomatoes,ingredient,sometimes_tomatoes,sometimes tomatoes,100
 sometimes vegetable,ingredient,sometimes_vegetable,sometimes vegetable,100
@@ -760,14 +727,10 @@ squid slices,ingredient,squid_slices,squid slices,100
 star anise,ingredient,star_anise,star anise,100
 starch,ingredient,starch,starch,100
 starch derived from peas,ingredient,starch_derived_from_peas,starch derived from peas,100
-starch of various ingredients,ingredient,starch_of_various_ingredients,starch of various ingredients,100
 starchy banana,ingredient,starchy_banana,starchy banana,100
 stew spooned on top,ingredient,stew_spooned_on_top,stew spooned on top,100
 sticky rice,ingredient,sticky_rice,sticky rice,100
 sticky sweet texture,ingredient,sticky_sweet_texture,sticky sweet texture,100
-stir fried glutinous rice mixture,ingredient,stir_fried_glutinous_rice_mixture,stir fried glutinous rice mixture,100
-stir fried kimchi,ingredient,stir_fried_kimchi,stir fried kimchi,100
-stir fried wide rice noodles,ingredient,stir_fried_wide_rice_noodles,stir fried wide rice noodles,100
 stir frying beef,ingredient,stir_frying_beef,stir frying beef,100
 stock,ingredient,stock,stock,100
 straw mushrooms,ingredient,straw_mushrooms,straw mushrooms,100
@@ -830,7 +793,6 @@ thin slice of kamaboko,ingredient,thin_slice_of_kamaboko,thin slice of kamaboko,
 thin slices of ham,ingredient,thin_slices_of_ham,thin slices of ham,100
 thin yellow noodles,ingredient,thin_yellow_noodles,thin yellow noodles,100
 thinly sliced sour green mango,ingredient,thinly_sliced_sour_green_mango,thinly sliced sour green mango,100
-three main ingredients,ingredient,three_main_ingredients,three main ingredients,100
 threes,ingredient,threes,threes,100
 tkemali,ingredient,tkemali,tkemali,100
 tklapi,ingredient,tklapi,tklapi,100
@@ -927,15 +889,9 @@ yoghurt,ingredient,yoghurt,yoghurt,100
 zhajiang,ingredient,zhajiang,zhajiang,100
 zucchini,ingredient,zucchini,zucchini,100
 4 components,ingredient,4_components,4 components,80
-accompanied,ingredient,accompanied,accompanied,80
-accompanied by chili sauce,ingredient,accompanied_by_chili_sauce,accompanied by chili sauce,80
-accompanied by various side dishes,ingredient,accompanied_by_various_side_dishes,accompanied by various side dishes,80
-accompaniments like cucumber slices,ingredient,accompaniments_like_cucumber_slices,accompaniments like cucumber slices,80
-accompaniments such as butter,ingredient,accompaniments_such_as_butter,accompaniments such as butter,80
 added flavorings,ingredient,added_flavorings,added flavorings,80
 added spices,ingredient,added_spices,added spices,80
 the addition of raisins,ingredient,addition_of_raisins,the addition of raisins,80
-additional optional ingredients vegetable,ingredient,additional_optional_ingredients_vegetable,additional optional ingredients Vegetable,80
 various additions,ingredient,additions,various additions,80
 advocaat,ingredient,advocaat,advocaat,80
 afterwards,ingredient,afterwards,afterwards,80
@@ -943,13 +899,11 @@ airy texture,ingredient,airy_texture,airy texture,80
 almonds,ingredient,almonds,almonds,80
 along,ingredient,along,along,80
 alternatively,ingredient,alternatively,alternatively,80
-among other ingredients,ingredient,among_other_ingredients,among other ingredients,80
 among others,ingredient,among_others,among others,80
 anchovy,ingredient,anchovy,anchovy,80
 angel hair pasta),ingredient,angel_hair_pasta,angel hair pasta),80
 anko bean paste,ingredient,anko_bean_paste,anko bean paste,80
 annatto extract,ingredient,annatto_extract,annatto extract,80
-are stir-fried together,ingredient,are_stir_fried_together,are stir-fried together,80
 aromatic rice,ingredient,aromatic_rice,aromatic rice,80
 an array of distinct curries,ingredient,array_of_distinct_curries,an array of distinct curries,80
 arrowroot starch (darker color,ingredient,arrowroot_starch_darker_color,arrowroot starch (darker color,80
@@ -1016,19 +970,16 @@ a small amount of broth,ingredient,broth,a small amount of broth,80
 broth,ingredient,broth,broth,80
 brown color,ingredient,brown_color,brown color,80
 brown gravy,ingredient,brown_gravy,brown gravy,80
-brown rice cooked together,ingredient,brown_rice_cooked_together,brown rice cooked together,80
 brown sugar,ingredient,brown_sugar,brown sugar,80
 brown sugar sauce,ingredient,brown_sugar_sauce,brown sugar sauce,80
 buckwheat flour,ingredient,buckwheat_flour,buckwheat flour,80
 bulgur,ingredient,bulgur,bulgur,80
 buli,ingredient,buli,buli,80
 burdock,ingredient,burdock,burdock,80
-but frequently fried,ingredient,but_frequently_fried,but frequently fried,80
 but they are not compulsory,ingredient,but_they_are_not_compulsory,but they are not compulsory,80
 butter,ingredient,butter,butter,80
 buttermilk,ingredient,buttermilk,buttermilk,80
 cabbage,ingredient,cabbage,cabbage,80
-cabbage as the main ingredients,ingredient,cabbage_as_the_main_ingredients,cabbage as the main ingredients,80
 cabbages,ingredient,cabbages,cabbages,80
 caciocavallo cheese,ingredient,caciocavallo_cheese,caciocavallo cheese,80
 calamansi,ingredient,calamansi,calamansi,80
@@ -1098,7 +1049,6 @@ condensed milk,ingredient,condensed_milk,condensed milk,80
 condiments like chopped scallion,ingredient,condiments_like_chopped_scallion,condiments like chopped scallion,80
 cooked,ingredient,cooked,cooked,80
 cooking oil,ingredient,cooking_oil,cooking oil,80
-cooking together dried rice,ingredient,cooking_together_dried_rice,cooking together dried rice,80
 cooled soba,ingredient,cooled_soba,cooled soba,80
 coriander,ingredient,coriander,coriander,80
 the corm of the konjac plant,ingredient,corm_of_the_konjac_plant,the corm of the konjac plant,80
@@ -1119,12 +1069,10 @@ cream,ingredient,cream,cream,80
 crisp,ingredient,crisp,crisp,80
 crisped rice,ingredient,crisped_rice,crisped rice,80
 crispy crackers,ingredient,crispy_crackers,crispy crackers,80
-crispy fried shallot,ingredient,crispy_fried_shallot,crispy fried shallot,80
 crispy pork skin,ingredient,crispy_pork_skin,crispy pork skin,80
 crullers,ingredient,crullers,crullers,80
 crumbled crunchy puri,ingredient,crumbled_crunchy_puri,crumbled crunchy puri,80
 crushed chicharrón (pork rinds),ingredient,crushed_chicharr_n_pork_rinds,crushed chicharrón (pork rinds),80
-cubes of pork fat fried,ingredient,cubes_of_pork_fat_fried,cubes of pork fat fried,80
 cucumber,ingredient,cucumber,cucumber,80
 sliced cucumber,ingredient,cucumber,sliced cucumber,80
 cumin seeds,ingredient,cumin_seeds,cumin seeds,80
@@ -1142,10 +1090,6 @@ dark soy sauce,ingredient,dark_soy_sauce,dark soy sauce,80
 dashi,ingredient,dashi,dashi,80
 date palm jaggery,ingredient,date_palm_jaggery,date palm jaggery,80
 dried daylily buds,ingredient,daylily_buds,dried daylily buds,80
-deep-fried,ingredient,deep_fried,deep-fried,80
-deep-fried chili peppers,ingredient,deep_fried_chili_peppers,deep-fried chili peppers,80
-deep-fried pork cutlet,ingredient,deep_fried_pork_cutlet,deep-fried pork cutlet,80
-deep-fried tofu,ingredient,deep_fried_tofu,deep-fried tofu,80
 deep frying process,ingredient,deep_frying_process,deep frying process,80
 desiccated coconut,ingredient,desiccated_coconut,desiccated coconut,80
 dhal,ingredient,dhal,dhal,80
@@ -1213,15 +1157,12 @@ fish sauce as condiments,ingredient,fish_sauce_as_condiments,fish sauce as condi
 "fish sauce (""nam pa"")",ingredient,fish_sauce_nam_pa,"fish sauce (""nam pa"")",80
 fishcake,ingredient,fishcake,fishcake,80
 flat rice noodles),ingredient,flat_rice_noodles,flat rice noodles),80
-flat rice noodles fried,ingredient,flat_rice_noodles_fried,flat rice noodles fried,80
 flavoring,ingredient,flavoring,flavoring,80
 flavoured,ingredient,flavoured,flavoured,80
 flour,ingredient,flour,flour,80
 food colouring,ingredient,food_colouring,food colouring,80
 formed into cylinders on skewers,ingredient,formed_into_cylinders_on_skewers,formed into cylinders on skewers,80
 fractured rice grains,ingredient,fractured_rice_grains,fractured rice grains,80
-fried,ingredient,fried,fried,80
-fried-shrimp krupuk,ingredient,fried_shrimp_krupuk,fried-shrimp krupuk,80
 fruit,ingredient,fruit,fruit,80
 fruit juice,ingredient,fruit_juice,fruit juice,80
 fruit preserves,ingredient,fruit_preserves,fruit preserves,80
@@ -1306,12 +1247,9 @@ including calabaza,ingredient,including_calabaza,including calabaza,80
 including meats,ingredient,including_meats,including meats,80
 indian bay leaf,ingredient,indian_bay_leaf,Indian bay leaf,80
 indian spices,ingredient,indian_spices,Indian spices,80
-ingredients like fried chicken,ingredient,ingredients_like_fried_chicken,ingredients like fried chicken,80
-ingredients like squid,ingredient,ingredients_like_squid,ingredients like squid,80
 inside a rolled pita,ingredient,inside_a_rolled_pita,inside a rolled pita,80
 iron,ingredient,iron,iron,80
 is flavoured,ingredient,is_flavoured,is flavoured,80
-is often fried,ingredient,is_often_fried,is often fried,80
 is sautéed,ingredient,is_saut_ed,is sautéed,80
 it is shaped into balls,ingredient,it_is_shaped_into_balls,it is shaped into balls,80
 it may also be made,ingredient,it_may_also_be_made,it may also be made,80
@@ -1447,7 +1385,6 @@ numerous variations,ingredient,numerous_variations,numerous variations,80
 nuts,ingredient,nuts,nuts,80
 offal,ingredient,offal,offal,80
 often,ingredient,often,often,80
-often include other ingredients,ingredient,often_include_other_ingredients,often include other ingredients,80
 often mixed,ingredient,often_mixed,often mixed,80
 oil,ingredient,oil,oil,80
 oily,ingredient,oily,oily,80
@@ -1464,10 +1401,6 @@ onions,ingredient,onions,onions,80
 onions),ingredient,onions,onions),80
 other condiments,ingredient,other_condiments,other condiments,80
 other garnishes,ingredient,other_garnishes,other garnishes,80
-other ingredients,ingredient,other_ingredients,other ingredients,80
-the other ingredients,ingredient,other_ingredients,the other ingredients,80
-other ingredients as garnishes,ingredient,other_ingredients_as_garnishes,other ingredients as garnishes,80
-other ingredients such as meat,ingredient,other_ingredients_such_as_meat,other ingredients such as meat,80
 other meats,ingredient,other_meats,other meats,80
 other pulses,ingredient,other_pulses,other pulses,80
 some other spices,ingredient,other_spices,some other spices,80
@@ -1479,7 +1412,6 @@ oyster sauce,ingredient,oyster_sauce,oyster sauce,80
 oysters,ingredient,oysters,oysters,80
 padaek,ingredient,padaek,padaek,80
 palm sugar,ingredient,palm_sugar,palm sugar,80
-pan fried crepes usually stuffed,ingredient,pan_fried_crepes_usually_stuffed,pan fried crepes usually stuffed,80
 pandan leaf,ingredient,pandan_leaf,pandan leaf,80
 pandan leaves,ingredient,pandan_leaves,pandan leaves,80
 pandan leaves to add aroma,ingredient,pandan_leaves_to_add_aroma,pandan leaves to add aroma,80
@@ -1491,7 +1423,6 @@ peanuts,ingredient,peanuts,peanuts,80
 peas,ingredient,peas,peas,80
 ground pepper,ingredient,pepper,ground pepper,80
 pepper,ingredient,pepper,pepper,80
-perhaps other ingredients,ingredient,perhaps_other_ingredients,perhaps other ingredients,80
 phrik nampla,ingredient,phrik_nampla,phrik nampla,80
 pickled bamboo shoot,ingredient,pickled_bamboo_shoot,pickled bamboo shoot,80
 pickled bean curd,ingredient,pickled_bean_curd,pickled bean curd,80
@@ -1583,7 +1514,6 @@ rice flour kneaded,ingredient,rice_flour_kneaded,rice flour kneaded,80
 rice mixed,ingredient,rice_mixed,rice mixed,80
 rice noodles,ingredient,rice_noodles,rice noodles,80
 rice noodles (rice vermicelli,ingredient,rice_noodles_rice_vermicelli,rice noodles (rice vermicelli,80
-rice noodles stir-fried,ingredient,rice_noodles_stir_fried,rice noodles stir-fried,80
 rice powder,ingredient,rice_powder,rice powder,80
 rice (usually basmati),ingredient,rice_usually_basmati,rice (usually basmati),80
 rice vermicelli,ingredient,rice_vermicelli,rice vermicelli,80
@@ -1623,7 +1553,6 @@ sauces,ingredient,sauces,sauces,80
 sausage,ingredient,sausage,sausage,80
 a savory filling,ingredient,savory_filling,a savory filling,80
 savory filling on the inside,ingredient,savory_filling_on_the_inside,savory filling on the inside,80
-savory ingredients,ingredient,savory_ingredients,savory ingredients,80
 savory sauce,ingredient,savory_sauce,savory sauce,80
 savory stuffing,ingredient,savory_stuffing,savory stuffing,80
 scallion oil,ingredient,scallion_oil,scallion oil,80
@@ -1701,7 +1630,6 @@ sometimes egg,ingredient,sometimes_egg,sometimes egg,80
 sometimes fish balls,ingredient,sometimes_fish_balls,sometimes fish balls,80
 sometimes mixed,ingredient,sometimes_mixed,sometimes mixed,80
 sometimes nutmeg,ingredient,sometimes_nutmeg,sometimes nutmeg,80
-sometimes other ingredients,ingredient,sometimes_other_ingredients,sometimes other ingredients,80
 sometimes syrup,ingredient,sometimes_syrup,sometimes syrup,80
 sometimes tomatoes,ingredient,sometimes_tomatoes,sometimes tomatoes,80
 sometimes vegetable,ingredient,sometimes_vegetable,sometimes Vegetable,80
@@ -1736,14 +1664,10 @@ squid slices,ingredient,squid_slices,squid slices,80
 star anise,ingredient,star_anise,star anise,80
 starch,ingredient,starch,starch,80
 starch derived from peas,ingredient,starch_derived_from_peas,starch derived from peas,80
-starch of various ingredients,ingredient,starch_of_various_ingredients,starch of various ingredients,80
 starchy banana,ingredient,starchy_banana,starchy banana,80
 a stew spooned on top,ingredient,stew_spooned_on_top,a stew spooned on top,80
 sticky rice,ingredient,sticky_rice,sticky rice,80
 sticky sweet texture,ingredient,sticky_sweet_texture,sticky sweet texture,80
-a stir-fried glutinous rice mixture,ingredient,stir_fried_glutinous_rice_mixture,a stir-fried glutinous rice mixture,80
-stir-fried kimchi,ingredient,stir_fried_kimchi,stir-fried kimchi,80
-stir-fried wide rice noodles,ingredient,stir_fried_wide_rice_noodles,stir-fried wide rice noodles,80
 stir-frying beef,ingredient,stir_frying_beef,stir-frying beef,80
 stock,ingredient,stock,stock,80
 straw mushrooms,ingredient,straw_mushrooms,straw mushrooms,80
@@ -1808,7 +1732,6 @@ a thin slice of kamaboko,ingredient,thin_slice_of_kamaboko,a thin slice of kamab
 thin slices of ham,ingredient,thin_slices_of_ham,thin slices of ham,80
 thin yellow noodles,ingredient,thin_yellow_noodles,thin yellow noodles,80
 thinly sliced sour green mango,ingredient,thinly_sliced_sour_green_mango,thinly sliced sour green mango,80
-three main ingredients,ingredient,three_main_ingredients,three main ingredients,80
 threes,ingredient,threes,threes,80
 tkemali,ingredient,tkemali,tkemali,80
 tklapi,ingredient,tklapi,tklapi,80

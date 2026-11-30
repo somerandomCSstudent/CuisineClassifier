@@ -1,989 +1,950 @@
 alias_id,ingredient_id,alias,alias_type,language,match_priority,verified
 ingredient_alias_1,4_components,4 components,imported,en,80,false
-ingredient_alias_2,accompanied,accompanied,imported,en,80,false
-ingredient_alias_3,accompanied_by_chili_sauce,accompanied by chili sauce,imported,en,80,false
-ingredient_alias_4,accompanied_by_various_side_dishes,accompanied by various side dishes,imported,en,80,false
-ingredient_alias_5,accompaniments_like_cucumber_slices,accompaniments like cucumber slices,imported,en,80,false
-ingredient_alias_6,accompaniments_such_as_butter,accompaniments such as butter,imported,en,80,false
-ingredient_alias_7,added_flavorings,added flavorings,imported,en,80,false
-ingredient_alias_8,added_spices,added spices,imported,en,80,false
-ingredient_alias_9,addition_of_raisins,the addition of raisins,imported,en,80,false
-ingredient_alias_10,additional_optional_ingredients_vegetable,additional optional ingredients Vegetable,imported,en,80,false
-ingredient_alias_11,additions,various additions,imported,en,80,false
-ingredient_alias_12,advocaat,advocaat,imported,en,80,false
-ingredient_alias_13,afterwards,afterwards,imported,en,80,false
-ingredient_alias_14,airy_texture,airy texture,imported,en,80,false
-ingredient_alias_15,almonds,almonds,imported,en,80,false
-ingredient_alias_16,along,along,imported,en,80,false
-ingredient_alias_17,alternatively,alternatively,imported,en,80,false
-ingredient_alias_18,among_other_ingredients,among other ingredients,imported,en,80,false
-ingredient_alias_19,among_others,among others,imported,en,80,false
-ingredient_alias_20,anchovy,anchovy,imported,en,80,false
-ingredient_alias_21,angel_hair_pasta,angel hair pasta),imported,en,80,false
-ingredient_alias_22,anko_bean_paste,anko bean paste,imported,en,80,false
-ingredient_alias_23,annatto_extract,annatto extract,imported,en,80,false
-ingredient_alias_24,are_stir_fried_together,are stir-fried together,imported,en,80,false
-ingredient_alias_25,aromatic_rice,aromatic rice,imported,en,80,false
-ingredient_alias_26,array_of_distinct_curries,an array of distinct curries,imported,en,80,false
-ingredient_alias_27,arrowroot_starch_darker_color,arrowroot starch (darker color,imported,en,80,false
-ingredient_alias_28,asam_tamarind,asam (tamarind,imported,en,80,false
-ingredient_alias_29,assortment_of_indian_spices,an assortment of Indian spices,imported,en,80,false
-ingredient_alias_30,b_chamel_sauce,béchamel sauce,imported,en,80,false
-ingredient_alias_31,bacon,sliced bacon,imported,en,80,false
-ingredient_alias_32,badi,badi,imported,en,80,false
-ingredient_alias_33,bajra,bajra,imported,en,80,false
-ingredient_alias_34,baking_powder,baking powder,imported,en,80,false
-ingredient_alias_35,baking_soda,baking soda,imported,en,80,false
-ingredient_alias_36,bakso_meatballs,sliced bakso (meatballs),imported,en,80,false
-ingredient_alias_37,bamboo,bamboo,imported,en,80,false
-ingredient_alias_38,banana_leaves,banana leaves,imported,en,80,false
-ingredient_alias_39,basella,basella,imported,en,80,false
-ingredient_alias_40,basil,basil,imported,en,80,false
-ingredient_alias_41,batter,batter,imported,en,80,false
-ingredient_alias_42,batter_consisting_of_rice_flour,a batter consisting of rice flour,imported,en,80,false
-ingredient_alias_43,batter_of_eggs,a batter of eggs,imported,en,80,false
-ingredient_alias_44,bean_curd_skin,bean curd skin,imported,en,80,false
-ingredient_alias_45,bean_sprouts,bean sprouts,imported,en,80,false
-ingredient_alias_46,beans,beans,imported,en,80,false
-ingredient_alias_47,beans,beans),imported,en,80,false
-ingredient_alias_48,beans_either_whole,cooked beans (either whole,imported,en,80,false
-ingredient_alias_49,beans_embedded_throughout_the_cake,beans embedded throughout the cake,imported,en,80,false
-ingredient_alias_50,beaten_eggs,beaten eggs,imported,en,80,false
-ingredient_alias_51,beef,beef,imported,en,80,false
-ingredient_alias_52,beef,beef),imported,en,80,false
-ingredient_alias_53,beef,ground beef,imported,en,80,false
-ingredient_alias_54,beef,the beef,imported,en,80,false
-ingredient_alias_55,beef_floss,beef floss,imported,en,80,false
-ingredient_alias_56,beef_offal,beef offal,imported,en,80,false
-ingredient_alias_57,beef_stew,beef stew,imported,en,80,false
-ingredient_alias_58,belachan,belachan,imported,en,80,false
-ingredient_alias_59,bell_pepper,bell pepper,imported,en,80,false
-ingredient_alias_60,bell_peppers,bell peppers,imported,en,80,false
-ingredient_alias_61,bergedel,bergedel,imported,en,80,false
-ingredient_alias_62,bird_chilies,fried dried bird chilies,imported,en,80,false
-ingredient_alias_63,black_eyed_peas,black-eyed peas,imported,en,80,false
-ingredient_alias_64,black_glutinous_rice_porridge,black glutinous rice porridge,imported,en,80,false
-ingredient_alias_65,black_lentils,black lentils,imported,en,80,false
-ingredient_alias_66,black_mushroom,black mushroom,imported,en,80,false
-ingredient_alias_67,black_pepper,black pepper,imported,en,80,false
-ingredient_alias_68,black_pepper_pods,fresh black pepper pods,imported,en,80,false
-ingredient_alias_69,blend_of_spices,a blend of spices,imported,en,80,false
-ingredient_alias_70,blends_of_vegetable,various blends of Vegetable,imported,en,80,false
-ingredient_alias_71,blond_roux,blond roux,imported,en,80,false
-ingredient_alias_72,blood,blood,imported,en,80,false
-ingredient_alias_73,blue_colored_rice,blue-colored rice,imported,en,80,false
-ingredient_alias_74,boiling_water,boiling water,imported,en,80,false
-ingredient_alias_75,bok_choy,bok choy,imported,en,80,false
-ingredient_alias_76,bombay_mix,Bombay mix,imported,en,80,false
-ingredient_alias_77,bonito_flakes,bonito flakes,imported,en,80,false
-ingredient_alias_78,both,both,imported,en,80,false
-ingredient_alias_79,both_pork,both pork,imported,en,80,false
-ingredient_alias_80,breadcrumbs,breadcrumbs,imported,en,80,false
-ingredient_alias_81,breaded,a breaded,imported,en,80,false
-ingredient_alias_82,bright_red_suspension,bright red suspension,imported,en,80,false
-ingredient_alias_83,brinjal,brinjal,imported,en,80,false
-ingredient_alias_84,broad_rice_noodles,broad rice noodles,imported,en,80,false
-ingredient_alias_85,broccoli,broccoli,imported,en,80,false
-ingredient_alias_86,broccoli_along,finely chopped broccoli along,imported,en,80,false
-ingredient_alias_87,broth,a small amount of broth,imported,en,80,false
-ingredient_alias_88,broth,broth,imported,en,80,false
-ingredient_alias_89,brown_color,brown color,imported,en,80,false
-ingredient_alias_90,brown_gravy,brown gravy,imported,en,80,false
-ingredient_alias_91,brown_rice_cooked_together,brown rice cooked together,imported,en,80,false
-ingredient_alias_92,brown_sugar,brown sugar,imported,en,80,false
-ingredient_alias_93,brown_sugar_sauce,brown sugar sauce,imported,en,80,false
-ingredient_alias_94,buckwheat_flour,buckwheat flour,imported,en,80,false
-ingredient_alias_95,bulgur,bulgur,imported,en,80,false
-ingredient_alias_96,buli,buli,imported,en,80,false
-ingredient_alias_97,burdock,burdock,imported,en,80,false
-ingredient_alias_98,but_frequently_fried,but frequently fried,imported,en,80,false
-ingredient_alias_99,but_they_are_not_compulsory,but they are not compulsory,imported,en,80,false
-ingredient_alias_100,butter,butter,imported,en,80,false
-ingredient_alias_101,buttermilk,buttermilk,imported,en,80,false
-ingredient_alias_102,cabbage,cabbage,imported,en,80,false
-ingredient_alias_103,cabbage_as_the_main_ingredients,cabbage as the main ingredients,imported,en,80,false
-ingredient_alias_104,cabbages,cabbages,imported,en,80,false
-ingredient_alias_105,caciocavallo_cheese,caciocavallo cheese,imported,en,80,false
-ingredient_alias_106,calamansi,calamansi,imported,en,80,false
-ingredient_alias_107,candlenut,candlenut,imported,en,80,false
-ingredient_alias_108,cane_sugar,cane sugar,imported,en,80,false
-ingredient_alias_109,cardamom,cardamom,imported,en,80,false
-ingredient_alias_110,carrot,carrot,imported,en,80,false
-ingredient_alias_111,carrots,carrots,imported,en,80,false
-ingredient_alias_112,carrots,carrots),imported,en,80,false
-ingredient_alias_113,cassava,cassava,imported,en,80,false
-ingredient_alias_114,cassava,dried cassava,imported,en,80,false
-ingredient_alias_115,cassava_cakes,cassava cakes,imported,en,80,false
-ingredient_alias_116,caviar,caviar,imported,en,80,false
-ingredient_alias_117,cayenne_based_seasoning,cayenne-based seasoning,imported,en,80,false
-ingredient_alias_118,celery,celery,imported,en,80,false
-ingredient_alias_119,cheese,cheese,imported,en,80,false
-ingredient_alias_120,cherries,cherries,imported,en,80,false
-ingredient_alias_121,cherry_plum_pur_e,cherry plum purée,imported,en,80,false
-ingredient_alias_122,chestnuts,chestnuts,imported,en,80,false
-ingredient_alias_123,chewier_than_buckwheat_noodles,chewier than buckwheat noodles),imported,en,80,false
-ingredient_alias_124,chicken,chicken,imported,en,80,false
-ingredient_alias_125,chicken_carcasses,chicken carcasses,imported,en,80,false
-ingredient_alias_126,chicken_cooked,chicken cooked,imported,en,80,false
-ingredient_alias_127,chicken_curry,chicken curry,imported,en,80,false
-ingredient_alias_128,chicken_rendang,chicken rendang,imported,en,80,false
-ingredient_alias_129,chicken_skin,chicken skin,imported,en,80,false
-ingredient_alias_130,chicken_stewed_in_soy_sauce,chicken stewed in soy sauce,imported,en,80,false
-ingredient_alias_131,chickpea_flour,chickpea flour,imported,en,80,false
-ingredient_alias_132,chickpeas,chickpeas,imported,en,80,false
-ingredient_alias_133,chik,chik),imported,en,80,false
-ingredient_alias_134,chili,chili,imported,en,80,false
-ingredient_alias_135,chili_bean_paste,chili bean paste,imported,en,80,false
-ingredient_alias_136,chili_oil,chili oil,imported,en,80,false
-ingredient_alias_137,chili_paste,chili paste),imported,en,80,false
-ingredient_alias_138,chili_peppers,chili peppers,imported,en,80,false
-ingredient_alias_139,chili_powder,chili powder,imported,en,80,false
-ingredient_alias_140,chilies,chilies,imported,en,80,false
-ingredient_alias_141,chilis,chilis,imported,en,80,false
-ingredient_alias_142,chilli,chilli,imported,en,80,false
-ingredient_alias_143,chillies,chillies,imported,en,80,false
-ingredient_alias_144,chinese_cabbage,Chinese cabbage,imported,en,80,false
-ingredient_alias_145,chives,chives,imported,en,80,false
-ingredient_alias_146,chunjang,chunjang,imported,en,80,false
-ingredient_alias_147,chunks_of_chicken,chunks of chicken,imported,en,80,false
-ingredient_alias_148,cilantro,cilantro,imported,en,80,false
-ingredient_alias_149,cinnamon,cinnamon,imported,en,80,false
-ingredient_alias_150,clarified_butter_most_often_ghee,clarified butter (most often ghee),imported,en,80,false
-ingredient_alias_151,coated,coated,imported,en,80,false
-ingredient_alias_152,coated_in_flaked_coconut,coated in flaked coconut,imported,en,80,false
-ingredient_alias_153,coconut,coconut,imported,en,80,false
-ingredient_alias_154,coconut_chutney,coconut chutney,imported,en,80,false
-ingredient_alias_155,coconut_cream,coconut cream,imported,en,80,false
-ingredient_alias_156,coconut_leaves,coconut leaves,imported,en,80,false
-ingredient_alias_157,coconut_milk,coconut milk,imported,en,80,false
-ingredient_alias_158,coconut_milk_broth,coconut milk broth,imported,en,80,false
-ingredient_alias_159,coconut_milk_broth_thickened,coconut milk broth thickened,imported,en,80,false
-ingredient_alias_160,coconut_shavings,coconut shavings,imported,en,80,false
-ingredient_alias_161,coconut_strips,coconut strips,imported,en,80,false
-ingredient_alias_162,cold,a cold,imported,en,80,false
-ingredient_alias_163,cold_broth,cold broth,imported,en,80,false
-ingredient_alias_164,cold_noodles_made_from_wheat,cold noodles made from wheat,imported,en,80,false
-ingredient_alias_165,collard_greens,collard greens,imported,en,80,false
-ingredient_alias_166,coloring,coloring,imported,en,80,false
-ingredient_alias_167,coloured_green,coloured green,imported,en,80,false
-ingredient_alias_168,combination_of_dried_shrimps,a combination of dried shrimps,imported,en,80,false
-ingredient_alias_169,condensed_milk,condensed milk,imported,en,80,false
-ingredient_alias_170,condiments_like_chopped_scallion,condiments like chopped scallion,imported,en,80,false
-ingredient_alias_171,cooked,cooked,imported,en,80,false
-ingredient_alias_172,cooking_oil,cooking oil,imported,en,80,false
-ingredient_alias_173,cooking_together_dried_rice,cooking together dried rice,imported,en,80,false
-ingredient_alias_174,cooled_soba,cooled soba,imported,en,80,false
-ingredient_alias_175,coriander,coriander,imported,en,80,false
-ingredient_alias_176,corm_of_the_konjac_plant,the corm of the konjac plant,imported,en,80,false
-ingredient_alias_177,corn,corn,imported,en,80,false
-ingredient_alias_178,corn_cooked_in_one_pot,corn cooked in one pot,imported,en,80,false
-ingredient_alias_179,corn_flour,corn flour,imported,en,80,false
-ingredient_alias_180,corn_starch,corn starch,imported,en,80,false
-ingredient_alias_181,cornmeal,cornmeal,imported,en,80,false
-ingredient_alias_182,cornstarch,cornstarch,imported,en,80,false
-ingredient_alias_183,cottage_cheese,cottage cheese,imported,en,80,false
-ingredient_alias_184,cowpeas,cowpeas,imported,en,80,false
-ingredient_alias_185,cr_pe,crêpe,imported,en,80,false
-ingredient_alias_186,crab,crab,imported,en,80,false
-ingredient_alias_187,crab_are_all_common,crab are all common),imported,en,80,false
-ingredient_alias_188,cracked_wheat,cracked wheat,imported,en,80,false
-ingredient_alias_189,crawfish,crawfish,imported,en,80,false
-ingredient_alias_190,cream,cream,imported,en,80,false
-ingredient_alias_191,crisp,crisp,imported,en,80,false
-ingredient_alias_192,crisped_rice,crisped rice,imported,en,80,false
-ingredient_alias_193,crispy_crackers,crispy crackers,imported,en,80,false
-ingredient_alias_194,crispy_fried_shallot,crispy fried shallot,imported,en,80,false
-ingredient_alias_195,crispy_pork_skin,crispy pork skin,imported,en,80,false
-ingredient_alias_196,crullers,crullers,imported,en,80,false
-ingredient_alias_197,crumbled_crunchy_puri,crumbled crunchy puri,imported,en,80,false
-ingredient_alias_198,crushed_chicharr_n_pork_rinds,crushed chicharrón (pork rinds),imported,en,80,false
-ingredient_alias_199,cubes_of_pork_fat_fried,cubes of pork fat fried,imported,en,80,false
-ingredient_alias_200,cucumber,cucumber,imported,en,80,false
-ingredient_alias_201,cucumber,sliced cucumber,imported,en,80,false
-ingredient_alias_202,cumin_seeds,cumin seeds,imported,en,80,false
-ingredient_alias_203,curd,curd,imported,en,80,false
-ingredient_alias_204,curried_beef,curried beef,imported,en,80,false
-ingredient_alias_205,curried_chicken,curried chicken,imported,en,80,false
-ingredient_alias_206,curry_leaves,fried curry leaves,imported,en,80,false
-ingredient_alias_207,curry_sauce,curry sauce,imported,en,80,false
-ingredient_alias_208,curry_spices,various curry spices,imported,en,80,false
-ingredient_alias_209,cut_up,cut up,imported,en,80,false
-ingredient_alias_210,cutlery,cutlery,imported,en,80,false
-ingredient_alias_211,cuttlefish,cuttlefish,imported,en,80,false
-ingredient_alias_212,dairy_products,dairy products,imported,en,80,false
-ingredient_alias_213,dark_soy_sauce,dark soy sauce,imported,en,80,false
-ingredient_alias_214,dashi,dashi,imported,en,80,false
-ingredient_alias_215,date_palm_jaggery,date palm jaggery,imported,en,80,false
-ingredient_alias_216,daylily_buds,dried daylily buds,imported,en,80,false
-ingredient_alias_217,deep_fried,deep-fried,imported,en,80,false
-ingredient_alias_218,deep_fried_chili_peppers,deep-fried chili peppers,imported,en,80,false
-ingredient_alias_219,deep_fried_pork_cutlet,deep-fried pork cutlet,imported,en,80,false
-ingredient_alias_220,deep_fried_tofu,deep-fried tofu,imported,en,80,false
-ingredient_alias_221,deep_frying_process,deep frying process,imported,en,80,false
-ingredient_alias_222,desiccated_coconut,desiccated coconut,imported,en,80,false
-ingredient_alias_223,dhal,dhal,imported,en,80,false
-ingredient_alias_224,diced,diced,imported,en,80,false
-ingredient_alias_225,diced_green_onion,diced green onion,imported,en,80,false
-ingredient_alias_226,diced_green_onions,diced green onions,imported,en,80,false
-ingredient_alias_227,diced_pork,diced pork,imported,en,80,false
-ingredient_alias_228,diced_tomatoes,diced tomatoes,imported,en,80,false
-ingredient_alias_229,diced_vegetable,diced Vegetable,imported,en,80,false
-ingredient_alias_230,different_fillings,different fillings,imported,en,80,false
-ingredient_alias_231,dill,dill,imported,en,80,false
-ingredient_alias_232,dipped_in_tsukejiru_lit,dipped in tsukejiru (lit,imported,en,80,false
-ingredient_alias_233,dipping_sauce,dipping sauce,imported,en,80,false
-ingredient_alias_234,dipping_sauce,the dipping sauce,imported,en,80,false
-ingredient_alias_235,do_not_contain_any_buckwheat,do not contain any buckwheat,imported,en,80,false
-ingredient_alias_236,douchi_fermented_black_beans,douchi (fermented black beans),imported,en,80,false
-ingredient_alias_237,dough,a dough,imported,en,80,false
-ingredient_alias_238,dough,dough,imported,en,80,false
-ingredient_alias_239,dressed,dressed,imported,en,80,false
-ingredient_alias_240,durian,durian,imported,en,80,false
-ingredient_alias_241,dusted,dusted,imported,en,80,false
-ingredient_alias_242,egg,egg,imported,en,80,false
-ingredient_alias_243,egg,fried egg,imported,en,80,false
-ingredient_alias_244,egg,sliced egg,imported,en,80,false
-ingredient_alias_245,egg_curry,egg curry,imported,en,80,false
-ingredient_alias_246,egg_noodles,-egg noodles,imported,en,80,false
-ingredient_alias_247,egg_noodles,egg noodles,imported,en,80,false
-ingredient_alias_248,egg_rolls,egg rolls,imported,en,80,false
-ingredient_alias_249,egg_topping,egg topping,imported,en,80,false
-ingredient_alias_250,eggplants,eggplants,imported,en,80,false
-ingredient_alias_251,eggs,eggs,imported,en,80,false
-ingredient_alias_252,either_chicken,either chicken,imported,en,80,false
-ingredient_alias_253,either_fresh,either fresh,imported,en,80,false
-ingredient_alias_254,either_newly_harvested_rice_pinipig,either newly harvested rice (pinipig),imported,en,80,false
-ingredient_alias_255,either_rice_flour,either rice flour,imported,en,80,false
-ingredient_alias_256,either_soy_sauce,either soy sauce,imported,en,80,false
-ingredient_alias_257,enhanced,enhanced,imported,en,80,false
-ingredient_alias_258,especially_glutinous,especially glutinous,imported,en,80,false
-ingredient_alias_259,etc,etc,imported,en,80,false
-ingredient_alias_260,falafel,falafel,imported,en,80,false
-ingredient_alias_261,fava_beans,fava beans,imported,en,80,false
-ingredient_alias_262,fermented_batter,a fermented batter,imported,en,80,false
-ingredient_alias_263,fermented_rice,fermented rice,imported,en,80,false
-ingredient_alias_264,fermented_rice_batter,a fermented rice batter,imported,en,80,false
-ingredient_alias_265,fermented_soaked_glutinous_rice_mixed,fermented soaked glutinous rice mixed,imported,en,80,false
-ingredient_alias_266,fermented_soybean_based_sauce,a fermented soybean-based sauce,imported,en,80,false
-ingredient_alias_267,filling_of_chopped_roasted_peanuts,a filling of chopped roasted peanuts,imported,en,80,false
-ingredient_alias_268,filling_of_grated_coconut,a filling of grated coconut,imported,en,80,false
-ingredient_alias_269,filling_of_rice,a filling of rice,imported,en,80,false
-ingredient_alias_270,fillings_made_of_toasted_soybean,fillings made of toasted soybean,imported,en,80,false
-ingredient_alias_271,finished_in_a_claypot,finished in a claypot,imported,en,80,false
-ingredient_alias_272,fish,a fish,imported,en,80,false
-ingredient_alias_273,fish,dried fish,imported,en,80,false
-ingredient_alias_274,fish,fish,imported,en,80,false
-ingredient_alias_275,fish,fish),imported,en,80,false
-ingredient_alias_276,fish,fried fish,imported,en,80,false
-ingredient_alias_277,fish,ground fish,imported,en,80,false
-ingredient_alias_278,fish_cake,fish cake,imported,en,80,false
-ingredient_alias_279,fish_cake_slices,fish cake slices,imported,en,80,false
-ingredient_alias_280,fish_curry,fish curry,imported,en,80,false
-ingredient_alias_281,fish_mint,fish mint,imported,en,80,false
-ingredient_alias_282,fish_paste,fish paste,imported,en,80,false
-ingredient_alias_283,fish_sauce,fish sauce,imported,en,80,false
-ingredient_alias_284,fish_sauce_as_condiments,fish sauce as condiments,imported,en,80,false
-ingredient_alias_285,fish_sauce_nam_pa,"fish sauce (""nam pa"")",imported,en,80,false
-ingredient_alias_286,fishcake,fishcake,imported,en,80,false
-ingredient_alias_287,flat_rice_noodles,flat rice noodles),imported,en,80,false
-ingredient_alias_288,flat_rice_noodles_fried,flat rice noodles fried,imported,en,80,false
-ingredient_alias_289,flavoring,flavoring,imported,en,80,false
-ingredient_alias_290,flavoured,flavoured,imported,en,80,false
-ingredient_alias_291,flour,flour,imported,en,80,false
-ingredient_alias_292,food_colouring,food colouring,imported,en,80,false
-ingredient_alias_293,formed_into_cylinders_on_skewers,formed into cylinders on skewers,imported,en,80,false
-ingredient_alias_294,fractured_rice_grains,fractured rice grains,imported,en,80,false
-ingredient_alias_295,fried,fried,imported,en,80,false
-ingredient_alias_296,fried_shrimp_krupuk,fried-shrimp krupuk,imported,en,80,false
-ingredient_alias_297,fruit,fruit,imported,en,80,false
-ingredient_alias_298,fruit_juice,fruit juice,imported,en,80,false
-ingredient_alias_299,fruit_preserves,fruit preserves,imported,en,80,false
-ingredient_alias_300,fruit_pur_e,fruit purée,imported,en,80,false
-ingredient_alias_301,fruits,fruits,imported,en,80,false
-ingredient_alias_302,frying_in_a_light_oil,frying in a light oil,imported,en,80,false
-ingredient_alias_303,frying_in_oil,frying in oil,imported,en,80,false
-ingredient_alias_304,fu_zhu,fu zhu,imported,en,80,false
-ingredient_alias_305,gai_lan,gai lan,imported,en,80,false
-ingredient_alias_306,galangal,galangal,imported,en,80,false
-ingredient_alias_307,galapong_washed,galapong - washed,imported,en,80,false
-ingredient_alias_308,ganjang,ganjang,imported,en,80,false
-ingredient_alias_309,garlic,fried chopped garlic,imported,en,80,false
-ingredient_alias_310,garlic,garlic,imported,en,80,false
-ingredient_alias_311,garlic_chives,chopped garlic chives,imported,en,80,false
-ingredient_alias_312,garlic_cloves,chopped garlic cloves,imported,en,80,false
-ingredient_alias_313,garlic_garnish,garlic garnish,imported,en,80,false
-ingredient_alias_314,garnish,garnish,imported,en,80,false
-ingredient_alias_315,garnish_of_onions,a garnish of onions,imported,en,80,false
-ingredient_alias_316,garnished,garnished,imported,en,80,false
-ingredient_alias_317,gelugur,gelugur),imported,en,80,false
-ingredient_alias_318,ginger,ginger,imported,en,80,false
-ingredient_alias_319,giving_it_a_density,giving it a density,imported,en,80,false
-ingredient_alias_320,giving_them_a_light,giving them a light,imported,en,80,false
-ingredient_alias_321,glass_noodles_in_chicken_consomm,glass noodles in chicken consommé,imported,en,80,false
-ingredient_alias_322,glutinous_rice,glutinous rice,imported,en,80,false
-ingredient_alias_323,glutinous_rice,ground glutinous rice,imported,en,80,false
-ingredient_alias_324,glutinous_rice_batter,glutinous rice batter,imported,en,80,false
-ingredient_alias_325,glutinous_rice_cooked,glutinous rice cooked,imported,en,80,false
-ingredient_alias_326,glutinous_rice_flour,glutinous rice flour,imported,en,80,false
-ingredient_alias_327,glutinous_rice_mixed,glutinous rice mixed,imported,en,80,false
-ingredient_alias_328,glutinous_rice_pounded_into_paste,glutinous rice pounded into paste,imported,en,80,false
-ingredient_alias_329,glutinous_rice_shaped_into_balls,glutinous rice shaped into balls,imported,en,80,false
-ingredient_alias_330,glutinous_rice_stuffed,glutinous rice stuffed,imported,en,80,false
-ingredient_alias_331,glutinus_irce_flour,glutinus irce flour,imported,en,80,false
-ingredient_alias_332,goat,goat,imported,en,80,false
-ingredient_alias_333,goat_milk,goat milk,imported,en,80,false
-ingredient_alias_334,gochujang_chili_pepper_paste,gochujang (chili pepper paste),imported,en,80,false
-ingredient_alias_335,grains_such_as_rice,grains such as rice,imported,en,80,false
-ingredient_alias_336,gram_flour,gram flour,imported,en,80,false
-ingredient_alias_337,gram_flour_chickpea_flour,gram flour (chickpea flour),imported,en,80,false
-ingredient_alias_338,grated_cassava,grated cassava,imported,en,80,false
-ingredient_alias_339,grated_daikon,grated daikon,imported,en,80,false
-ingredient_alias_340,grated_young_coconut_mixed,grated young coconut mixed,imported,en,80,false
-ingredient_alias_341,gravies,gravies,imported,en,80,false
-ingredient_alias_342,green_chilies,green chilies,imported,en,80,false
-ingredient_alias_343,green_coloured_pandan,green-coloured pandan,imported,en,80,false
-ingredient_alias_344,green_cubanelle_peppers,green cubanelle peppers,imported,en,80,false
-ingredient_alias_345,green_onion_scallions,green onion (scallions),imported,en,80,false
-ingredient_alias_346,green_onions,chopped green onions,imported,en,80,false
-ingredient_alias_347,green_papaya,green papaya,imported,en,80,false
-ingredient_alias_348,green_pepper_sauce,green pepper sauce,imported,en,80,false
-ingredient_alias_349,green_sauce,a green sauce,imported,en,80,false
-ingredient_alias_350,green_vegetable,fresh green Vegetable,imported,en,80,false
-ingredient_alias_351,grilled,grilled,imported,en,80,false
-ingredient_alias_352,grilled_chunks_of_chicken,grilled chunks of chicken,imported,en,80,false
-ingredient_alias_353,grilled_meat,grilled meat,imported,en,80,false
-ingredient_alias_354,grilled_tomatoes,grilled tomatoes,imported,en,80,false
-ingredient_alias_355,ground,ground,imported,en,80,false
-ingredient_alias_356,ground_minced_meat,ground/minced meat,imported,en,80,false
-ingredient_alias_357,ground_soaked_glutinous_rice,ground-soaked glutinous rice,imported,en,80,false
-ingredient_alias_358,ham,ham,imported,en,80,false
-ingredient_alias_359,hamburger_patty,a hamburger patty,imported,en,80,false
-ingredient_alias_360,hand_pulled_lamian_noodles,hand-pulled lamian noodles,imported,en,80,false
-ingredient_alias_361,handmade,handmade,imported,en,80,false
-ingredient_alias_362,herbs,various herbs,imported,en,80,false
-ingredient_alias_363,holy_basil,holy basil,imported,en,80,false
-ingredient_alias_364,holy_trinity_of_onion,"the ""holy trinity"" of onion",imported,en,80,false
-ingredient_alias_365,honey,honey,imported,en,80,false
-ingredient_alias_366,hor_fun_wide_rice_noodles,hor fun (wide rice noodles),imported,en,80,false
-ingredient_alias_367,hot_broth_of_dashi,a hot broth of dashi,imported,en,80,false
-ingredient_alias_368,hot_pepper_sauce,hot pepper sauce,imported,en,80,false
-ingredient_alias_369,hot_water,hot water,imported,en,80,false
-ingredient_alias_370,ice_cream_filling,an ice cream filling,imported,en,80,false
-ingredient_alias_371,in_a_cow_milk,cooked in a cow milk,imported,en,80,false
-ingredient_alias_372,in_a_special_metal_pan,fried in a special metal pan,imported,en,80,false
-ingredient_alias_373,in_butter,fried in butter,imported,en,80,false
-ingredient_alias_374,in_other_versions,in other versions,imported,en,80,false
-ingredient_alias_375,includes_butter,includes butter,imported,en,80,false
-ingredient_alias_376,including_buckwheat,including buckwheat (메밀,imported,en,80,false
-ingredient_alias_377,including_calabaza,including calabaza,imported,en,80,false
-ingredient_alias_378,including_meats,including meats,imported,en,80,false
-ingredient_alias_379,indian_bay_leaf,Indian bay leaf,imported,en,80,false
-ingredient_alias_380,indian_spices,Indian spices,imported,en,80,false
-ingredient_alias_381,ingredients_like_fried_chicken,ingredients like fried chicken,imported,en,80,false
-ingredient_alias_382,ingredients_like_squid,ingredients like squid,imported,en,80,false
-ingredient_alias_383,inside_a_rolled_pita,inside a rolled pita,imported,en,80,false
-ingredient_alias_384,iron,iron,imported,en,80,false
-ingredient_alias_385,is_flavoured,is flavoured,imported,en,80,false
-ingredient_alias_386,is_often_fried,is often fried,imported,en,80,false
-ingredient_alias_387,is_saut_ed,is sautéed,imported,en,80,false
-ingredient_alias_388,it_is_shaped_into_balls,it is shaped into balls,imported,en,80,false
-ingredient_alias_389,it_may_also_be_made,it may also be made,imported,en,80,false
-ingredient_alias_390,jackfruit_jam,jackfruit jam,imported,en,80,false
-ingredient_alias_391,jaggery,jaggery,imported,en,80,false
-ingredient_alias_392,jaggery_cooked_in_oil,jaggery cooked in oil,imported,en,80,false
-ingredient_alias_393,jam_filling,a jam filling,imported,en,80,false
-ingredient_alias_394,julienned_carrots,julienned carrots,imported,en,80,false
-ingredient_alias_395,julienned_potatoes,finely julienned potatoes,imported,en,80,false
-ingredient_alias_396,just_vegetable,just Vegetable,imported,en,80,false
-ingredient_alias_397,kaffir_lime_leaves,kaffir lime leaves,imported,en,80,false
-ingredient_alias_398,kale,kale,imported,en,80,false
-ingredient_alias_399,kefir,kefir,imported,en,80,false
-ingredient_alias_400,ketchup,ketchup,imported,en,80,false
-ingredient_alias_401,kikurage,kikurage,imported,en,80,false
-ingredient_alias_402,kneaded,kneaded,imported,en,80,false
-ingredient_alias_403,kokum,kokum,imported,en,80,false
-ingredient_alias_404,kombu,kombu,imported,en,80,false
-ingredient_alias_405,kudzu,kudzu (칡,imported,en,80,false
-ingredient_alias_406,lactic_acid,lactic acid,imported,en,80,false
-ingredient_alias_407,lamb,ground lamb,imported,en,80,false
-ingredient_alias_408,lamb,lamb,imported,en,80,false
-ingredient_alias_409,lard,lard,imported,en,80,false
-ingredient_alias_410,large_bowl_of_rice,a large bowl of rice,imported,en,80,false
-ingredient_alias_411,leaf_wrapping,a leaf wrapping,imported,en,80,false
-ingredient_alias_412,leafy_vegetable,leafy Vegetable,imported,en,80,false
-ingredient_alias_413,leek_filling,leek filling,imported,en,80,false
-ingredient_alias_414,leeks,chopped leeks,imported,en,80,false
-ingredient_alias_415,lemon,lemon,imported,en,80,false
-ingredient_alias_416,lemon_basil,lemon basil,imported,en,80,false
-ingredient_alias_417,lemon_wedges,lemon wedges,imported,en,80,false
-ingredient_alias_418,lemongrass,lemongrass,imported,en,80,false
-ingredient_alias_419,lengths,lengths,imported,en,80,false
-ingredient_alias_420,lentil,a cooked lentil,imported,en,80,false
-ingredient_alias_421,lentils,lentils,imported,en,80,false
-ingredient_alias_422,lentils_dal,lentils (dal),imported,en,80,false
-ingredient_alias_423,less_than_1,less than 1,imported,en,80,false
-ingredient_alias_424,lettuce,lettuce,imported,en,80,false
-ingredient_alias_425,light_chicken_broth,light chicken broth,imported,en,80,false
-ingredient_alias_426,light_soy_sauce,light soy sauce,imported,en,80,false
-ingredient_alias_427,lightly_cooked_meats,lightly cooked meats,imported,en,80,false
-ingredient_alias_428,lightly_fermented_in_water,lightly fermented in water,imported,en,80,false
-ingredient_alias_429,lime,lime,imported,en,80,false
-ingredient_alias_430,lime_juice,lime juice,imported,en,80,false
-ingredient_alias_431,lime_leaves,lime leaves,imported,en,80,false
-ingredient_alias_432,liqueur,liqueur,imported,en,80,false
-ingredient_alias_433,liquid_palm_sugar,liquid palm sugar,imported,en,80,false
-ingredient_alias_434,little_wheat_starch,a little wheat starch,imported,en,80,false
-ingredient_alias_435,liver,liver,imported,en,80,false
-ingredient_alias_436,long,long,imported,en,80,false
-ingredient_alias_437,long_grain_rice,long-grain rice,imported,en,80,false
-ingredient_alias_438,long_grain_rice_flour,long-grain rice flour,imported,en,80,false
-ingredient_alias_439,lotus_roots,lotus roots,imported,en,80,false
-ingredient_alias_440,lower_enlarged_mustard_stems,lower enlarged mustard stems,imported,en,80,false
-ingredient_alias_441,lye,lye,imported,en,80,false
-ingredient_alias_442,mackerel,mackerel,imported,en,80,false
-ingredient_alias_443,made_into_a_breaded_cutlet,made into a breaded cutlet,imported,en,80,false
-ingredient_alias_444,mainly,mainly,imported,en,80,false
-ingredient_alias_445,maize_flour,maize flour,imported,en,80,false
-ingredient_alias_446,maize_hominy_meal,maize hominy meal,imported,en,80,false
-ingredient_alias_447,malagkit_sticky_rice,ground malagkit (sticky rice),imported,en,80,false
-ingredient_alias_448,many_toppings,many toppings,imported,en,80,false
-ingredient_alias_449,mashed_mung_beans,mashed mung beans,imported,en,80,false
-ingredient_alias_450,matcha,matcha,imported,en,80,false
-ingredient_alias_451,mayonnaise,mayonnaise,imported,en,80,false
-ingredient_alias_452,meat,a ground meat,imported,en,80,false
-ingredient_alias_453,meat,ground meat,imported,en,80,false
-ingredient_alias_454,meat,meat,imported,en,80,false
-ingredient_alias_455,meat,slow-cooked meat,imported,en,80,false
-ingredient_alias_456,meat,some kind of meat,imported,en,80,false
-ingredient_alias_457,meat,the meat,imported,en,80,false
-ingredient_alias_458,meat_chicken,meat (chicken,imported,en,80,false
-ingredient_alias_459,meat_curry,a meat curry,imported,en,80,false
-ingredient_alias_460,meat_floss,meat floss,imported,en,80,false
-ingredient_alias_461,meat_mainly_lamb,meat (mainly lamb,imported,en,80,false
-ingredient_alias_462,meat_sauce,a meat sauce,imported,en,80,false
-ingredient_alias_463,meat_such_as_chicken,a meat such as chicken,imported,en,80,false
-ingredient_alias_464,meat_such_as_chicken,meat (such as chicken,imported,en,80,false
-ingredient_alias_465,meat_tenderizing_tool,a meat tenderizing tool,imported,en,80,false
-ingredient_alias_466,meatballs,meatballs,imported,en,80,false
-ingredient_alias_467,meats,meats,imported,en,80,false
-ingredient_alias_468,memil,memil),imported,en,80,false
-ingredient_alias_469,mild_broth_from_dashi,a mild broth from dashi,imported,en,80,false
-ingredient_alias_470,milk,milk,imported,en,80,false
-ingredient_alias_471,minced_garlic,minced garlic,imported,en,80,false
-ingredient_alias_472,minced_meat,minced meat,imported,en,80,false
-ingredient_alias_473,minced_pork,minced pork,imported,en,80,false
-ingredient_alias_474,minced_shallots,minced shallots,imported,en,80,false
-ingredient_alias_475,minced_wood_ear_mushroom,minced wood ear mushroom,imported,en,80,false
-ingredient_alias_476,mint_leaves,mint leaves,imported,en,80,false
-ingredient_alias_477,mirin,mirin,imported,en,80,false
-ingredient_alias_478,miso,miso,imported,en,80,false
-ingredient_alias_479,mixed,mixed,imported,en,80,false
-ingredient_alias_480,mixed_seafood,mixed seafood,imported,en,80,false
-ingredient_alias_481,mixed_vegetable,mixed Vegetable,imported,en,80,false
-ingredient_alias_482,mixture_of_flour,a mixture of flour,imported,en,80,false
-ingredient_alias_483,mixture_of_garlic,a ground mixture of garlic,imported,en,80,false
-ingredient_alias_484,mixture_of_lemon,a mixture of lemon,imported,en,80,false
-ingredient_alias_485,mixture_of_rice,a mixture of rice,imported,en,80,false
-ingredient_alias_486,mixture_of_spices,a mixture of spices,imported,en,80,false
-ingredient_alias_487,mixture_of_tapioca,a mixture of tapioca,imported,en,80,false
-ingredient_alias_488,more_varieties_of_soybeans,more varieties of soybeans,imported,en,80,false
-ingredient_alias_489,most_commonly_seafood,most commonly seafood,imported,en,80,false
-ingredient_alias_490,most_commonly_thick_rice_noodles,most commonly thick rice noodles,imported,en,80,false
-ingredient_alias_491,mozzarella,mozzarella,imported,en,80,false
-ingredient_alias_492,mullet,mullet,imported,en,80,false
-ingredient_alias_493,mung,mung-,imported,en,80,false
-ingredient_alias_494,mung_bean,mung bean,imported,en,80,false
-ingredient_alias_495,mung_bean_sprouts,mung bean sprouts,imported,en,80,false
-ingredient_alias_496,mung_beans,mung beans,imported,en,80,false
-ingredient_alias_497,mung_dal_khichri,mung dal khichri,imported,en,80,false
-ingredient_alias_498,mungbean_starch,mungbean starch,imported,en,80,false
-ingredient_alias_499,muscovado,muscovado,imported,en,80,false
-ingredient_alias_500,mushroom,mushroom,imported,en,80,false
-ingredient_alias_501,mushrooms,mushrooms,imported,en,80,false
-ingredient_alias_502,mussels,mussels,imported,en,80,false
-ingredient_alias_503,mustard,mustard,imported,en,80,false
-ingredient_alias_504,mustard_greens,mustard greens,imported,en,80,false
-ingredient_alias_505,mustard_oil,mustard oil,imported,en,80,false
-ingredient_alias_506,mutton,mutton,imported,en,80,false
-ingredient_alias_507,mutton,mutton),imported,en,80,false
-ingredient_alias_508,no_animal_products,no animal products,imported,en,80,false
-ingredient_alias_509,no_soy_sauce,no soy sauce,imported,en,80,false
-ingredient_alias_510,non_glutinous_rice,non-glutinous rice,imported,en,80,false
-ingredient_alias_511,non_vegetarian_curries_like_chicken,non vegetarian curries like chicken,imported,en,80,false
-ingredient_alias_512,noodle,noodle,imported,en,80,false
-ingredient_alias_513,noodles,noodles,imported,en,80,false
-ingredient_alias_514,noodles,the noodles,imported,en,80,false
-ingredient_alias_515,noodles_made,noodles made,imported,en,80,false
-ingredient_alias_516,now_also_from_wheat_flour,now also from wheat flour,imported,en,80,false
-ingredient_alias_517,nowadays_more_rarely_buckwheat_flour,(nowadays more rarely) buckwheat flour,imported,en,80,false
-ingredient_alias_518,numerous_variations,numerous variations,imported,en,80,false
-ingredient_alias_519,nuts,nuts,imported,en,80,false
-ingredient_alias_520,offal,offal,imported,en,80,false
-ingredient_alias_521,often,often,imported,en,80,false
-ingredient_alias_522,often_include_other_ingredients,often include other ingredients,imported,en,80,false
-ingredient_alias_523,often_mixed,often mixed,imported,en,80,false
-ingredient_alias_524,oil,oil,imported,en,80,false
-ingredient_alias_525,oily,oily,imported,en,80,false
-ingredient_alias_526,olive_oil,olive oil,imported,en,80,false
-ingredient_alias_527,omelette_made,an omelette made,imported,en,80,false
-ingredient_alias_528,oncom,oncom,imported,en,80,false
-ingredient_alias_529,oncom_fermented_beans,oncom fermented beans,imported,en,80,false
-ingredient_alias_530,one,one,imported,en,80,false
-ingredient_alias_531,onion,onion,imported,en,80,false
-ingredient_alias_532,onion,onions,imported,en,80,false
-ingredient_alias_533,onions,chopped onions,imported,en,80,false
-ingredient_alias_534,onions,fried onions,imported,en,80,false
-ingredient_alias_535,onions,onions,imported,en,80,false
-ingredient_alias_536,onions,onions),imported,en,80,false
-ingredient_alias_537,other_condiments,other condiments,imported,en,80,false
-ingredient_alias_538,other_garnishes,other garnishes,imported,en,80,false
-ingredient_alias_539,other_ingredients,other ingredients,imported,en,80,false
-ingredient_alias_540,other_ingredients,the other ingredients,imported,en,80,false
-ingredient_alias_541,other_ingredients_as_garnishes,other ingredients as garnishes,imported,en,80,false
-ingredient_alias_542,other_ingredients_such_as_meat,other ingredients such as meat,imported,en,80,false
-ingredient_alias_543,other_meats,other meats,imported,en,80,false
-ingredient_alias_544,other_pulses,other pulses,imported,en,80,false
-ingredient_alias_545,other_spices,some other spices,imported,en,80,false
-ingredient_alias_546,other_vegetable,other Vegetable,imported,en,80,false
-ingredient_alias_547,others,others,imported,en,80,false
-ingredient_alias_548,others_can_also_be_found,others can also be found,imported,en,80,false
-ingredient_alias_549,ovals,ovals,imported,en,80,false
-ingredient_alias_550,oyster_sauce,oyster sauce,imported,en,80,false
-ingredient_alias_551,oysters,oysters,imported,en,80,false
-ingredient_alias_552,padaek,padaek,imported,en,80,false
-ingredient_alias_553,palm_sugar,palm sugar,imported,en,80,false
-ingredient_alias_554,pan_fried_crepes_usually_stuffed,pan fried crepes usually stuffed,imported,en,80,false
-ingredient_alias_555,pandan_leaf,pandan leaf,imported,en,80,false
-ingredient_alias_556,pandan_leaves,pandan leaves,imported,en,80,false
-ingredient_alias_557,pandan_leaves_to_add_aroma,pandan leaves to add aroma,imported,en,80,false
-ingredient_alias_558,papadums,papadums,imported,en,80,false
-ingredient_alias_559,paprika,paprika,imported,en,80,false
-ingredient_alias_560,peaches,peaches,imported,en,80,false
-ingredient_alias_561,peanut_oil,fried peanut oil,imported,en,80,false
-ingredient_alias_562,peanuts,peanuts,imported,en,80,false
-ingredient_alias_563,peas,peas,imported,en,80,false
-ingredient_alias_564,pepper,ground pepper,imported,en,80,false
-ingredient_alias_565,pepper,pepper,imported,en,80,false
-ingredient_alias_566,perhaps_other_ingredients,perhaps other ingredients,imported,en,80,false
-ingredient_alias_567,phrik_nampla,phrik nampla,imported,en,80,false
-ingredient_alias_568,pickled_bamboo_shoot,pickled bamboo shoot,imported,en,80,false
-ingredient_alias_569,pickled_bean_curd,pickled bean curd,imported,en,80,false
-ingredient_alias_570,pickled_ginger,pickled ginger,imported,en,80,false
-ingredient_alias_571,pickled_green_beans,pickled green beans,imported,en,80,false
-ingredient_alias_572,pickled_vegetable,pickled Vegetable,imported,en,80,false
-ingredient_alias_573,pickled_vegetable_carrots,pickled Vegetable (carrots,imported,en,80,false
-ingredient_alias_574,pickles,pickles,imported,en,80,false
-ingredient_alias_575,pieces_of_mutton,some pieces of mutton,imported,en,80,false
-ingredient_alias_576,pig_bones_is,pig bones is,imported,en,80,false
-ingredient_alias_577,pig_s_liver,pig's liver,imported,en,80,false
-ingredient_alias_578,pig_s_trotters,pig's trotters,imported,en,80,false
-ingredient_alias_579,pigeon_peas,pigeon peas,imported,en,80,false
-ingredient_alias_580,pinch_of_salt,a pinch of salt,imported,en,80,false
-ingredient_alias_581,pine_nuts,pine nuts,imported,en,80,false
-ingredient_alias_582,pineapples,pineapples,imported,en,80,false
-ingredient_alias_583,pistachios,pistachios,imported,en,80,false
-ingredient_alias_584,pork,ground pork,imported,en,80,false
-ingredient_alias_585,pork,pork,imported,en,80,false
-ingredient_alias_586,pork_back_fat,pork back fat,imported,en,80,false
-ingredient_alias_587,pork_belly,pork belly,imported,en,80,false
-ingredient_alias_588,pork_belly_chinese_mu_wan,pork belly (Chinese mu wan),imported,en,80,false
-ingredient_alias_589,pork_bone,pork bone,imported,en,80,false
-ingredient_alias_590,pork_bones,pork bones,imported,en,80,false
-ingredient_alias_591,pork_broth,pork broth,imported,en,80,false
-ingredient_alias_592,pork_ears,pork ears,imported,en,80,false
-ingredient_alias_593,pork_in_coconut_milk_broth,pork in coconut milk broth (,imported,en,80,false
-ingredient_alias_594,pork_slices,pork slices,imported,en,80,false
-ingredient_alias_595,possibly_some_chili_sauce,possibly some chili sauce,imported,en,80,false
-ingredient_alias_596,potato,fried potato,imported,en,80,false
-ingredient_alias_597,potato,potato,imported,en,80,false
-ingredient_alias_598,potato_cakes,potato cakes,imported,en,80,false
-ingredient_alias_599,potato_starch,potato starch,imported,en,80,false
-ingredient_alias_600,potatoes,potatoes,imported,en,80,false
-ingredient_alias_601,potatoes_as_a_side,fried potatoes as a side,imported,en,80,false
-ingredient_alias_602,potential_plethora_of_other_grains,a potential plethora of other grains,imported,en,80,false
-ingredient_alias_603,poultry,poultry,imported,en,80,false
-ingredient_alias_604,pounded_chicken,pounded chicken,imported,en,80,false
-ingredient_alias_605,pounded_sticky_rice,pounded sticky rice,imported,en,80,false
-ingredient_alias_606,powdered_sugar,(powdered) sugar,imported,en,80,false
-ingredient_alias_607,powdered_sugar,powdered sugar,imported,en,80,false
-ingredient_alias_608,prawn,fried prawn,imported,en,80,false
-ingredient_alias_609,prawn,prawn,imported,en,80,false
-ingredient_alias_610,prawns,prawns,imported,en,80,false
-ingredient_alias_611,pre_cooked_rice,pre-cooked rice,imported,en,80,false
-ingredient_alias_612,prepared_rice,prepared rice,imported,en,80,false
-ingredient_alias_613,preserved_radish,preserved radish,imported,en,80,false
-ingredient_alias_614,preserved_vegetable,preserved Vegetable,imported,en,80,false
-ingredient_alias_615,primary_ingredient_of_soybean_paste,the primary ingredient of soybean paste,imported,en,80,false
-ingredient_alias_616,puddings,puddings,imported,en,80,false
-ingredient_alias_617,puffed_rice,puffed rice,imported,en,80,false
-ingredient_alias_618,pulled_long_noodles,pulled long noodles,imported,en,80,false
-ingredient_alias_619,pulse_bengal_gram,the pulse Bengal gram,imported,en,80,false
-ingredient_alias_620,pumpkin,pumpkin,imported,en,80,false
-ingredient_alias_621,pur_ed_spinach,puréed spinach,imported,en,80,false
-ingredient_alias_622,purple_onion,purple onion,imported,en,80,false
-ingredient_alias_623,quail_eggs,quail eggs,imported,en,80,false
-ingredient_alias_624,radish,radish,imported,en,80,false
-ingredient_alias_625,rag_made,ragù made,imported,en,80,false
-ingredient_alias_626,ragi,ragi,imported,en,80,false
-ingredient_alias_627,raisins,raisins,imported,en,80,false
-ingredient_alias_628,rakhine_ngapi,Rakhine ngapi,imported,en,80,false
-ingredient_alias_629,red_bean,red bean,imported,en,80,false
-ingredient_alias_630,red_bean_paste,red bean paste,imported,en,80,false
-ingredient_alias_631,red_beans,red beans,imported,en,80,false
-ingredient_alias_632,red_chili,red chili,imported,en,80,false
-ingredient_alias_633,red_chili_peppers,red chili peppers,imported,en,80,false
-ingredient_alias_634,red_frozen_food_colouring,red frozen food colouring,imported,en,80,false
-ingredient_alias_635,refried,refried),imported,en,80,false
-ingredient_alias_636,regular_rice_flour,regular rice flour,imported,en,80,false
-ingredient_alias_637,resulting_in_a_lighter_taste,resulting in a lighter taste,imported,en,80,false
-ingredient_alias_638,rice,cooked rice,imported,en,80,false
-ingredient_alias_639,rice,fried rice,imported,en,80,false
-ingredient_alias_640,rice,ground rice,imported,en,80,false
-ingredient_alias_641,rice,rice,imported,en,80,false
-ingredient_alias_642,rice_along,cooked rice along,imported,en,80,false
-ingredient_alias_643,rice_balls,rice balls,imported,en,80,false
-ingredient_alias_644,rice_batter,rice batter,imported,en,80,false
-ingredient_alias_645,rice_cake,rice cake,imported,en,80,false
-ingredient_alias_646,rice_cooked_in_boiling_milk,rice cooked in boiling milk,imported,en,80,false
-ingredient_alias_647,rice_cooked_in_broth,rice cooked in broth,imported,en,80,false
-ingredient_alias_648,rice_cooked_in_milk,rice cooked in milk,imported,en,80,false
-ingredient_alias_649,rice_crepe,rice crepe,imported,en,80,false
-ingredient_alias_650,rice_flour,rice flour,imported,en,80,false
-ingredient_alias_651,rice_flour_based_batter,a rice flour-based batter,imported,en,80,false
-ingredient_alias_652,rice_flour_cooked_in_milk,rice flour cooked in milk,imported,en,80,false
-ingredient_alias_653,rice_flour_dough,a rice flour dough,imported,en,80,false
-ingredient_alias_654,rice_flour_kneaded,rice flour kneaded,imported,en,80,false
-ingredient_alias_655,rice_mixed,rice mixed,imported,en,80,false
-ingredient_alias_656,rice_noodles,rice noodles,imported,en,80,false
-ingredient_alias_657,rice_noodles_rice_vermicelli,rice noodles (rice vermicelli,imported,en,80,false
-ingredient_alias_658,rice_noodles_stir_fried,rice noodles stir-fried,imported,en,80,false
-ingredient_alias_659,rice_powder,rice powder,imported,en,80,false
-ingredient_alias_660,rice_usually_basmati,rice (usually basmati),imported,en,80,false
-ingredient_alias_661,rice_vermicelli,rice vermicelli,imported,en,80,false
-ingredient_alias_662,rice_vermicelli_mixed,rice vermicelli mixed,imported,en,80,false
-ingredient_alias_663,rice_washed,cooked rice washed,imported,en,80,false
-ingredient_alias_664,rich,a rich,imported,en,80,false
-ingredient_alias_665,richness,richness,imported,en,80,false
-ingredient_alias_666,ripe_banana,ripe banana,imported,en,80,false
-ingredient_alias_667,ripe_bananas,ripe bananas,imported,en,80,false
-ingredient_alias_668,rock_sugar,rock sugar,imported,en,80,false
-ingredient_alias_669,rolled_into_small_round_cakes,rolled into small round cakes,imported,en,80,false
-ingredient_alias_670,rose_water,rose water,imported,en,80,false
-ingredient_alias_671,round_savory_pancakes_made,round savory pancakes made,imported,en,80,false
-ingredient_alias_672,s_g_bh_j,sāgå bhåjā,imported,en,80,false
-ingredient_alias_673,saagu,saagu,imported,en,80,false
-ingredient_alias_674,saffron,saffron,imported,en,80,false
-ingredient_alias_675,sago,sago,imported,en,80,false
-ingredient_alias_676,sago_pearls,sago pearls,imported,en,80,false
-ingredient_alias_677,salad_of_cured_salted_fish,a salad of cured salted fish,imported,en,80,false
-ingredient_alias_678,salami,salami,imported,en,80,false
-ingredient_alias_679,salsa,salsa,imported,en,80,false
-ingredient_alias_680,salt,a small amount of salt,imported,en,80,false
-ingredient_alias_681,salt,salt,imported,en,80,false
-ingredient_alias_682,salted_butter,salted butter,imported,en,80,false
-ingredient_alias_683,salted_duck_egg,salted duck egg,imported,en,80,false
-ingredient_alias_684,salted_egg,salted egg,imported,en,80,false
-ingredient_alias_685,salted_egg_yolk,salted egg yolk,imported,en,80,false
-ingredient_alias_686,sambal_goreng_urap,sambal goreng urap,imported,en,80,false
-ingredient_alias_687,sambal_relish,sambal relish,imported,en,80,false
-ingredient_alias_688,sambals,sambals,imported,en,80,false
-ingredient_alias_689,sambar,sambar,imported,en,80,false
-ingredient_alias_690,satay,satay,imported,en,80,false
-ingredient_alias_691,sauce_made_from_sesame_oil,a sauce made from sesame oil,imported,en,80,false
-ingredient_alias_692,sauce_of_soy_sauce,a sauce of soy sauce,imported,en,80,false
-ingredient_alias_693,sauced,sauced,imported,en,80,false
-ingredient_alias_694,sauces,sauces,imported,en,80,false
-ingredient_alias_695,sausage,sausage,imported,en,80,false
-ingredient_alias_696,savory_filling,a savory filling,imported,en,80,false
-ingredient_alias_697,savory_filling_on_the_inside,savory filling on the inside,imported,en,80,false
-ingredient_alias_698,savory_ingredients,savory ingredients,imported,en,80,false
-ingredient_alias_699,savory_sauce,savory sauce,imported,en,80,false
-ingredient_alias_700,savory_stuffing,savory stuffing,imported,en,80,false
-ingredient_alias_701,scallion_oil,scallion oil,imported,en,80,false
-ingredient_alias_702,scallion_pieces,scallion pieces,imported,en,80,false
-ingredient_alias_703,scallions,scallions,imported,en,80,false
-ingredient_alias_704,scorched_rice,scorched rice,imported,en,80,false
-ingredient_alias_705,scrambled_egg,scrambled egg,imported,en,80,false
-ingredient_alias_706,scrambled_eggs,scrambled eggs,imported,en,80,false
-ingredient_alias_707,scratch_by_combining,scratch by combining,imported,en,80,false
-ingredient_alias_708,seafood,seafood,imported,en,80,false
-ingredient_alias_709,seafood_broth,seafood broth,imported,en,80,false
-ingredient_alias_710,seafood_including_sea_cucumber,seafood (including sea cucumber,imported,en,80,false
-ingredient_alias_711,seasoning,seasoning,imported,en,80,false
-ingredient_alias_712,seasonings,various seasonings,imported,en,80,false
-ingredient_alias_713,seaweed_flakes,dried seaweed flakes,imported,en,80,false
-ingredient_alias_714,semolina,semolina,imported,en,80,false
-ingredient_alias_715,separate_green_chili,separate green chili,imported,en,80,false
-ingredient_alias_716,serunding,serunding,imported,en,80,false
-ingredient_alias_717,sesame_oil,sesame oil,imported,en,80,false
-ingredient_alias_718,sesame_paste,sesame paste,imported,en,80,false
-ingredient_alias_719,sesame_seeds,roasted sesame seeds,imported,en,80,false
-ingredient_alias_720,sesame_seeds,sesame seeds,imported,en,80,false
-ingredient_alias_721,several_side_dishes,several side dishes,imported,en,80,false
-ingredient_alias_722,sh_yu,shōyu,imported,en,80,false
-ingredient_alias_723,sh_yu_japanese_soy_sauce,shō-yu (Japanese soy sauce),imported,en,80,false
-ingredient_alias_724,shallot,sliced shallot,imported,en,80,false
-ingredient_alias_725,shallots,fried shallots,imported,en,80,false
-ingredient_alias_726,shallots,shallots,imported,en,80,false
-ingredient_alias_727,shaped_into_patties,shaped into patties,imported,en,80,false
-ingredient_alias_728,shellfish,shellfish,imported,en,80,false
-ingredient_alias_729,shiitake_mushrooms,shiitake mushrooms,imported,en,80,false
-ingredient_alias_730,short_grain_glutinous_rice,a short-grain glutinous rice,imported,en,80,false
-ingredient_alias_731,shredded,shredded,imported,en,80,false
-ingredient_alias_732,shredded_cabbage,shredded cabbage,imported,en,80,false
-ingredient_alias_733,shredded_cheese,shredded cheese,imported,en,80,false
-ingredient_alias_734,shredded_coconut_as_an_emulsifier,shredded coconut as an emulsifier,imported,en,80,false
-ingredient_alias_735,shredded_lettuce,shredded lettuce,imported,en,80,false
-ingredient_alias_736,shredded_nori,shredded nori,imported,en,80,false
-ingredient_alias_737,shredded_wood_ear,shredded wood ear,imported,en,80,false
-ingredient_alias_738,shredded_young_coconut,shredded young coconut,imported,en,80,false
-ingredient_alias_739,shrimp,cooked shrimp,imported,en,80,false
-ingredient_alias_740,shrimp,dried shrimp,imported,en,80,false
-ingredient_alias_741,shrimp,fried shrimp,imported,en,80,false
-ingredient_alias_742,shrimp,shrimp,imported,en,80,false
-ingredient_alias_743,shrimp_crackers,fried shrimp crackers,imported,en,80,false
-ingredient_alias_744,shrimp_paste,shrimp paste,imported,en,80,false
-ingredient_alias_745,shrimps,dried shrimps,imported,en,80,false
-ingredient_alias_746,sichuan_pepper,Sichuan pepper,imported,en,80,false
-ingredient_alias_747,side_dishes,various side dishes,imported,en,80,false
-ingredient_alias_748,sides_dishes,sides dishes,imported,en,80,false
-ingredient_alias_749,significant_amounts_of_meat,significant amounts of meat,imported,en,80,false
-ingredient_alias_750,silken_tofu,silken tofu,imported,en,80,false
-ingredient_alias_751,simply_smeared,simply smeared,imported,en,80,false
-ingredient_alias_752,sirloin_bone_in,sirloin bone-in,imported,en,80,false
-ingredient_alias_753,skewered,skewered,imported,en,80,false
-ingredient_alias_754,slice_of_banana,a slice of banana,imported,en,80,false
-ingredient_alias_755,slices_of_bananas,various slices of bananas,imported,en,80,false
-ingredient_alias_756,slices_of_pork,slices of pork,imported,en,80,false
-ingredient_alias_757,slightly_fermented_rice_dough,slightly fermented rice dough,imported,en,80,false
-ingredient_alias_758,slowly_simmered_for_many_hours,slowly simmered for many hours,imported,en,80,false
-ingredient_alias_759,small_amounts_of_alcohol,small amounts of alcohol,imported,en,80,false
-ingredient_alias_760,small_portion_of_rice,a small portion of rice,imported,en,80,false
-ingredient_alias_761,small_portions_of_various_dishes,small portions of various dishes,imported,en,80,false
-ingredient_alias_762,smashed_garlic,smashed garlic,imported,en,80,false
-ingredient_alias_763,smetana,smetana,imported,en,80,false
-ingredient_alias_764,smoked_bangus_milkfish,smoked bangus (milkfish),imported,en,80,false
-ingredient_alias_765,snails,snails,imported,en,80,false
-ingredient_alias_766,soaked,soaked,imported,en,80,false
-ingredient_alias_767,soft_texture,soft texture,imported,en,80,false
-ingredient_alias_768,soft_tofu,soft tofu,imported,en,80,false
-ingredient_alias_769,sometimes,sometimes,imported,en,80,false
-ingredient_alias_770,sometimes_also_dasima_kelp,sometimes also dasima (kelp),imported,en,80,false
-ingredient_alias_771,sometimes_dried_shrimp,sometimes dried shrimp,imported,en,80,false
-ingredient_alias_772,sometimes_egg,sometimes egg,imported,en,80,false
-ingredient_alias_773,sometimes_fish_balls,sometimes fish balls,imported,en,80,false
-ingredient_alias_774,sometimes_mixed,sometimes mixed,imported,en,80,false
-ingredient_alias_775,sometimes_nutmeg,sometimes nutmeg,imported,en,80,false
-ingredient_alias_776,sometimes_other_ingredients,sometimes other ingredients,imported,en,80,false
-ingredient_alias_777,sometimes_syrup,sometimes syrup,imported,en,80,false
-ingredient_alias_778,sometimes_tomatoes,sometimes tomatoes,imported,en,80,false
-ingredient_alias_779,sometimes_vegetable,sometimes Vegetable,imported,en,80,false
-ingredient_alias_780,soup,soup,imported,en,80,false
-ingredient_alias_781,soup_made_from_ground_soybeans,soup made from ground soybeans,imported,en,80,false
-ingredient_alias_782,sour_cream,sour cream,imported,en,80,false
-ingredient_alias_783,sour_flavours,sour flavours,imported,en,80,false
-ingredient_alias_784,soured_milk,soured milk,imported,en,80,false
-ingredient_alias_785,soy_sauce,soy sauce,imported,en,80,false
-ingredient_alias_786,soybean,fried soybean,imported,en,80,false
-ingredient_alias_787,soybeans,soybeans,imported,en,80,false
-ingredient_alias_788,soybeans_usually_black_soybeans,soybeans—usually black soybeans,imported,en,80,false
-ingredient_alias_789,spam,sliced Spam,imported,en,80,false
-ingredient_alias_790,specially_prepared_chicken_curry,specially prepared chicken curry,imported,en,80,false
-ingredient_alias_791,spice_mix,a spice mix,imported,en,80,false
-ingredient_alias_792,spiced,spiced,imported,en,80,false
-ingredient_alias_793,spiced_meat_mixture,a spiced meat mixture,imported,en,80,false
-ingredient_alias_794,spiced_minced,spiced minced,imported,en,80,false
-ingredient_alias_795,spices,spices,imported,en,80,false
-ingredient_alias_796,spices,various spices,imported,en,80,false
-ingredient_alias_797,spicy_coconut_curry_soup,spicy coconut curry soup,imported,en,80,false
-ingredient_alias_798,spicy_dish_made,spicy dish made,imported,en,80,false
-ingredient_alias_799,spicy_sauce,a spicy sauce,imported,en,80,false
-ingredient_alias_800,spinach,spinach,imported,en,80,false
-ingredient_alias_801,sprigs_of_green_onion,sprigs of green onion,imported,en,80,false
-ingredient_alias_802,spring_onion,spring onion,imported,en,80,false
-ingredient_alias_803,spring_onions,spring onions,imported,en,80,false
-ingredient_alias_804,spritz_of_calamansi_juice,spritz of calamansi juice,imported,en,80,false
-ingredient_alias_805,sprouts,sprouts,imported,en,80,false
-ingredient_alias_806,squid,squid,imported,en,80,false
-ingredient_alias_807,squid_slices,squid slices,imported,en,80,false
-ingredient_alias_808,star_anise,star anise,imported,en,80,false
-ingredient_alias_809,starch,starch,imported,en,80,false
-ingredient_alias_810,starch_derived_from_peas,starch derived from peas,imported,en,80,false
-ingredient_alias_811,starch_of_various_ingredients,starch of various ingredients,imported,en,80,false
-ingredient_alias_812,starchy_banana,starchy banana,imported,en,80,false
-ingredient_alias_813,stew_spooned_on_top,a stew spooned on top,imported,en,80,false
-ingredient_alias_814,sticky_rice,sticky rice,imported,en,80,false
-ingredient_alias_815,sticky_sweet_texture,sticky sweet texture,imported,en,80,false
-ingredient_alias_816,stir_fried_glutinous_rice_mixture,a stir-fried glutinous rice mixture,imported,en,80,false
-ingredient_alias_817,stir_fried_kimchi,stir-fried kimchi,imported,en,80,false
-ingredient_alias_818,stir_fried_wide_rice_noodles,stir-fried wide rice noodles,imported,en,80,false
-ingredient_alias_819,stir_frying_beef,stir-frying beef,imported,en,80,false
-ingredient_alias_820,stock,stock,imported,en,80,false
-ingredient_alias_821,straw_mushrooms,straw mushrooms,imported,en,80,false
-ingredient_alias_822,strips_of_bean_curd_sheets,strips of bean curd sheets,imported,en,80,false
-ingredient_alias_823,strips_of_beef_sirloin,strips of beef sirloin,imported,en,80,false
-ingredient_alias_824,stuffed,stuffed,imported,en,80,false
-ingredient_alias_825,such_as_apple,such as apple,imported,en,80,false
-ingredient_alias_826,such_as_centella_leaves,such as Centella leaves,imported,en,80,false
-ingredient_alias_827,such_as_chhena,such as chhena,imported,en,80,false
-ingredient_alias_828,such_as_chicken,such as chicken,imported,en,80,false
-ingredient_alias_829,such_as_chinese_star_anise,such as Chinese star anise,imported,en,80,false
-ingredient_alias_830,such_as_lettuce,such as lettuce,imported,en,80,false
-ingredient_alias_831,such_as_onions,such as onions,imported,en,80,false
-ingredient_alias_832,such_as_rice,such as rice,imported,en,80,false
-ingredient_alias_833,such_as_rousong,such as rousong,imported,en,80,false
-ingredient_alias_834,such_as_sliced_cucumber,such as sliced cucumber,imported,en,80,false
-ingredient_alias_835,such_as_wine,such as wine,imported,en,80,false
-ingredient_alias_836,sugar,sugar,imported,en,80,false
-ingredient_alias_837,sugar_beets,sugar beets),imported,en,80,false
-ingredient_alias_838,sumac_powder,sumac powder,imported,en,80,false
-ingredient_alias_839,sweet,a sweet,imported,en,80,false
-ingredient_alias_840,sweet,sweet,imported,en,80,false
-ingredient_alias_841,sweet_batter_using_flour,a sweet batter using flour,imported,en,80,false
-ingredient_alias_842,sweet_black_bean_paste,sweet black bean paste,imported,en,80,false
-ingredient_alias_843,sweet_brown_colored_sugar_syrup,sweet brown-colored sugar syrup,imported,en,80,false
-ingredient_alias_844,sweet_chili_fish_sauce,sweet chili fish sauce,imported,en,80,false
-ingredient_alias_845,sweet_filling,a sweet filling,imported,en,80,false
-ingredient_alias_846,sweet_mixture,a sweet mixture,imported,en,80,false
-ingredient_alias_847,sweet_paprika,sweet paprika,imported,en,80,false
-ingredient_alias_848,sweet_potato,sweet potato,imported,en,80,false
-ingredient_alias_849,sweet_potato_starch,sweet potato starch,imported,en,80,false
-ingredient_alias_850,sweet_potatoes,sweet potatoes,imported,en,80,false
-ingredient_alias_851,sweet_scented_osmanthus,sweet-scented osmanthus,imported,en,80,false
-ingredient_alias_852,sweet_soy_sauce,sweet soy sauce,imported,en,80,false
-ingredient_alias_853,sweetened,sweetened,imported,en,80,false
-ingredient_alias_854,sweetened_cheese,sweetened cheese,imported,en,80,false
-ingredient_alias_855,sweetened_coconut_milk,sweetened coconut milk,imported,en,80,false
-ingredient_alias_856,sweetened_coconut_strips,sweetened coconut strips,imported,en,80,false
-ingredient_alias_857,sweetened_roasted_pork,sweetened roasted pork,imported,en,80,false
-ingredient_alias_858,sweetened_tiger_nuts,sweetened tiger nuts,imported,en,80,false
-ingredient_alias_859,tamarind,tamarind,imported,en,80,false
-ingredient_alias_860,tapay_fermented_cooked_rice,tapay (fermented cooked rice),imported,en,80,false
-ingredient_alias_861,tapioca,tapioca,imported,en,80,false
-ingredient_alias_862,tapioca_flour,tapioca flour,imported,en,80,false
-ingredient_alias_863,tapioca_starch,tapioca starch,imported,en,80,false
-ingredient_alias_864,taro,taro,imported,en,80,false
-ingredient_alias_865,teff_flour,teff flour,imported,en,80,false
-ingredient_alias_866,tempeh,tempeh,imported,en,80,false
-ingredient_alias_867,tenderloin,tenderloin,imported,en,80,false
-ingredient_alias_868,thick_gravy,thick gravy,imported,en,80,false
-ingredient_alias_869,thick_round_rice_noodles_mixed,thick round rice noodles mixed,imported,en,80,false
-ingredient_alias_870,thickened,thickened,imported,en,80,false
-ingredient_alias_871,thicker_yellow_egg_noodles,thicker yellow egg noodles,imported,en,80,false
-ingredient_alias_872,thin,a thin,imported,en,80,false
-ingredient_alias_873,thin,thin,imported,en,80,false
-ingredient_alias_874,thin_egg_omelet,sliced thin egg omelet,imported,en,80,false
-ingredient_alias_875,thin_flour,thin flour-,imported,en,80,false
-ingredient_alias_876,thin_noodles_typically_vermicelli,thin noodles (typically vermicelli,imported,en,80,false
-ingredient_alias_877,thin_paper_like,thin paper-like,imported,en,80,false
-ingredient_alias_878,thin_rice_vermicelli_of_hot,thin rice vermicelli of hot,imported,en,80,false
-ingredient_alias_879,thin_slice_of_kamaboko,a thin slice of kamaboko,imported,en,80,false
-ingredient_alias_880,thin_slices_of_ham,thin slices of ham,imported,en,80,false
-ingredient_alias_881,thin_yellow_noodles,thin yellow noodles,imported,en,80,false
-ingredient_alias_882,thinly_sliced_sour_green_mango,thinly sliced sour green mango,imported,en,80,false
-ingredient_alias_883,three_main_ingredients,three main ingredients,imported,en,80,false
-ingredient_alias_884,threes,threes,imported,en,80,false
-ingredient_alias_885,tkemali,tkemali,imported,en,80,false
-ingredient_alias_886,tklapi,tklapi,imported,en,80,false
-ingredient_alias_887,toasted_rice_flour,toasted rice flour,imported,en,80,false
-ingredient_alias_888,tofu,fried tofu,imported,en,80,false
-ingredient_alias_889,tofu,tofu,imported,en,80,false
-ingredient_alias_890,tofu_combined,tofu combined,imported,en,80,false
-ingredient_alias_891,tofu_dubu,tofu (dubu),imported,en,80,false
-ingredient_alias_892,tofu_skin,tofu skin,imported,en,80,false
-ingredient_alias_893,tomato,tomato,imported,en,80,false
-ingredient_alias_894,tomato,tomatoes,imported,en,80,false
-ingredient_alias_895,tomato_paste,fresh tomato paste,imported,en,80,false
-ingredient_alias_896,tomato_paste,tomato paste,imported,en,80,false
-ingredient_alias_897,tomato_sauce,tomato sauce,imported,en,80,false
-ingredient_alias_898,tomato_slices,tomato slices,imported,en,80,false
-ingredient_alias_899,tomatoes,tomatoes,imported,en,80,false
-ingredient_alias_900,toppings,toppings,imported,en,80,false
-ingredient_alias_901,toppings_of_fresh,toppings of fresh,imported,en,80,false
-ingredient_alias_902,toppings_such_as_chicken,toppings such as chicken,imported,en,80,false
-ingredient_alias_903,tossed,tossed,imported,en,80,false
-ingredient_alias_904,traditionally_beef,traditionally beef,imported,en,80,false
-ingredient_alias_905,turkey_drippings,the turkey drippings,imported,en,80,false
-ingredient_alias_906,turkey_meat,turkey meat,imported,en,80,false
-ingredient_alias_907,turmeric,turmeric,imported,en,80,false
-ingredient_alias_908,turmeric_powder,turmeric powder,imported,en,80,false
-ingredient_alias_909,twisted_knobs_of_dough,twisted knobs of dough,imported,en,80,false
-ingredient_alias_910,two_alternating_coloured_layers,two alternating coloured layers,imported,en,80,false
-ingredient_alias_911,two_chutneys,two chutneys,imported,en,80,false
-ingredient_alias_912,type_of_meat,some type of meat,imported,en,80,false
-ingredient_alias_913,types_of_noodles,various types of noodles,imported,en,80,false
-ingredient_alias_914,typically,typically,imported,en,80,false
-ingredient_alias_915,typically_a_thin,typically a thin,imported,en,80,false
-ingredient_alias_916,typically_including_vegetable,typically including Vegetable,imported,en,80,false
-ingredient_alias_917,ube,ube,imported,en,80,false
-ingredient_alias_918,ubiquitous_nampla_fish_sauce,the ubiquitous nampla (fish sauce),imported,en,80,false
-ingredient_alias_919,unleavened_batter,unleavened batter,imported,en,80,false
-ingredient_alias_920,unshelled_small_shrimp,unshelled small shrimp,imported,en,80,false
-ingredient_alias_921,unspiced_variety_of_apple_butter,unspiced variety of apple butter,imported,en,80,false
-ingredient_alias_922,unsweetened_batter_of_water,an unsweetened batter of water,imported,en,80,false
-ingredient_alias_923,upper_mustard_stems,upper mustard stems),imported,en,80,false
-ingredient_alias_924,urad_beans,urad beans,imported,en,80,false
-ingredient_alias_925,usually_a_rooster_chicken,usually a Rooster (chicken),imported,en,80,false
-ingredient_alias_926,usually_bananas,usually bananas,imported,en,80,false
-ingredient_alias_927,usually_beef,usually beef,imported,en,80,false
-ingredient_alias_928,usually_covered_in_powdered_sugar,usually covered in powdered sugar,imported,en,80,false
-ingredient_alias_929,usually_flattened,usually flattened,imported,en,80,false
-ingredient_alias_930,usually_garnished,usually garnished,imported,en,80,false
-ingredient_alias_931,usually_lamb,usually lamb,imported,en,80,false
-ingredient_alias_932,usually_sambal,usually sambal,imported,en,80,false
-ingredient_alias_933,usually_vegetable_bouillon,usually vegetable bouillon,imported,en,80,false
-ingredient_alias_934,vanilla_extract,vanilla extract,imported,en,80,false
-ingredient_alias_935,variations_including_mushrooms,some variations including mushrooms,imported,en,80,false
-ingredient_alias_936,variety_of_contrasting_condiments,a variety of contrasting condiments,imported,en,80,false
-ingredient_alias_937,variety_of_side_dishes,a variety of side dishes,imported,en,80,false
-ingredient_alias_938,variety_of_spreads,a variety of spreads,imported,en,80,false
-ingredient_alias_939,veal,sliced veal,imported,en,80,false
-ingredient_alias_940,veal,veal,imported,en,80,false
-ingredient_alias_941,veal_cutlet_coated,a veal cutlet coated,imported,en,80,false
-ingredient_alias_942,veal_rib_chop,veal rib chop,imported,en,80,false
-ingredient_alias_943,vegetable,Vegetable,imported,en,80,false
-ingredient_alias_944,vegetable,raw Vegetable,imported,en,80,false
-ingredient_alias_945,vegetable,some fresh Vegetable,imported,en,80,false
-ingredient_alias_946,vegetable,some kind of vegetable,imported,en,80,false
-ingredient_alias_947,vegetable,vegetable,imported,en,80,false
-ingredient_alias_948,vegetable_curry,a vegetable curry,imported,en,80,false
-ingredient_alias_949,vegetable_including_shiitake_mushrooms,Vegetable (including shiitake mushrooms,imported,en,80,false
-ingredient_alias_950,vegetable_oil,vegetable oil,imported,en,80,false
-ingredient_alias_951,vegetable_placed_in_a_pot,fried Vegetable placed in a pot,imported,en,80,false
-ingredient_alias_952,vegetable_such_as_carrots,Vegetable such as carrots,imported,en,80,false
-ingredient_alias_953,vegetable_such_as_chinese_kailan,Vegetable such as Chinese kailan,imported,en,80,false
-ingredient_alias_954,vegetable_such_as_sliced_tomato,Vegetable such as sliced tomato,imported,en,80,false
-ingredient_alias_955,vegetables,various vegetables,imported,en,80,false
-ingredient_alias_956,vermicelli,vermicelli,imported,en,80,false
-ingredient_alias_957,vinegar,vinegar,imported,en,80,false
-ingredient_alias_958,vinegar_based_dipping_sauces,vinegar-based dipping sauces,imported,en,80,false
-ingredient_alias_959,walnuts,chopped walnuts,imported,en,80,false
-ingredient_alias_960,walnuts,walnuts,imported,en,80,false
-ingredient_alias_961,walnuts_juglans_regia,chopped walnuts (Juglans regia),imported,en,80,false
-ingredient_alias_962,water_buffalo_milk,water buffalo milk,imported,en,80,false
-ingredient_alias_963,water_dropwort,water dropwort,imported,en,80,false
-ingredient_alias_964,water_spinach,chopped water spinach,imported,en,80,false
-ingredient_alias_965,well_fermented,well-fermented,imported,en,80,false
-ingredient_alias_966,wheat,wheat,imported,en,80,false
-ingredient_alias_967,wheat_flour,wheat flour,imported,en,80,false
-ingredient_alias_968,wheat_flour_dough,wheat flour dough,imported,en,80,false
-ingredient_alias_969,white,white,imported,en,80,false
-ingredient_alias_970,white_bread,white bread,imported,en,80,false
-ingredient_alias_971,white_button_mushrooms,white button mushrooms,imported,en,80,false
-ingredient_alias_972,white_onions,chopped white onions,imported,en,80,false
-ingredient_alias_973,white_rice,cooked white rice,imported,en,80,false
-ingredient_alias_974,white_rice,white rice,imported,en,80,false
-ingredient_alias_975,white_sesame,white sesame,imported,en,80,false
-ingredient_alias_976,wide,wide,imported,en,80,false
-ingredient_alias_977,wide_variety_of_distinct_soups,a wide variety of distinct soups,imported,en,80,false
-ingredient_alias_978,wider_variety_of_fillings,a wider variety of fillings,imported,en,80,false
-ingredient_alias_979,without_coconut_milk,without coconut milk),imported,en,80,false
-ingredient_alias_980,wonton_dumplings,wonton dumplings,imported,en,80,false
-ingredient_alias_981,wontons,wontons,imported,en,80,false
-ingredient_alias_982,ya_cai,ya cai,imported,en,80,false
-ingredient_alias_983,yak_meat,yak meat,imported,en,80,false
-ingredient_alias_984,yeast,yeast,imported,en,80,false
-ingredient_alias_985,yellow_food_coloring,yellow food coloring,imported,en,80,false
-ingredient_alias_986,yoghurt,yoghurt,imported,en,80,false
-ingredient_alias_987,zhajiang,zhajiang,imported,en,80,false
-ingredient_alias_988,zucchini,zucchini,imported,en,80,false
+ingredient_alias_2,added_flavorings,added flavorings,imported,en,80,false
+ingredient_alias_3,added_spices,added spices,imported,en,80,false
+ingredient_alias_4,addition_of_raisins,the addition of raisins,imported,en,80,false
+ingredient_alias_5,additions,various additions,imported,en,80,false
+ingredient_alias_6,advocaat,advocaat,imported,en,80,false
+ingredient_alias_7,afterwards,afterwards,imported,en,80,false
+ingredient_alias_8,airy_texture,airy texture,imported,en,80,false
+ingredient_alias_9,almonds,almonds,imported,en,80,false
+ingredient_alias_10,along,along,imported,en,80,false
+ingredient_alias_11,alternatively,alternatively,imported,en,80,false
+ingredient_alias_12,among_others,among others,imported,en,80,false
+ingredient_alias_13,anchovy,anchovy,imported,en,80,false
+ingredient_alias_14,angel_hair_pasta,angel hair pasta),imported,en,80,false
+ingredient_alias_15,anko_bean_paste,anko bean paste,imported,en,80,false
+ingredient_alias_16,annatto_extract,annatto extract,imported,en,80,false
+ingredient_alias_17,aromatic_rice,aromatic rice,imported,en,80,false
+ingredient_alias_18,array_of_distinct_curries,an array of distinct curries,imported,en,80,false
+ingredient_alias_19,arrowroot_starch_darker_color,arrowroot starch (darker color,imported,en,80,false
+ingredient_alias_20,asam_tamarind,asam (tamarind,imported,en,80,false
+ingredient_alias_21,assortment_of_indian_spices,an assortment of Indian spices,imported,en,80,false
+ingredient_alias_22,b_chamel_sauce,béchamel sauce,imported,en,80,false
+ingredient_alias_23,bacon,sliced bacon,imported,en,80,false
+ingredient_alias_24,badi,badi,imported,en,80,false
+ingredient_alias_25,bajra,bajra,imported,en,80,false
+ingredient_alias_26,baking_powder,baking powder,imported,en,80,false
+ingredient_alias_27,baking_soda,baking soda,imported,en,80,false
+ingredient_alias_28,bakso_meatballs,sliced bakso (meatballs),imported,en,80,false
+ingredient_alias_29,bamboo,bamboo,imported,en,80,false
+ingredient_alias_30,banana_leaves,banana leaves,imported,en,80,false
+ingredient_alias_31,basella,basella,imported,en,80,false
+ingredient_alias_32,basil,basil,imported,en,80,false
+ingredient_alias_33,batter,batter,imported,en,80,false
+ingredient_alias_34,batter_consisting_of_rice_flour,a batter consisting of rice flour,imported,en,80,false
+ingredient_alias_35,batter_of_eggs,a batter of eggs,imported,en,80,false
+ingredient_alias_36,bean_curd_skin,bean curd skin,imported,en,80,false
+ingredient_alias_37,bean_sprouts,bean sprouts,imported,en,80,false
+ingredient_alias_38,beans,beans,imported,en,80,false
+ingredient_alias_39,beans,beans),imported,en,80,false
+ingredient_alias_40,beans_either_whole,cooked beans (either whole,imported,en,80,false
+ingredient_alias_41,beans_embedded_throughout_the_cake,beans embedded throughout the cake,imported,en,80,false
+ingredient_alias_42,beaten_eggs,beaten eggs,imported,en,80,false
+ingredient_alias_43,beef,beef,imported,en,80,false
+ingredient_alias_44,beef,beef),imported,en,80,false
+ingredient_alias_45,beef,ground beef,imported,en,80,false
+ingredient_alias_46,beef,the beef,imported,en,80,false
+ingredient_alias_47,beef_floss,beef floss,imported,en,80,false
+ingredient_alias_48,beef_offal,beef offal,imported,en,80,false
+ingredient_alias_49,beef_stew,beef stew,imported,en,80,false
+ingredient_alias_50,belachan,belachan,imported,en,80,false
+ingredient_alias_51,bell_pepper,bell pepper,imported,en,80,false
+ingredient_alias_52,bell_peppers,bell peppers,imported,en,80,false
+ingredient_alias_53,bergedel,bergedel,imported,en,80,false
+ingredient_alias_54,bird_chilies,fried dried bird chilies,imported,en,80,false
+ingredient_alias_55,black_eyed_peas,black-eyed peas,imported,en,80,false
+ingredient_alias_56,black_glutinous_rice_porridge,black glutinous rice porridge,imported,en,80,false
+ingredient_alias_57,black_lentils,black lentils,imported,en,80,false
+ingredient_alias_58,black_mushroom,black mushroom,imported,en,80,false
+ingredient_alias_59,black_pepper,black pepper,imported,en,80,false
+ingredient_alias_60,black_pepper_pods,fresh black pepper pods,imported,en,80,false
+ingredient_alias_61,blend_of_spices,a blend of spices,imported,en,80,false
+ingredient_alias_62,blends_of_vegetable,various blends of Vegetable,imported,en,80,false
+ingredient_alias_63,blond_roux,blond roux,imported,en,80,false
+ingredient_alias_64,blood,blood,imported,en,80,false
+ingredient_alias_65,blue_colored_rice,blue-colored rice,imported,en,80,false
+ingredient_alias_66,boiling_water,boiling water,imported,en,80,false
+ingredient_alias_67,bok_choy,bok choy,imported,en,80,false
+ingredient_alias_68,bombay_mix,Bombay mix,imported,en,80,false
+ingredient_alias_69,bonito_flakes,bonito flakes,imported,en,80,false
+ingredient_alias_70,both,both,imported,en,80,false
+ingredient_alias_71,both_pork,both pork,imported,en,80,false
+ingredient_alias_72,breadcrumbs,breadcrumbs,imported,en,80,false
+ingredient_alias_73,breaded,a breaded,imported,en,80,false
+ingredient_alias_74,bright_red_suspension,bright red suspension,imported,en,80,false
+ingredient_alias_75,brinjal,brinjal,imported,en,80,false
+ingredient_alias_76,broad_rice_noodles,broad rice noodles,imported,en,80,false
+ingredient_alias_77,broccoli,broccoli,imported,en,80,false
+ingredient_alias_78,broccoli_along,finely chopped broccoli along,imported,en,80,false
+ingredient_alias_79,broth,a small amount of broth,imported,en,80,false
+ingredient_alias_80,broth,broth,imported,en,80,false
+ingredient_alias_81,brown_color,brown color,imported,en,80,false
+ingredient_alias_82,brown_gravy,brown gravy,imported,en,80,false
+ingredient_alias_83,brown_sugar,brown sugar,imported,en,80,false
+ingredient_alias_84,brown_sugar_sauce,brown sugar sauce,imported,en,80,false
+ingredient_alias_85,buckwheat_flour,buckwheat flour,imported,en,80,false
+ingredient_alias_86,bulgur,bulgur,imported,en,80,false
+ingredient_alias_87,buli,buli,imported,en,80,false
+ingredient_alias_88,burdock,burdock,imported,en,80,false
+ingredient_alias_89,but_they_are_not_compulsory,but they are not compulsory,imported,en,80,false
+ingredient_alias_90,butter,butter,imported,en,80,false
+ingredient_alias_91,buttermilk,buttermilk,imported,en,80,false
+ingredient_alias_92,cabbage,cabbage,imported,en,80,false
+ingredient_alias_93,cabbages,cabbages,imported,en,80,false
+ingredient_alias_94,caciocavallo_cheese,caciocavallo cheese,imported,en,80,false
+ingredient_alias_95,calamansi,calamansi,imported,en,80,false
+ingredient_alias_96,candlenut,candlenut,imported,en,80,false
+ingredient_alias_97,cane_sugar,cane sugar,imported,en,80,false
+ingredient_alias_98,cardamom,cardamom,imported,en,80,false
+ingredient_alias_99,carrot,carrot,imported,en,80,false
+ingredient_alias_100,carrots,carrots,imported,en,80,false
+ingredient_alias_101,carrots,carrots),imported,en,80,false
+ingredient_alias_102,cassava,cassava,imported,en,80,false
+ingredient_alias_103,cassava,dried cassava,imported,en,80,false
+ingredient_alias_104,cassava_cakes,cassava cakes,imported,en,80,false
+ingredient_alias_105,caviar,caviar,imported,en,80,false
+ingredient_alias_106,cayenne_based_seasoning,cayenne-based seasoning,imported,en,80,false
+ingredient_alias_107,celery,celery,imported,en,80,false
+ingredient_alias_108,cheese,cheese,imported,en,80,false
+ingredient_alias_109,cherries,cherries,imported,en,80,false
+ingredient_alias_110,cherry_plum_pur_e,cherry plum purée,imported,en,80,false
+ingredient_alias_111,chestnuts,chestnuts,imported,en,80,false
+ingredient_alias_112,chewier_than_buckwheat_noodles,chewier than buckwheat noodles),imported,en,80,false
+ingredient_alias_113,chicken,chicken,imported,en,80,false
+ingredient_alias_114,chicken_carcasses,chicken carcasses,imported,en,80,false
+ingredient_alias_115,chicken_cooked,chicken cooked,imported,en,80,false
+ingredient_alias_116,chicken_curry,chicken curry,imported,en,80,false
+ingredient_alias_117,chicken_rendang,chicken rendang,imported,en,80,false
+ingredient_alias_118,chicken_skin,chicken skin,imported,en,80,false
+ingredient_alias_119,chicken_stewed_in_soy_sauce,chicken stewed in soy sauce,imported,en,80,false
+ingredient_alias_120,chickpea_flour,chickpea flour,imported,en,80,false
+ingredient_alias_121,chickpeas,chickpeas,imported,en,80,false
+ingredient_alias_122,chik,chik),imported,en,80,false
+ingredient_alias_123,chili,chili,imported,en,80,false
+ingredient_alias_124,chili_bean_paste,chili bean paste,imported,en,80,false
+ingredient_alias_125,chili_oil,chili oil,imported,en,80,false
+ingredient_alias_126,chili_paste,chili paste),imported,en,80,false
+ingredient_alias_127,chili_peppers,chili peppers,imported,en,80,false
+ingredient_alias_128,chili_powder,chili powder,imported,en,80,false
+ingredient_alias_129,chilies,chilies,imported,en,80,false
+ingredient_alias_130,chilis,chilis,imported,en,80,false
+ingredient_alias_131,chilli,chilli,imported,en,80,false
+ingredient_alias_132,chillies,chillies,imported,en,80,false
+ingredient_alias_133,chinese_cabbage,Chinese cabbage,imported,en,80,false
+ingredient_alias_134,chives,chives,imported,en,80,false
+ingredient_alias_135,chunjang,chunjang,imported,en,80,false
+ingredient_alias_136,chunks_of_chicken,chunks of chicken,imported,en,80,false
+ingredient_alias_137,cilantro,cilantro,imported,en,80,false
+ingredient_alias_138,cinnamon,cinnamon,imported,en,80,false
+ingredient_alias_139,clarified_butter_most_often_ghee,clarified butter (most often ghee),imported,en,80,false
+ingredient_alias_140,coated,coated,imported,en,80,false
+ingredient_alias_141,coated_in_flaked_coconut,coated in flaked coconut,imported,en,80,false
+ingredient_alias_142,coconut,coconut,imported,en,80,false
+ingredient_alias_143,coconut_chutney,coconut chutney,imported,en,80,false
+ingredient_alias_144,coconut_cream,coconut cream,imported,en,80,false
+ingredient_alias_145,coconut_leaves,coconut leaves,imported,en,80,false
+ingredient_alias_146,coconut_milk,coconut milk,imported,en,80,false
+ingredient_alias_147,coconut_milk_broth,coconut milk broth,imported,en,80,false
+ingredient_alias_148,coconut_milk_broth_thickened,coconut milk broth thickened,imported,en,80,false
+ingredient_alias_149,coconut_shavings,coconut shavings,imported,en,80,false
+ingredient_alias_150,coconut_strips,coconut strips,imported,en,80,false
+ingredient_alias_151,cold,a cold,imported,en,80,false
+ingredient_alias_152,cold_broth,cold broth,imported,en,80,false
+ingredient_alias_153,cold_noodles_made_from_wheat,cold noodles made from wheat,imported,en,80,false
+ingredient_alias_154,collard_greens,collard greens,imported,en,80,false
+ingredient_alias_155,coloring,coloring,imported,en,80,false
+ingredient_alias_156,coloured_green,coloured green,imported,en,80,false
+ingredient_alias_157,combination_of_dried_shrimps,a combination of dried shrimps,imported,en,80,false
+ingredient_alias_158,condensed_milk,condensed milk,imported,en,80,false
+ingredient_alias_159,condiments_like_chopped_scallion,condiments like chopped scallion,imported,en,80,false
+ingredient_alias_160,cooked,cooked,imported,en,80,false
+ingredient_alias_161,cooking_oil,cooking oil,imported,en,80,false
+ingredient_alias_162,cooled_soba,cooled soba,imported,en,80,false
+ingredient_alias_163,coriander,coriander,imported,en,80,false
+ingredient_alias_164,corm_of_the_konjac_plant,the corm of the konjac plant,imported,en,80,false
+ingredient_alias_165,corn,corn,imported,en,80,false
+ingredient_alias_166,corn_cooked_in_one_pot,corn cooked in one pot,imported,en,80,false
+ingredient_alias_167,corn_flour,corn flour,imported,en,80,false
+ingredient_alias_168,corn_starch,corn starch,imported,en,80,false
+ingredient_alias_169,cornmeal,cornmeal,imported,en,80,false
+ingredient_alias_170,cornstarch,cornstarch,imported,en,80,false
+ingredient_alias_171,cottage_cheese,cottage cheese,imported,en,80,false
+ingredient_alias_172,cowpeas,cowpeas,imported,en,80,false
+ingredient_alias_173,cr_pe,crêpe,imported,en,80,false
+ingredient_alias_174,crab,crab,imported,en,80,false
+ingredient_alias_175,crab_are_all_common,crab are all common),imported,en,80,false
+ingredient_alias_176,cracked_wheat,cracked wheat,imported,en,80,false
+ingredient_alias_177,crawfish,crawfish,imported,en,80,false
+ingredient_alias_178,cream,cream,imported,en,80,false
+ingredient_alias_179,crisp,crisp,imported,en,80,false
+ingredient_alias_180,crisped_rice,crisped rice,imported,en,80,false
+ingredient_alias_181,crispy_crackers,crispy crackers,imported,en,80,false
+ingredient_alias_182,crispy_pork_skin,crispy pork skin,imported,en,80,false
+ingredient_alias_183,crullers,crullers,imported,en,80,false
+ingredient_alias_184,crumbled_crunchy_puri,crumbled crunchy puri,imported,en,80,false
+ingredient_alias_185,crushed_chicharr_n_pork_rinds,crushed chicharrón (pork rinds),imported,en,80,false
+ingredient_alias_186,cucumber,cucumber,imported,en,80,false
+ingredient_alias_187,cucumber,sliced cucumber,imported,en,80,false
+ingredient_alias_188,cumin_seeds,cumin seeds,imported,en,80,false
+ingredient_alias_189,curd,curd,imported,en,80,false
+ingredient_alias_190,curried_beef,curried beef,imported,en,80,false
+ingredient_alias_191,curried_chicken,curried chicken,imported,en,80,false
+ingredient_alias_192,curry_leaves,fried curry leaves,imported,en,80,false
+ingredient_alias_193,curry_sauce,curry sauce,imported,en,80,false
+ingredient_alias_194,curry_spices,various curry spices,imported,en,80,false
+ingredient_alias_195,cut_up,cut up,imported,en,80,false
+ingredient_alias_196,cutlery,cutlery,imported,en,80,false
+ingredient_alias_197,cuttlefish,cuttlefish,imported,en,80,false
+ingredient_alias_198,dairy_products,dairy products,imported,en,80,false
+ingredient_alias_199,dark_soy_sauce,dark soy sauce,imported,en,80,false
+ingredient_alias_200,dashi,dashi,imported,en,80,false
+ingredient_alias_201,date_palm_jaggery,date palm jaggery,imported,en,80,false
+ingredient_alias_202,daylily_buds,dried daylily buds,imported,en,80,false
+ingredient_alias_203,deep_frying_process,deep frying process,imported,en,80,false
+ingredient_alias_204,desiccated_coconut,desiccated coconut,imported,en,80,false
+ingredient_alias_205,dhal,dhal,imported,en,80,false
+ingredient_alias_206,diced,diced,imported,en,80,false
+ingredient_alias_207,diced_green_onion,diced green onion,imported,en,80,false
+ingredient_alias_208,diced_green_onions,diced green onions,imported,en,80,false
+ingredient_alias_209,diced_pork,diced pork,imported,en,80,false
+ingredient_alias_210,diced_tomatoes,diced tomatoes,imported,en,80,false
+ingredient_alias_211,diced_vegetable,diced Vegetable,imported,en,80,false
+ingredient_alias_212,different_fillings,different fillings,imported,en,80,false
+ingredient_alias_213,dill,dill,imported,en,80,false
+ingredient_alias_214,dipped_in_tsukejiru_lit,dipped in tsukejiru (lit,imported,en,80,false
+ingredient_alias_215,dipping_sauce,dipping sauce,imported,en,80,false
+ingredient_alias_216,dipping_sauce,the dipping sauce,imported,en,80,false
+ingredient_alias_217,do_not_contain_any_buckwheat,do not contain any buckwheat,imported,en,80,false
+ingredient_alias_218,douchi_fermented_black_beans,douchi (fermented black beans),imported,en,80,false
+ingredient_alias_219,dough,a dough,imported,en,80,false
+ingredient_alias_220,dough,dough,imported,en,80,false
+ingredient_alias_221,dressed,dressed,imported,en,80,false
+ingredient_alias_222,durian,durian,imported,en,80,false
+ingredient_alias_223,dusted,dusted,imported,en,80,false
+ingredient_alias_224,egg,egg,imported,en,80,false
+ingredient_alias_225,egg,fried egg,imported,en,80,false
+ingredient_alias_226,egg,sliced egg,imported,en,80,false
+ingredient_alias_227,egg_curry,egg curry,imported,en,80,false
+ingredient_alias_228,egg_noodles,-egg noodles,imported,en,80,false
+ingredient_alias_229,egg_noodles,egg noodles,imported,en,80,false
+ingredient_alias_230,egg_rolls,egg rolls,imported,en,80,false
+ingredient_alias_231,egg_topping,egg topping,imported,en,80,false
+ingredient_alias_232,eggplants,eggplants,imported,en,80,false
+ingredient_alias_233,eggs,eggs,imported,en,80,false
+ingredient_alias_234,either_chicken,either chicken,imported,en,80,false
+ingredient_alias_235,either_fresh,either fresh,imported,en,80,false
+ingredient_alias_236,either_newly_harvested_rice_pinipig,either newly harvested rice (pinipig),imported,en,80,false
+ingredient_alias_237,either_rice_flour,either rice flour,imported,en,80,false
+ingredient_alias_238,either_soy_sauce,either soy sauce,imported,en,80,false
+ingredient_alias_239,enhanced,enhanced,imported,en,80,false
+ingredient_alias_240,especially_glutinous,especially glutinous,imported,en,80,false
+ingredient_alias_241,etc,etc,imported,en,80,false
+ingredient_alias_242,falafel,falafel,imported,en,80,false
+ingredient_alias_243,fava_beans,fava beans,imported,en,80,false
+ingredient_alias_244,fermented_batter,a fermented batter,imported,en,80,false
+ingredient_alias_245,fermented_rice,fermented rice,imported,en,80,false
+ingredient_alias_246,fermented_rice_batter,a fermented rice batter,imported,en,80,false
+ingredient_alias_247,fermented_soaked_glutinous_rice_mixed,fermented soaked glutinous rice mixed,imported,en,80,false
+ingredient_alias_248,fermented_soybean_based_sauce,a fermented soybean-based sauce,imported,en,80,false
+ingredient_alias_249,filling_of_chopped_roasted_peanuts,a filling of chopped roasted peanuts,imported,en,80,false
+ingredient_alias_250,filling_of_grated_coconut,a filling of grated coconut,imported,en,80,false
+ingredient_alias_251,filling_of_rice,a filling of rice,imported,en,80,false
+ingredient_alias_252,fillings_made_of_toasted_soybean,fillings made of toasted soybean,imported,en,80,false
+ingredient_alias_253,finished_in_a_claypot,finished in a claypot,imported,en,80,false
+ingredient_alias_254,fish,a fish,imported,en,80,false
+ingredient_alias_255,fish,dried fish,imported,en,80,false
+ingredient_alias_256,fish,fish,imported,en,80,false
+ingredient_alias_257,fish,fish),imported,en,80,false
+ingredient_alias_258,fish,fried fish,imported,en,80,false
+ingredient_alias_259,fish,ground fish,imported,en,80,false
+ingredient_alias_260,fish_cake,fish cake,imported,en,80,false
+ingredient_alias_261,fish_cake_slices,fish cake slices,imported,en,80,false
+ingredient_alias_262,fish_curry,fish curry,imported,en,80,false
+ingredient_alias_263,fish_mint,fish mint,imported,en,80,false
+ingredient_alias_264,fish_paste,fish paste,imported,en,80,false
+ingredient_alias_265,fish_sauce,fish sauce,imported,en,80,false
+ingredient_alias_266,fish_sauce_as_condiments,fish sauce as condiments,imported,en,80,false
+ingredient_alias_267,fish_sauce_nam_pa,"fish sauce (""nam pa"")",imported,en,80,false
+ingredient_alias_268,fishcake,fishcake,imported,en,80,false
+ingredient_alias_269,flat_rice_noodles,flat rice noodles),imported,en,80,false
+ingredient_alias_270,flavoring,flavoring,imported,en,80,false
+ingredient_alias_271,flavoured,flavoured,imported,en,80,false
+ingredient_alias_272,flour,flour,imported,en,80,false
+ingredient_alias_273,food_colouring,food colouring,imported,en,80,false
+ingredient_alias_274,formed_into_cylinders_on_skewers,formed into cylinders on skewers,imported,en,80,false
+ingredient_alias_275,fractured_rice_grains,fractured rice grains,imported,en,80,false
+ingredient_alias_276,fruit,fruit,imported,en,80,false
+ingredient_alias_277,fruit_juice,fruit juice,imported,en,80,false
+ingredient_alias_278,fruit_preserves,fruit preserves,imported,en,80,false
+ingredient_alias_279,fruit_pur_e,fruit purée,imported,en,80,false
+ingredient_alias_280,fruits,fruits,imported,en,80,false
+ingredient_alias_281,frying_in_a_light_oil,frying in a light oil,imported,en,80,false
+ingredient_alias_282,frying_in_oil,frying in oil,imported,en,80,false
+ingredient_alias_283,fu_zhu,fu zhu,imported,en,80,false
+ingredient_alias_284,gai_lan,gai lan,imported,en,80,false
+ingredient_alias_285,galangal,galangal,imported,en,80,false
+ingredient_alias_286,galapong_washed,galapong - washed,imported,en,80,false
+ingredient_alias_287,ganjang,ganjang,imported,en,80,false
+ingredient_alias_288,garlic,fried chopped garlic,imported,en,80,false
+ingredient_alias_289,garlic,garlic,imported,en,80,false
+ingredient_alias_290,garlic_chives,chopped garlic chives,imported,en,80,false
+ingredient_alias_291,garlic_cloves,chopped garlic cloves,imported,en,80,false
+ingredient_alias_292,garlic_garnish,garlic garnish,imported,en,80,false
+ingredient_alias_293,garnish,garnish,imported,en,80,false
+ingredient_alias_294,garnish_of_onions,a garnish of onions,imported,en,80,false
+ingredient_alias_295,garnished,garnished,imported,en,80,false
+ingredient_alias_296,gelugur,gelugur),imported,en,80,false
+ingredient_alias_297,ginger,ginger,imported,en,80,false
+ingredient_alias_298,giving_it_a_density,giving it a density,imported,en,80,false
+ingredient_alias_299,giving_them_a_light,giving them a light,imported,en,80,false
+ingredient_alias_300,glass_noodles_in_chicken_consomm,glass noodles in chicken consommé,imported,en,80,false
+ingredient_alias_301,glutinous_rice,glutinous rice,imported,en,80,false
+ingredient_alias_302,glutinous_rice,ground glutinous rice,imported,en,80,false
+ingredient_alias_303,glutinous_rice_batter,glutinous rice batter,imported,en,80,false
+ingredient_alias_304,glutinous_rice_cooked,glutinous rice cooked,imported,en,80,false
+ingredient_alias_305,glutinous_rice_flour,glutinous rice flour,imported,en,80,false
+ingredient_alias_306,glutinous_rice_mixed,glutinous rice mixed,imported,en,80,false
+ingredient_alias_307,glutinous_rice_pounded_into_paste,glutinous rice pounded into paste,imported,en,80,false
+ingredient_alias_308,glutinous_rice_shaped_into_balls,glutinous rice shaped into balls,imported,en,80,false
+ingredient_alias_309,glutinous_rice_stuffed,glutinous rice stuffed,imported,en,80,false
+ingredient_alias_310,glutinus_irce_flour,glutinus irce flour,imported,en,80,false
+ingredient_alias_311,goat,goat,imported,en,80,false
+ingredient_alias_312,goat_milk,goat milk,imported,en,80,false
+ingredient_alias_313,gochujang_chili_pepper_paste,gochujang (chili pepper paste),imported,en,80,false
+ingredient_alias_314,grains_such_as_rice,grains such as rice,imported,en,80,false
+ingredient_alias_315,gram_flour,gram flour,imported,en,80,false
+ingredient_alias_316,gram_flour_chickpea_flour,gram flour (chickpea flour),imported,en,80,false
+ingredient_alias_317,grated_cassava,grated cassava,imported,en,80,false
+ingredient_alias_318,grated_daikon,grated daikon,imported,en,80,false
+ingredient_alias_319,grated_young_coconut_mixed,grated young coconut mixed,imported,en,80,false
+ingredient_alias_320,gravies,gravies,imported,en,80,false
+ingredient_alias_321,green_chilies,green chilies,imported,en,80,false
+ingredient_alias_322,green_coloured_pandan,green-coloured pandan,imported,en,80,false
+ingredient_alias_323,green_cubanelle_peppers,green cubanelle peppers,imported,en,80,false
+ingredient_alias_324,green_onion_scallions,green onion (scallions),imported,en,80,false
+ingredient_alias_325,green_onions,chopped green onions,imported,en,80,false
+ingredient_alias_326,green_papaya,green papaya,imported,en,80,false
+ingredient_alias_327,green_pepper_sauce,green pepper sauce,imported,en,80,false
+ingredient_alias_328,green_sauce,a green sauce,imported,en,80,false
+ingredient_alias_329,green_vegetable,fresh green Vegetable,imported,en,80,false
+ingredient_alias_330,grilled,grilled,imported,en,80,false
+ingredient_alias_331,grilled_chunks_of_chicken,grilled chunks of chicken,imported,en,80,false
+ingredient_alias_332,grilled_meat,grilled meat,imported,en,80,false
+ingredient_alias_333,grilled_tomatoes,grilled tomatoes,imported,en,80,false
+ingredient_alias_334,ground,ground,imported,en,80,false
+ingredient_alias_335,ground_minced_meat,ground/minced meat,imported,en,80,false
+ingredient_alias_336,ground_soaked_glutinous_rice,ground-soaked glutinous rice,imported,en,80,false
+ingredient_alias_337,ham,ham,imported,en,80,false
+ingredient_alias_338,hamburger_patty,a hamburger patty,imported,en,80,false
+ingredient_alias_339,hand_pulled_lamian_noodles,hand-pulled lamian noodles,imported,en,80,false
+ingredient_alias_340,handmade,handmade,imported,en,80,false
+ingredient_alias_341,herbs,various herbs,imported,en,80,false
+ingredient_alias_342,holy_basil,holy basil,imported,en,80,false
+ingredient_alias_343,holy_trinity_of_onion,"the ""holy trinity"" of onion",imported,en,80,false
+ingredient_alias_344,honey,honey,imported,en,80,false
+ingredient_alias_345,hor_fun_wide_rice_noodles,hor fun (wide rice noodles),imported,en,80,false
+ingredient_alias_346,hot_broth_of_dashi,a hot broth of dashi,imported,en,80,false
+ingredient_alias_347,hot_pepper_sauce,hot pepper sauce,imported,en,80,false
+ingredient_alias_348,hot_water,hot water,imported,en,80,false
+ingredient_alias_349,ice_cream_filling,an ice cream filling,imported,en,80,false
+ingredient_alias_350,in_a_cow_milk,cooked in a cow milk,imported,en,80,false
+ingredient_alias_351,in_a_special_metal_pan,fried in a special metal pan,imported,en,80,false
+ingredient_alias_352,in_butter,fried in butter,imported,en,80,false
+ingredient_alias_353,in_other_versions,in other versions,imported,en,80,false
+ingredient_alias_354,includes_butter,includes butter,imported,en,80,false
+ingredient_alias_355,including_buckwheat,including buckwheat (메밀,imported,en,80,false
+ingredient_alias_356,including_calabaza,including calabaza,imported,en,80,false
+ingredient_alias_357,including_meats,including meats,imported,en,80,false
+ingredient_alias_358,indian_bay_leaf,Indian bay leaf,imported,en,80,false
+ingredient_alias_359,indian_spices,Indian spices,imported,en,80,false
+ingredient_alias_360,inside_a_rolled_pita,inside a rolled pita,imported,en,80,false
+ingredient_alias_361,iron,iron,imported,en,80,false
+ingredient_alias_362,is_flavoured,is flavoured,imported,en,80,false
+ingredient_alias_363,is_saut_ed,is sautéed,imported,en,80,false
+ingredient_alias_364,it_is_shaped_into_balls,it is shaped into balls,imported,en,80,false
+ingredient_alias_365,it_may_also_be_made,it may also be made,imported,en,80,false
+ingredient_alias_366,jackfruit_jam,jackfruit jam,imported,en,80,false
+ingredient_alias_367,jaggery,jaggery,imported,en,80,false
+ingredient_alias_368,jaggery_cooked_in_oil,jaggery cooked in oil,imported,en,80,false
+ingredient_alias_369,jam_filling,a jam filling,imported,en,80,false
+ingredient_alias_370,julienned_carrots,julienned carrots,imported,en,80,false
+ingredient_alias_371,julienned_potatoes,finely julienned potatoes,imported,en,80,false
+ingredient_alias_372,just_vegetable,just Vegetable,imported,en,80,false
+ingredient_alias_373,kaffir_lime_leaves,kaffir lime leaves,imported,en,80,false
+ingredient_alias_374,kale,kale,imported,en,80,false
+ingredient_alias_375,kefir,kefir,imported,en,80,false
+ingredient_alias_376,ketchup,ketchup,imported,en,80,false
+ingredient_alias_377,kikurage,kikurage,imported,en,80,false
+ingredient_alias_378,kneaded,kneaded,imported,en,80,false
+ingredient_alias_379,kokum,kokum,imported,en,80,false
+ingredient_alias_380,kombu,kombu,imported,en,80,false
+ingredient_alias_381,kudzu,kudzu (칡,imported,en,80,false
+ingredient_alias_382,lactic_acid,lactic acid,imported,en,80,false
+ingredient_alias_383,lamb,ground lamb,imported,en,80,false
+ingredient_alias_384,lamb,lamb,imported,en,80,false
+ingredient_alias_385,lard,lard,imported,en,80,false
+ingredient_alias_386,large_bowl_of_rice,a large bowl of rice,imported,en,80,false
+ingredient_alias_387,leaf_wrapping,a leaf wrapping,imported,en,80,false
+ingredient_alias_388,leafy_vegetable,leafy Vegetable,imported,en,80,false
+ingredient_alias_389,leek_filling,leek filling,imported,en,80,false
+ingredient_alias_390,leeks,chopped leeks,imported,en,80,false
+ingredient_alias_391,lemon,lemon,imported,en,80,false
+ingredient_alias_392,lemon_basil,lemon basil,imported,en,80,false
+ingredient_alias_393,lemon_wedges,lemon wedges,imported,en,80,false
+ingredient_alias_394,lemongrass,lemongrass,imported,en,80,false
+ingredient_alias_395,lengths,lengths,imported,en,80,false
+ingredient_alias_396,lentil,a cooked lentil,imported,en,80,false
+ingredient_alias_397,lentils,lentils,imported,en,80,false
+ingredient_alias_398,lentils_dal,lentils (dal),imported,en,80,false
+ingredient_alias_399,less_than_1,less than 1,imported,en,80,false
+ingredient_alias_400,lettuce,lettuce,imported,en,80,false
+ingredient_alias_401,light_chicken_broth,light chicken broth,imported,en,80,false
+ingredient_alias_402,light_soy_sauce,light soy sauce,imported,en,80,false
+ingredient_alias_403,lightly_cooked_meats,lightly cooked meats,imported,en,80,false
+ingredient_alias_404,lightly_fermented_in_water,lightly fermented in water,imported,en,80,false
+ingredient_alias_405,lime,lime,imported,en,80,false
+ingredient_alias_406,lime_juice,lime juice,imported,en,80,false
+ingredient_alias_407,lime_leaves,lime leaves,imported,en,80,false
+ingredient_alias_408,liqueur,liqueur,imported,en,80,false
+ingredient_alias_409,liquid_palm_sugar,liquid palm sugar,imported,en,80,false
+ingredient_alias_410,little_wheat_starch,a little wheat starch,imported,en,80,false
+ingredient_alias_411,liver,liver,imported,en,80,false
+ingredient_alias_412,long,long,imported,en,80,false
+ingredient_alias_413,long_grain_rice,long-grain rice,imported,en,80,false
+ingredient_alias_414,long_grain_rice_flour,long-grain rice flour,imported,en,80,false
+ingredient_alias_415,lotus_roots,lotus roots,imported,en,80,false
+ingredient_alias_416,lower_enlarged_mustard_stems,lower enlarged mustard stems,imported,en,80,false
+ingredient_alias_417,lye,lye,imported,en,80,false
+ingredient_alias_418,mackerel,mackerel,imported,en,80,false
+ingredient_alias_419,made_into_a_breaded_cutlet,made into a breaded cutlet,imported,en,80,false
+ingredient_alias_420,mainly,mainly,imported,en,80,false
+ingredient_alias_421,maize_flour,maize flour,imported,en,80,false
+ingredient_alias_422,maize_hominy_meal,maize hominy meal,imported,en,80,false
+ingredient_alias_423,malagkit_sticky_rice,ground malagkit (sticky rice),imported,en,80,false
+ingredient_alias_424,many_toppings,many toppings,imported,en,80,false
+ingredient_alias_425,mashed_mung_beans,mashed mung beans,imported,en,80,false
+ingredient_alias_426,matcha,matcha,imported,en,80,false
+ingredient_alias_427,mayonnaise,mayonnaise,imported,en,80,false
+ingredient_alias_428,meat,a ground meat,imported,en,80,false
+ingredient_alias_429,meat,ground meat,imported,en,80,false
+ingredient_alias_430,meat,meat,imported,en,80,false
+ingredient_alias_431,meat,slow-cooked meat,imported,en,80,false
+ingredient_alias_432,meat,some kind of meat,imported,en,80,false
+ingredient_alias_433,meat,the meat,imported,en,80,false
+ingredient_alias_434,meat_chicken,meat (chicken,imported,en,80,false
+ingredient_alias_435,meat_curry,a meat curry,imported,en,80,false
+ingredient_alias_436,meat_floss,meat floss,imported,en,80,false
+ingredient_alias_437,meat_mainly_lamb,meat (mainly lamb,imported,en,80,false
+ingredient_alias_438,meat_sauce,a meat sauce,imported,en,80,false
+ingredient_alias_439,meat_such_as_chicken,a meat such as chicken,imported,en,80,false
+ingredient_alias_440,meat_such_as_chicken,meat (such as chicken,imported,en,80,false
+ingredient_alias_441,meat_tenderizing_tool,a meat tenderizing tool,imported,en,80,false
+ingredient_alias_442,meatballs,meatballs,imported,en,80,false
+ingredient_alias_443,meats,meats,imported,en,80,false
+ingredient_alias_444,memil,memil),imported,en,80,false
+ingredient_alias_445,mild_broth_from_dashi,a mild broth from dashi,imported,en,80,false
+ingredient_alias_446,milk,milk,imported,en,80,false
+ingredient_alias_447,minced_garlic,minced garlic,imported,en,80,false
+ingredient_alias_448,minced_meat,minced meat,imported,en,80,false
+ingredient_alias_449,minced_pork,minced pork,imported,en,80,false
+ingredient_alias_450,minced_shallots,minced shallots,imported,en,80,false
+ingredient_alias_451,minced_wood_ear_mushroom,minced wood ear mushroom,imported,en,80,false
+ingredient_alias_452,mint_leaves,mint leaves,imported,en,80,false
+ingredient_alias_453,mirin,mirin,imported,en,80,false
+ingredient_alias_454,miso,miso,imported,en,80,false
+ingredient_alias_455,mixed,mixed,imported,en,80,false
+ingredient_alias_456,mixed_seafood,mixed seafood,imported,en,80,false
+ingredient_alias_457,mixed_vegetable,mixed Vegetable,imported,en,80,false
+ingredient_alias_458,mixture_of_flour,a mixture of flour,imported,en,80,false
+ingredient_alias_459,mixture_of_garlic,a ground mixture of garlic,imported,en,80,false
+ingredient_alias_460,mixture_of_lemon,a mixture of lemon,imported,en,80,false
+ingredient_alias_461,mixture_of_rice,a mixture of rice,imported,en,80,false
+ingredient_alias_462,mixture_of_spices,a mixture of spices,imported,en,80,false
+ingredient_alias_463,mixture_of_tapioca,a mixture of tapioca,imported,en,80,false
+ingredient_alias_464,more_varieties_of_soybeans,more varieties of soybeans,imported,en,80,false
+ingredient_alias_465,most_commonly_seafood,most commonly seafood,imported,en,80,false
+ingredient_alias_466,most_commonly_thick_rice_noodles,most commonly thick rice noodles,imported,en,80,false
+ingredient_alias_467,mozzarella,mozzarella,imported,en,80,false
+ingredient_alias_468,mullet,mullet,imported,en,80,false
+ingredient_alias_469,mung,mung-,imported,en,80,false
+ingredient_alias_470,mung_bean,mung bean,imported,en,80,false
+ingredient_alias_471,mung_bean_sprouts,mung bean sprouts,imported,en,80,false
+ingredient_alias_472,mung_beans,mung beans,imported,en,80,false
+ingredient_alias_473,mung_dal_khichri,mung dal khichri,imported,en,80,false
+ingredient_alias_474,mungbean_starch,mungbean starch,imported,en,80,false
+ingredient_alias_475,muscovado,muscovado,imported,en,80,false
+ingredient_alias_476,mushroom,mushroom,imported,en,80,false
+ingredient_alias_477,mushrooms,mushrooms,imported,en,80,false
+ingredient_alias_478,mussels,mussels,imported,en,80,false
+ingredient_alias_479,mustard,mustard,imported,en,80,false
+ingredient_alias_480,mustard_greens,mustard greens,imported,en,80,false
+ingredient_alias_481,mustard_oil,mustard oil,imported,en,80,false
+ingredient_alias_482,mutton,mutton,imported,en,80,false
+ingredient_alias_483,mutton,mutton),imported,en,80,false
+ingredient_alias_484,no_animal_products,no animal products,imported,en,80,false
+ingredient_alias_485,no_soy_sauce,no soy sauce,imported,en,80,false
+ingredient_alias_486,non_glutinous_rice,non-glutinous rice,imported,en,80,false
+ingredient_alias_487,non_vegetarian_curries_like_chicken,non vegetarian curries like chicken,imported,en,80,false
+ingredient_alias_488,noodle,noodle,imported,en,80,false
+ingredient_alias_489,noodles,noodles,imported,en,80,false
+ingredient_alias_490,noodles,the noodles,imported,en,80,false
+ingredient_alias_491,noodles_made,noodles made,imported,en,80,false
+ingredient_alias_492,now_also_from_wheat_flour,now also from wheat flour,imported,en,80,false
+ingredient_alias_493,nowadays_more_rarely_buckwheat_flour,(nowadays more rarely) buckwheat flour,imported,en,80,false
+ingredient_alias_494,numerous_variations,numerous variations,imported,en,80,false
+ingredient_alias_495,nuts,nuts,imported,en,80,false
+ingredient_alias_496,offal,offal,imported,en,80,false
+ingredient_alias_497,often,often,imported,en,80,false
+ingredient_alias_498,often_mixed,often mixed,imported,en,80,false
+ingredient_alias_499,oil,oil,imported,en,80,false
+ingredient_alias_500,oily,oily,imported,en,80,false
+ingredient_alias_501,olive_oil,olive oil,imported,en,80,false
+ingredient_alias_502,omelette_made,an omelette made,imported,en,80,false
+ingredient_alias_503,oncom,oncom,imported,en,80,false
+ingredient_alias_504,oncom_fermented_beans,oncom fermented beans,imported,en,80,false
+ingredient_alias_505,one,one,imported,en,80,false
+ingredient_alias_506,onion,onion,imported,en,80,false
+ingredient_alias_507,onion,onions,imported,en,80,false
+ingredient_alias_508,onions,chopped onions,imported,en,80,false
+ingredient_alias_509,onions,fried onions,imported,en,80,false
+ingredient_alias_510,onions,onions,imported,en,80,false
+ingredient_alias_511,onions,onions),imported,en,80,false
+ingredient_alias_512,other_condiments,other condiments,imported,en,80,false
+ingredient_alias_513,other_garnishes,other garnishes,imported,en,80,false
+ingredient_alias_514,other_meats,other meats,imported,en,80,false
+ingredient_alias_515,other_pulses,other pulses,imported,en,80,false
+ingredient_alias_516,other_spices,some other spices,imported,en,80,false
+ingredient_alias_517,other_vegetable,other Vegetable,imported,en,80,false
+ingredient_alias_518,others,others,imported,en,80,false
+ingredient_alias_519,others_can_also_be_found,others can also be found,imported,en,80,false
+ingredient_alias_520,ovals,ovals,imported,en,80,false
+ingredient_alias_521,oyster_sauce,oyster sauce,imported,en,80,false
+ingredient_alias_522,oysters,oysters,imported,en,80,false
+ingredient_alias_523,padaek,padaek,imported,en,80,false
+ingredient_alias_524,palm_sugar,palm sugar,imported,en,80,false
+ingredient_alias_525,pandan_leaf,pandan leaf,imported,en,80,false
+ingredient_alias_526,pandan_leaves,pandan leaves,imported,en,80,false
+ingredient_alias_527,pandan_leaves_to_add_aroma,pandan leaves to add aroma,imported,en,80,false
+ingredient_alias_528,papadums,papadums,imported,en,80,false
+ingredient_alias_529,paprika,paprika,imported,en,80,false
+ingredient_alias_530,peaches,peaches,imported,en,80,false
+ingredient_alias_531,peanut_oil,fried peanut oil,imported,en,80,false
+ingredient_alias_532,peanuts,peanuts,imported,en,80,false
+ingredient_alias_533,peas,peas,imported,en,80,false
+ingredient_alias_534,pepper,ground pepper,imported,en,80,false
+ingredient_alias_535,pepper,pepper,imported,en,80,false
+ingredient_alias_536,phrik_nampla,phrik nampla,imported,en,80,false
+ingredient_alias_537,pickled_bamboo_shoot,pickled bamboo shoot,imported,en,80,false
+ingredient_alias_538,pickled_bean_curd,pickled bean curd,imported,en,80,false
+ingredient_alias_539,pickled_ginger,pickled ginger,imported,en,80,false
+ingredient_alias_540,pickled_green_beans,pickled green beans,imported,en,80,false
+ingredient_alias_541,pickled_vegetable,pickled Vegetable,imported,en,80,false
+ingredient_alias_542,pickled_vegetable_carrots,pickled Vegetable (carrots,imported,en,80,false
+ingredient_alias_543,pickles,pickles,imported,en,80,false
+ingredient_alias_544,pieces_of_mutton,some pieces of mutton,imported,en,80,false
+ingredient_alias_545,pig_bones_is,pig bones is,imported,en,80,false
+ingredient_alias_546,pig_s_liver,pig's liver,imported,en,80,false
+ingredient_alias_547,pig_s_trotters,pig's trotters,imported,en,80,false
+ingredient_alias_548,pigeon_peas,pigeon peas,imported,en,80,false
+ingredient_alias_549,pinch_of_salt,a pinch of salt,imported,en,80,false
+ingredient_alias_550,pine_nuts,pine nuts,imported,en,80,false
+ingredient_alias_551,pineapples,pineapples,imported,en,80,false
+ingredient_alias_552,pistachios,pistachios,imported,en,80,false
+ingredient_alias_553,pork,ground pork,imported,en,80,false
+ingredient_alias_554,pork,pork,imported,en,80,false
+ingredient_alias_555,pork_back_fat,pork back fat,imported,en,80,false
+ingredient_alias_556,pork_belly,pork belly,imported,en,80,false
+ingredient_alias_557,pork_belly_chinese_mu_wan,pork belly (Chinese mu wan),imported,en,80,false
+ingredient_alias_558,pork_bone,pork bone,imported,en,80,false
+ingredient_alias_559,pork_bones,pork bones,imported,en,80,false
+ingredient_alias_560,pork_broth,pork broth,imported,en,80,false
+ingredient_alias_561,pork_ears,pork ears,imported,en,80,false
+ingredient_alias_562,pork_in_coconut_milk_broth,pork in coconut milk broth (,imported,en,80,false
+ingredient_alias_563,pork_slices,pork slices,imported,en,80,false
+ingredient_alias_564,possibly_some_chili_sauce,possibly some chili sauce,imported,en,80,false
+ingredient_alias_565,potato,fried potato,imported,en,80,false
+ingredient_alias_566,potato,potato,imported,en,80,false
+ingredient_alias_567,potato_cakes,potato cakes,imported,en,80,false
+ingredient_alias_568,potato_starch,potato starch,imported,en,80,false
+ingredient_alias_569,potatoes,potatoes,imported,en,80,false
+ingredient_alias_570,potatoes_as_a_side,fried potatoes as a side,imported,en,80,false
+ingredient_alias_571,potential_plethora_of_other_grains,a potential plethora of other grains,imported,en,80,false
+ingredient_alias_572,poultry,poultry,imported,en,80,false
+ingredient_alias_573,pounded_chicken,pounded chicken,imported,en,80,false
+ingredient_alias_574,pounded_sticky_rice,pounded sticky rice,imported,en,80,false
+ingredient_alias_575,powdered_sugar,(powdered) sugar,imported,en,80,false
+ingredient_alias_576,powdered_sugar,powdered sugar,imported,en,80,false
+ingredient_alias_577,prawn,fried prawn,imported,en,80,false
+ingredient_alias_578,prawn,prawn,imported,en,80,false
+ingredient_alias_579,prawns,prawns,imported,en,80,false
+ingredient_alias_580,pre_cooked_rice,pre-cooked rice,imported,en,80,false
+ingredient_alias_581,prepared_rice,prepared rice,imported,en,80,false
+ingredient_alias_582,preserved_radish,preserved radish,imported,en,80,false
+ingredient_alias_583,preserved_vegetable,preserved Vegetable,imported,en,80,false
+ingredient_alias_584,primary_ingredient_of_soybean_paste,the primary ingredient of soybean paste,imported,en,80,false
+ingredient_alias_585,puddings,puddings,imported,en,80,false
+ingredient_alias_586,puffed_rice,puffed rice,imported,en,80,false
+ingredient_alias_587,pulled_long_noodles,pulled long noodles,imported,en,80,false
+ingredient_alias_588,pulse_bengal_gram,the pulse Bengal gram,imported,en,80,false
+ingredient_alias_589,pumpkin,pumpkin,imported,en,80,false
+ingredient_alias_590,pur_ed_spinach,puréed spinach,imported,en,80,false
+ingredient_alias_591,purple_onion,purple onion,imported,en,80,false
+ingredient_alias_592,quail_eggs,quail eggs,imported,en,80,false
+ingredient_alias_593,radish,radish,imported,en,80,false
+ingredient_alias_594,rag_made,ragù made,imported,en,80,false
+ingredient_alias_595,ragi,ragi,imported,en,80,false
+ingredient_alias_596,raisins,raisins,imported,en,80,false
+ingredient_alias_597,rakhine_ngapi,Rakhine ngapi,imported,en,80,false
+ingredient_alias_598,red_bean,red bean,imported,en,80,false
+ingredient_alias_599,red_bean_paste,red bean paste,imported,en,80,false
+ingredient_alias_600,red_beans,red beans,imported,en,80,false
+ingredient_alias_601,red_chili,red chili,imported,en,80,false
+ingredient_alias_602,red_chili_peppers,red chili peppers,imported,en,80,false
+ingredient_alias_603,red_frozen_food_colouring,red frozen food colouring,imported,en,80,false
+ingredient_alias_604,refried,refried),imported,en,80,false
+ingredient_alias_605,regular_rice_flour,regular rice flour,imported,en,80,false
+ingredient_alias_606,resulting_in_a_lighter_taste,resulting in a lighter taste,imported,en,80,false
+ingredient_alias_607,rice,cooked rice,imported,en,80,false
+ingredient_alias_608,rice,fried rice,imported,en,80,false
+ingredient_alias_609,rice,ground rice,imported,en,80,false
+ingredient_alias_610,rice,rice,imported,en,80,false
+ingredient_alias_611,rice_along,cooked rice along,imported,en,80,false
+ingredient_alias_612,rice_balls,rice balls,imported,en,80,false
+ingredient_alias_613,rice_batter,rice batter,imported,en,80,false
+ingredient_alias_614,rice_cake,rice cake,imported,en,80,false
+ingredient_alias_615,rice_cooked_in_boiling_milk,rice cooked in boiling milk,imported,en,80,false
+ingredient_alias_616,rice_cooked_in_broth,rice cooked in broth,imported,en,80,false
+ingredient_alias_617,rice_cooked_in_milk,rice cooked in milk,imported,en,80,false
+ingredient_alias_618,rice_crepe,rice crepe,imported,en,80,false
+ingredient_alias_619,rice_flour,rice flour,imported,en,80,false
+ingredient_alias_620,rice_flour_based_batter,a rice flour-based batter,imported,en,80,false
+ingredient_alias_621,rice_flour_cooked_in_milk,rice flour cooked in milk,imported,en,80,false
+ingredient_alias_622,rice_flour_dough,a rice flour dough,imported,en,80,false
+ingredient_alias_623,rice_flour_kneaded,rice flour kneaded,imported,en,80,false
+ingredient_alias_624,rice_mixed,rice mixed,imported,en,80,false
+ingredient_alias_625,rice_noodles,rice noodles,imported,en,80,false
+ingredient_alias_626,rice_noodles_rice_vermicelli,rice noodles (rice vermicelli,imported,en,80,false
+ingredient_alias_627,rice_powder,rice powder,imported,en,80,false
+ingredient_alias_628,rice_usually_basmati,rice (usually basmati),imported,en,80,false
+ingredient_alias_629,rice_vermicelli,rice vermicelli,imported,en,80,false
+ingredient_alias_630,rice_vermicelli_mixed,rice vermicelli mixed,imported,en,80,false
+ingredient_alias_631,rice_washed,cooked rice washed,imported,en,80,false
+ingredient_alias_632,rich,a rich,imported,en,80,false
+ingredient_alias_633,richness,richness,imported,en,80,false
+ingredient_alias_634,ripe_banana,ripe banana,imported,en,80,false
+ingredient_alias_635,ripe_bananas,ripe bananas,imported,en,80,false
+ingredient_alias_636,rock_sugar,rock sugar,imported,en,80,false
+ingredient_alias_637,rolled_into_small_round_cakes,rolled into small round cakes,imported,en,80,false
+ingredient_alias_638,rose_water,rose water,imported,en,80,false
+ingredient_alias_639,round_savory_pancakes_made,round savory pancakes made,imported,en,80,false
+ingredient_alias_640,s_g_bh_j,sāgå bhåjā,imported,en,80,false
+ingredient_alias_641,saagu,saagu,imported,en,80,false
+ingredient_alias_642,saffron,saffron,imported,en,80,false
+ingredient_alias_643,sago,sago,imported,en,80,false
+ingredient_alias_644,sago_pearls,sago pearls,imported,en,80,false
+ingredient_alias_645,salad_of_cured_salted_fish,a salad of cured salted fish,imported,en,80,false
+ingredient_alias_646,salami,salami,imported,en,80,false
+ingredient_alias_647,salsa,salsa,imported,en,80,false
+ingredient_alias_648,salt,a small amount of salt,imported,en,80,false
+ingredient_alias_649,salt,salt,imported,en,80,false
+ingredient_alias_650,salted_butter,salted butter,imported,en,80,false
+ingredient_alias_651,salted_duck_egg,salted duck egg,imported,en,80,false
+ingredient_alias_652,salted_egg,salted egg,imported,en,80,false
+ingredient_alias_653,salted_egg_yolk,salted egg yolk,imported,en,80,false
+ingredient_alias_654,sambal_goreng_urap,sambal goreng urap,imported,en,80,false
+ingredient_alias_655,sambal_relish,sambal relish,imported,en,80,false
+ingredient_alias_656,sambals,sambals,imported,en,80,false
+ingredient_alias_657,sambar,sambar,imported,en,80,false
+ingredient_alias_658,satay,satay,imported,en,80,false
+ingredient_alias_659,sauce_made_from_sesame_oil,a sauce made from sesame oil,imported,en,80,false
+ingredient_alias_660,sauce_of_soy_sauce,a sauce of soy sauce,imported,en,80,false
+ingredient_alias_661,sauced,sauced,imported,en,80,false
+ingredient_alias_662,sauces,sauces,imported,en,80,false
+ingredient_alias_663,sausage,sausage,imported,en,80,false
+ingredient_alias_664,savory_filling,a savory filling,imported,en,80,false
+ingredient_alias_665,savory_filling_on_the_inside,savory filling on the inside,imported,en,80,false
+ingredient_alias_666,savory_sauce,savory sauce,imported,en,80,false
+ingredient_alias_667,savory_stuffing,savory stuffing,imported,en,80,false
+ingredient_alias_668,scallion_oil,scallion oil,imported,en,80,false
+ingredient_alias_669,scallion_pieces,scallion pieces,imported,en,80,false
+ingredient_alias_670,scallions,scallions,imported,en,80,false
+ingredient_alias_671,scorched_rice,scorched rice,imported,en,80,false
+ingredient_alias_672,scrambled_egg,scrambled egg,imported,en,80,false
+ingredient_alias_673,scrambled_eggs,scrambled eggs,imported,en,80,false
+ingredient_alias_674,scratch_by_combining,scratch by combining,imported,en,80,false
+ingredient_alias_675,seafood,seafood,imported,en,80,false
+ingredient_alias_676,seafood_broth,seafood broth,imported,en,80,false
+ingredient_alias_677,seafood_including_sea_cucumber,seafood (including sea cucumber,imported,en,80,false
+ingredient_alias_678,seasoning,seasoning,imported,en,80,false
+ingredient_alias_679,seasonings,various seasonings,imported,en,80,false
+ingredient_alias_680,seaweed_flakes,dried seaweed flakes,imported,en,80,false
+ingredient_alias_681,semolina,semolina,imported,en,80,false
+ingredient_alias_682,separate_green_chili,separate green chili,imported,en,80,false
+ingredient_alias_683,serunding,serunding,imported,en,80,false
+ingredient_alias_684,sesame_oil,sesame oil,imported,en,80,false
+ingredient_alias_685,sesame_paste,sesame paste,imported,en,80,false
+ingredient_alias_686,sesame_seeds,roasted sesame seeds,imported,en,80,false
+ingredient_alias_687,sesame_seeds,sesame seeds,imported,en,80,false
+ingredient_alias_688,several_side_dishes,several side dishes,imported,en,80,false
+ingredient_alias_689,sh_yu,shōyu,imported,en,80,false
+ingredient_alias_690,sh_yu_japanese_soy_sauce,shō-yu (Japanese soy sauce),imported,en,80,false
+ingredient_alias_691,shallot,sliced shallot,imported,en,80,false
+ingredient_alias_692,shallots,fried shallots,imported,en,80,false
+ingredient_alias_693,shallots,shallots,imported,en,80,false
+ingredient_alias_694,shaped_into_patties,shaped into patties,imported,en,80,false
+ingredient_alias_695,shellfish,shellfish,imported,en,80,false
+ingredient_alias_696,shiitake_mushrooms,shiitake mushrooms,imported,en,80,false
+ingredient_alias_697,short_grain_glutinous_rice,a short-grain glutinous rice,imported,en,80,false
+ingredient_alias_698,shredded,shredded,imported,en,80,false
+ingredient_alias_699,shredded_cabbage,shredded cabbage,imported,en,80,false
+ingredient_alias_700,shredded_cheese,shredded cheese,imported,en,80,false
+ingredient_alias_701,shredded_coconut_as_an_emulsifier,shredded coconut as an emulsifier,imported,en,80,false
+ingredient_alias_702,shredded_lettuce,shredded lettuce,imported,en,80,false
+ingredient_alias_703,shredded_nori,shredded nori,imported,en,80,false
+ingredient_alias_704,shredded_wood_ear,shredded wood ear,imported,en,80,false
+ingredient_alias_705,shredded_young_coconut,shredded young coconut,imported,en,80,false
+ingredient_alias_706,shrimp,cooked shrimp,imported,en,80,false
+ingredient_alias_707,shrimp,dried shrimp,imported,en,80,false
+ingredient_alias_708,shrimp,fried shrimp,imported,en,80,false
+ingredient_alias_709,shrimp,shrimp,imported,en,80,false
+ingredient_alias_710,shrimp_crackers,fried shrimp crackers,imported,en,80,false
+ingredient_alias_711,shrimp_paste,shrimp paste,imported,en,80,false
+ingredient_alias_712,shrimps,dried shrimps,imported,en,80,false
+ingredient_alias_713,sichuan_pepper,Sichuan pepper,imported,en,80,false
+ingredient_alias_714,side_dishes,various side dishes,imported,en,80,false
+ingredient_alias_715,sides_dishes,sides dishes,imported,en,80,false
+ingredient_alias_716,significant_amounts_of_meat,significant amounts of meat,imported,en,80,false
+ingredient_alias_717,silken_tofu,silken tofu,imported,en,80,false
+ingredient_alias_718,simply_smeared,simply smeared,imported,en,80,false
+ingredient_alias_719,sirloin_bone_in,sirloin bone-in,imported,en,80,false
+ingredient_alias_720,skewered,skewered,imported,en,80,false
+ingredient_alias_721,slice_of_banana,a slice of banana,imported,en,80,false
+ingredient_alias_722,slices_of_bananas,various slices of bananas,imported,en,80,false
+ingredient_alias_723,slices_of_pork,slices of pork,imported,en,80,false
+ingredient_alias_724,slightly_fermented_rice_dough,slightly fermented rice dough,imported,en,80,false
+ingredient_alias_725,slowly_simmered_for_many_hours,slowly simmered for many hours,imported,en,80,false
+ingredient_alias_726,small_amounts_of_alcohol,small amounts of alcohol,imported,en,80,false
+ingredient_alias_727,small_portion_of_rice,a small portion of rice,imported,en,80,false
+ingredient_alias_728,small_portions_of_various_dishes,small portions of various dishes,imported,en,80,false
+ingredient_alias_729,smashed_garlic,smashed garlic,imported,en,80,false
+ingredient_alias_730,smetana,smetana,imported,en,80,false
+ingredient_alias_731,smoked_bangus_milkfish,smoked bangus (milkfish),imported,en,80,false
+ingredient_alias_732,snails,snails,imported,en,80,false
+ingredient_alias_733,soaked,soaked,imported,en,80,false
+ingredient_alias_734,soft_texture,soft texture,imported,en,80,false
+ingredient_alias_735,soft_tofu,soft tofu,imported,en,80,false
+ingredient_alias_736,sometimes,sometimes,imported,en,80,false
+ingredient_alias_737,sometimes_also_dasima_kelp,sometimes also dasima (kelp),imported,en,80,false
+ingredient_alias_738,sometimes_dried_shrimp,sometimes dried shrimp,imported,en,80,false
+ingredient_alias_739,sometimes_egg,sometimes egg,imported,en,80,false
+ingredient_alias_740,sometimes_fish_balls,sometimes fish balls,imported,en,80,false
+ingredient_alias_741,sometimes_mixed,sometimes mixed,imported,en,80,false
+ingredient_alias_742,sometimes_nutmeg,sometimes nutmeg,imported,en,80,false
+ingredient_alias_743,sometimes_syrup,sometimes syrup,imported,en,80,false
+ingredient_alias_744,sometimes_tomatoes,sometimes tomatoes,imported,en,80,false
+ingredient_alias_745,sometimes_vegetable,sometimes Vegetable,imported,en,80,false
+ingredient_alias_746,soup,soup,imported,en,80,false
+ingredient_alias_747,soup_made_from_ground_soybeans,soup made from ground soybeans,imported,en,80,false
+ingredient_alias_748,sour_cream,sour cream,imported,en,80,false
+ingredient_alias_749,sour_flavours,sour flavours,imported,en,80,false
+ingredient_alias_750,soured_milk,soured milk,imported,en,80,false
+ingredient_alias_751,soy_sauce,soy sauce,imported,en,80,false
+ingredient_alias_752,soybean,fried soybean,imported,en,80,false
+ingredient_alias_753,soybeans,soybeans,imported,en,80,false
+ingredient_alias_754,soybeans_usually_black_soybeans,soybeans—usually black soybeans,imported,en,80,false
+ingredient_alias_755,spam,sliced Spam,imported,en,80,false
+ingredient_alias_756,specially_prepared_chicken_curry,specially prepared chicken curry,imported,en,80,false
+ingredient_alias_757,spice_mix,a spice mix,imported,en,80,false
+ingredient_alias_758,spiced,spiced,imported,en,80,false
+ingredient_alias_759,spiced_meat_mixture,a spiced meat mixture,imported,en,80,false
+ingredient_alias_760,spiced_minced,spiced minced,imported,en,80,false
+ingredient_alias_761,spices,spices,imported,en,80,false
+ingredient_alias_762,spices,various spices,imported,en,80,false
+ingredient_alias_763,spicy_coconut_curry_soup,spicy coconut curry soup,imported,en,80,false
+ingredient_alias_764,spicy_dish_made,spicy dish made,imported,en,80,false
+ingredient_alias_765,spicy_sauce,a spicy sauce,imported,en,80,false
+ingredient_alias_766,spinach,spinach,imported,en,80,false
+ingredient_alias_767,sprigs_of_green_onion,sprigs of green onion,imported,en,80,false
+ingredient_alias_768,spring_onion,spring onion,imported,en,80,false
+ingredient_alias_769,spring_onions,spring onions,imported,en,80,false
+ingredient_alias_770,spritz_of_calamansi_juice,spritz of calamansi juice,imported,en,80,false
+ingredient_alias_771,sprouts,sprouts,imported,en,80,false
+ingredient_alias_772,squid,squid,imported,en,80,false
+ingredient_alias_773,squid_slices,squid slices,imported,en,80,false
+ingredient_alias_774,star_anise,star anise,imported,en,80,false
+ingredient_alias_775,starch,starch,imported,en,80,false
+ingredient_alias_776,starch_derived_from_peas,starch derived from peas,imported,en,80,false
+ingredient_alias_777,starchy_banana,starchy banana,imported,en,80,false
+ingredient_alias_778,stew_spooned_on_top,a stew spooned on top,imported,en,80,false
+ingredient_alias_779,sticky_rice,sticky rice,imported,en,80,false
+ingredient_alias_780,sticky_sweet_texture,sticky sweet texture,imported,en,80,false
+ingredient_alias_781,stir_frying_beef,stir-frying beef,imported,en,80,false
+ingredient_alias_782,stock,stock,imported,en,80,false
+ingredient_alias_783,straw_mushrooms,straw mushrooms,imported,en,80,false
+ingredient_alias_784,strips_of_bean_curd_sheets,strips of bean curd sheets,imported,en,80,false
+ingredient_alias_785,strips_of_beef_sirloin,strips of beef sirloin,imported,en,80,false
+ingredient_alias_786,stuffed,stuffed,imported,en,80,false
+ingredient_alias_787,such_as_apple,such as apple,imported,en,80,false
+ingredient_alias_788,such_as_centella_leaves,such as Centella leaves,imported,en,80,false
+ingredient_alias_789,such_as_chhena,such as chhena,imported,en,80,false
+ingredient_alias_790,such_as_chicken,such as chicken,imported,en,80,false
+ingredient_alias_791,such_as_chinese_star_anise,such as Chinese star anise,imported,en,80,false
+ingredient_alias_792,such_as_lettuce,such as lettuce,imported,en,80,false
+ingredient_alias_793,such_as_onions,such as onions,imported,en,80,false
+ingredient_alias_794,such_as_rice,such as rice,imported,en,80,false
+ingredient_alias_795,such_as_rousong,such as rousong,imported,en,80,false
+ingredient_alias_796,such_as_sliced_cucumber,such as sliced cucumber,imported,en,80,false
+ingredient_alias_797,such_as_wine,such as wine,imported,en,80,false
+ingredient_alias_798,sugar,sugar,imported,en,80,false
+ingredient_alias_799,sugar_beets,sugar beets),imported,en,80,false
+ingredient_alias_800,sumac_powder,sumac powder,imported,en,80,false
+ingredient_alias_801,sweet,a sweet,imported,en,80,false
+ingredient_alias_802,sweet,sweet,imported,en,80,false
+ingredient_alias_803,sweet_batter_using_flour,a sweet batter using flour,imported,en,80,false
+ingredient_alias_804,sweet_black_bean_paste,sweet black bean paste,imported,en,80,false
+ingredient_alias_805,sweet_brown_colored_sugar_syrup,sweet brown-colored sugar syrup,imported,en,80,false
+ingredient_alias_806,sweet_chili_fish_sauce,sweet chili fish sauce,imported,en,80,false
+ingredient_alias_807,sweet_filling,a sweet filling,imported,en,80,false
+ingredient_alias_808,sweet_mixture,a sweet mixture,imported,en,80,false
+ingredient_alias_809,sweet_paprika,sweet paprika,imported,en,80,false
+ingredient_alias_810,sweet_potato,sweet potato,imported,en,80,false
+ingredient_alias_811,sweet_potato_starch,sweet potato starch,imported,en,80,false
+ingredient_alias_812,sweet_potatoes,sweet potatoes,imported,en,80,false
+ingredient_alias_813,sweet_scented_osmanthus,sweet-scented osmanthus,imported,en,80,false
+ingredient_alias_814,sweet_soy_sauce,sweet soy sauce,imported,en,80,false
+ingredient_alias_815,sweetened,sweetened,imported,en,80,false
+ingredient_alias_816,sweetened_cheese,sweetened cheese,imported,en,80,false
+ingredient_alias_817,sweetened_coconut_milk,sweetened coconut milk,imported,en,80,false
+ingredient_alias_818,sweetened_coconut_strips,sweetened coconut strips,imported,en,80,false
+ingredient_alias_819,sweetened_roasted_pork,sweetened roasted pork,imported,en,80,false
+ingredient_alias_820,sweetened_tiger_nuts,sweetened tiger nuts,imported,en,80,false
+ingredient_alias_821,tamarind,tamarind,imported,en,80,false
+ingredient_alias_822,tapay_fermented_cooked_rice,tapay (fermented cooked rice),imported,en,80,false
+ingredient_alias_823,tapioca,tapioca,imported,en,80,false
+ingredient_alias_824,tapioca_flour,tapioca flour,imported,en,80,false
+ingredient_alias_825,tapioca_starch,tapioca starch,imported,en,80,false
+ingredient_alias_826,taro,taro,imported,en,80,false
+ingredient_alias_827,teff_flour,teff flour,imported,en,80,false
+ingredient_alias_828,tempeh,tempeh,imported,en,80,false
+ingredient_alias_829,tenderloin,tenderloin,imported,en,80,false
+ingredient_alias_830,thick_gravy,thick gravy,imported,en,80,false
+ingredient_alias_831,thick_round_rice_noodles_mixed,thick round rice noodles mixed,imported,en,80,false
+ingredient_alias_832,thickened,thickened,imported,en,80,false
+ingredient_alias_833,thicker_yellow_egg_noodles,thicker yellow egg noodles,imported,en,80,false
+ingredient_alias_834,thin,a thin,imported,en,80,false
+ingredient_alias_835,thin,thin,imported,en,80,false
+ingredient_alias_836,thin_egg_omelet,sliced thin egg omelet,imported,en,80,false
+ingredient_alias_837,thin_flour,thin flour-,imported,en,80,false
+ingredient_alias_838,thin_noodles_typically_vermicelli,thin noodles (typically vermicelli,imported,en,80,false
+ingredient_alias_839,thin_paper_like,thin paper-like,imported,en,80,false
+ingredient_alias_840,thin_rice_vermicelli_of_hot,thin rice vermicelli of hot,imported,en,80,false
+ingredient_alias_841,thin_slice_of_kamaboko,a thin slice of kamaboko,imported,en,80,false
+ingredient_alias_842,thin_slices_of_ham,thin slices of ham,imported,en,80,false
+ingredient_alias_843,thin_yellow_noodles,thin yellow noodles,imported,en,80,false
+ingredient_alias_844,thinly_sliced_sour_green_mango,thinly sliced sour green mango,imported,en,80,false
+ingredient_alias_845,threes,threes,imported,en,80,false
+ingredient_alias_846,tkemali,tkemali,imported,en,80,false
+ingredient_alias_847,tklapi,tklapi,imported,en,80,false
+ingredient_alias_848,toasted_rice_flour,toasted rice flour,imported,en,80,false
+ingredient_alias_849,tofu,fried tofu,imported,en,80,false
+ingredient_alias_850,tofu,tofu,imported,en,80,false
+ingredient_alias_851,tofu_combined,tofu combined,imported,en,80,false
+ingredient_alias_852,tofu_dubu,tofu (dubu),imported,en,80,false
+ingredient_alias_853,tofu_skin,tofu skin,imported,en,80,false
+ingredient_alias_854,tomato,tomato,imported,en,80,false
+ingredient_alias_855,tomato,tomatoes,imported,en,80,false
+ingredient_alias_856,tomato_paste,fresh tomato paste,imported,en,80,false
+ingredient_alias_857,tomato_paste,tomato paste,imported,en,80,false
+ingredient_alias_858,tomato_sauce,tomato sauce,imported,en,80,false
+ingredient_alias_859,tomato_slices,tomato slices,imported,en,80,false
+ingredient_alias_860,tomatoes,tomatoes,imported,en,80,false
+ingredient_alias_861,toppings,toppings,imported,en,80,false
+ingredient_alias_862,toppings_of_fresh,toppings of fresh,imported,en,80,false
+ingredient_alias_863,toppings_such_as_chicken,toppings such as chicken,imported,en,80,false
+ingredient_alias_864,tossed,tossed,imported,en,80,false
+ingredient_alias_865,traditionally_beef,traditionally beef,imported,en,80,false
+ingredient_alias_866,turkey_drippings,the turkey drippings,imported,en,80,false
+ingredient_alias_867,turkey_meat,turkey meat,imported,en,80,false
+ingredient_alias_868,turmeric,turmeric,imported,en,80,false
+ingredient_alias_869,turmeric_powder,turmeric powder,imported,en,80,false
+ingredient_alias_870,twisted_knobs_of_dough,twisted knobs of dough,imported,en,80,false
+ingredient_alias_871,two_alternating_coloured_layers,two alternating coloured layers,imported,en,80,false
+ingredient_alias_872,two_chutneys,two chutneys,imported,en,80,false
+ingredient_alias_873,type_of_meat,some type of meat,imported,en,80,false
+ingredient_alias_874,types_of_noodles,various types of noodles,imported,en,80,false
+ingredient_alias_875,typically,typically,imported,en,80,false
+ingredient_alias_876,typically_a_thin,typically a thin,imported,en,80,false
+ingredient_alias_877,typically_including_vegetable,typically including Vegetable,imported,en,80,false
+ingredient_alias_878,ube,ube,imported,en,80,false
+ingredient_alias_879,ubiquitous_nampla_fish_sauce,the ubiquitous nampla (fish sauce),imported,en,80,false
+ingredient_alias_880,unleavened_batter,unleavened batter,imported,en,80,false
+ingredient_alias_881,unshelled_small_shrimp,unshelled small shrimp,imported,en,80,false
+ingredient_alias_882,unspiced_variety_of_apple_butter,unspiced variety of apple butter,imported,en,80,false
+ingredient_alias_883,unsweetened_batter_of_water,an unsweetened batter of water,imported,en,80,false
+ingredient_alias_884,upper_mustard_stems,upper mustard stems),imported,en,80,false
+ingredient_alias_885,urad_beans,urad beans,imported,en,80,false
+ingredient_alias_886,usually_a_rooster_chicken,usually a Rooster (chicken),imported,en,80,false
+ingredient_alias_887,usually_bananas,usually bananas,imported,en,80,false
+ingredient_alias_888,usually_beef,usually beef,imported,en,80,false
+ingredient_alias_889,usually_covered_in_powdered_sugar,usually covered in powdered sugar,imported,en,80,false
+ingredient_alias_890,usually_flattened,usually flattened,imported,en,80,false
+ingredient_alias_891,usually_garnished,usually garnished,imported,en,80,false
+ingredient_alias_892,usually_lamb,usually lamb,imported,en,80,false
+ingredient_alias_893,usually_sambal,usually sambal,imported,en,80,false
+ingredient_alias_894,usually_vegetable_bouillon,usually vegetable bouillon,imported,en,80,false
+ingredient_alias_895,vanilla_extract,vanilla extract,imported,en,80,false
+ingredient_alias_896,variations_including_mushrooms,some variations including mushrooms,imported,en,80,false
+ingredient_alias_897,variety_of_contrasting_condiments,a variety of contrasting condiments,imported,en,80,false
+ingredient_alias_898,variety_of_side_dishes,a variety of side dishes,imported,en,80,false
+ingredient_alias_899,variety_of_spreads,a variety of spreads,imported,en,80,false
+ingredient_alias_900,veal,sliced veal,imported,en,80,false
+ingredient_alias_901,veal,veal,imported,en,80,false
+ingredient_alias_902,veal_cutlet_coated,a veal cutlet coated,imported,en,80,false
+ingredient_alias_903,veal_rib_chop,veal rib chop,imported,en,80,false
+ingredient_alias_904,vegetable,Vegetable,imported,en,80,false
+ingredient_alias_905,vegetable,raw Vegetable,imported,en,80,false
+ingredient_alias_906,vegetable,some fresh Vegetable,imported,en,80,false
+ingredient_alias_907,vegetable,some kind of vegetable,imported,en,80,false
+ingredient_alias_908,vegetable,vegetable,imported,en,80,false
+ingredient_alias_909,vegetable_curry,a vegetable curry,imported,en,80,false
+ingredient_alias_910,vegetable_including_shiitake_mushrooms,Vegetable (including shiitake mushrooms,imported,en,80,false
+ingredient_alias_911,vegetable_oil,vegetable oil,imported,en,80,false
+ingredient_alias_912,vegetable_placed_in_a_pot,fried Vegetable placed in a pot,imported,en,80,false
+ingredient_alias_913,vegetable_such_as_carrots,Vegetable such as carrots,imported,en,80,false
+ingredient_alias_914,vegetable_such_as_chinese_kailan,Vegetable such as Chinese kailan,imported,en,80,false
+ingredient_alias_915,vegetable_such_as_sliced_tomato,Vegetable such as sliced tomato,imported,en,80,false
+ingredient_alias_916,vegetables,various vegetables,imported,en,80,false
+ingredient_alias_917,vermicelli,vermicelli,imported,en,80,false
+ingredient_alias_918,vinegar,vinegar,imported,en,80,false
+ingredient_alias_919,vinegar_based_dipping_sauces,vinegar-based dipping sauces,imported,en,80,false
+ingredient_alias_920,walnuts,chopped walnuts,imported,en,80,false
+ingredient_alias_921,walnuts,walnuts,imported,en,80,false
+ingredient_alias_922,walnuts_juglans_regia,chopped walnuts (Juglans regia),imported,en,80,false
+ingredient_alias_923,water_buffalo_milk,water buffalo milk,imported,en,80,false
+ingredient_alias_924,water_dropwort,water dropwort,imported,en,80,false
+ingredient_alias_925,water_spinach,chopped water spinach,imported,en,80,false
+ingredient_alias_926,well_fermented,well-fermented,imported,en,80,false
+ingredient_alias_927,wheat,wheat,imported,en,80,false
+ingredient_alias_928,wheat_flour,wheat flour,imported,en,80,false
+ingredient_alias_929,wheat_flour_dough,wheat flour dough,imported,en,80,false
+ingredient_alias_930,white,white,imported,en,80,false
+ingredient_alias_931,white_bread,white bread,imported,en,80,false
+ingredient_alias_932,white_button_mushrooms,white button mushrooms,imported,en,80,false
+ingredient_alias_933,white_onions,chopped white onions,imported,en,80,false
+ingredient_alias_934,white_rice,cooked white rice,imported,en,80,false
+ingredient_alias_935,white_rice,white rice,imported,en,80,false
+ingredient_alias_936,white_sesame,white sesame,imported,en,80,false
+ingredient_alias_937,wide,wide,imported,en,80,false
+ingredient_alias_938,wide_variety_of_distinct_soups,a wide variety of distinct soups,imported,en,80,false
+ingredient_alias_939,wider_variety_of_fillings,a wider variety of fillings,imported,en,80,false
+ingredient_alias_940,without_coconut_milk,without coconut milk),imported,en,80,false
+ingredient_alias_941,wonton_dumplings,wonton dumplings,imported,en,80,false
+ingredient_alias_942,wontons,wontons,imported,en,80,false
+ingredient_alias_943,ya_cai,ya cai,imported,en,80,false
+ingredient_alias_944,yak_meat,yak meat,imported,en,80,false
+ingredient_alias_945,yeast,yeast,imported,en,80,false
+ingredient_alias_946,yellow_food_coloring,yellow food coloring,imported,en,80,false
+ingredient_alias_947,yoghurt,yoghurt,imported,en,80,false
+ingredient_alias_948,zhajiang,zhajiang,imported,en,80,false
+ingredient_alias_949,zucchini,zucchini,imported,en,80,false

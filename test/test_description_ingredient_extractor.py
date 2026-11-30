@@ -101,6 +101,9 @@ def test_assigns_bounded_confidence_and_preserves_surface_text() -> None:
         "It contains vegetable marinated in a soy sauce based sauce.",
         "The food includes rice flour and is served as an evening snack.",
         "It contains fish called blackmouth angler.",
+        "It includes accompaniments like cucumber slices.",
+        "The dish contains are stir fried together.",
+        "It includes the other ingredients.",
     ),
 )
 def test_rejects_procedural_and_contextual_phrases(
@@ -119,6 +122,9 @@ def test_rejects_procedural_and_contextual_phrases(
                 "marinated",
                 "snack",
                 "called",
+                "accompaniments",
+                "together",
+                "ingredients",
             )
         )
         for term in terms

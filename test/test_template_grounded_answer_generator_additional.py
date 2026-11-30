@@ -146,3 +146,56 @@ def test_prioritizes_cuisine_and_requested_ingredient_facts() -> None:
         "TestDish belongsToCuisine Test cuisine",
         "TestDish hasIngredient fish",
     )
+
+
+def test_excludes_graph_facts_from_other_retrieved_dishes() -> None:
+    """Verifies citations stay on the graph subject supporting the top dish."""
+    context = context_with(
+        ingredients=("pork", "onion"),
+        linked_ingredient_ids=("pork", "onion"),
+        graph_facts=(
+            RagGraphFact(
+                "BestDish",
+                "belongsToCuisine",
+                "Test cuisine",
+                "urn:test#BestDish",
+            ),
+            RagGraphFact(
+                "OtherDish",
+                "belongsToCuisine",
+                "Other cuisine",
+                "urn:test#OtherDish",
+            ),
+            RagGraphFact(
+                "BestDish",
+                "hasIngredient",
+                "pork",
+                "urn:test#BestDish",
+            ),
+            RagGraphFact(
+                "BestDish",
+                "hasIngredient",
+                "onion",
+                "urn:test#BestDish",
+            ),
+        ),
+    )
+
+    answer = TemplateGroundedAnswerGenerator().generate(
+        context
+    )
+
+    graph_descriptions = tuple(
+        citation.description
+        for citation in answer.citations
+        if citation.reference_type == "graph_fact"
+    )
+    assert graph_descriptions
+    assert all(
+        description.startswith("BestDish ")
+        for description in graph_descriptions
+    )
+    assert all(
+        "OtherDish" not in description
+        for description in graph_descriptions
+    )

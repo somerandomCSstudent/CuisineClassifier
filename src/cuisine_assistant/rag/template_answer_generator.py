@@ -45,13 +45,18 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
                 best_document.cuisine_id or "",
             )
         )
-        fact_descriptions = tuple(
-            f"{fact.subject_id} {fact.predicate} {fact.object_value}"
-            for fact in context.graph_facts
-        )
         candidate_ingredients = self._effective_ingredients(
             context.question,
             context.linked_ingredient_ids,
+        )
+        relevant_facts = self._facts_for_best_subject(
+            context.graph_facts,
+            candidate_ingredients,
+            best_document.cuisine_id,
+        )
+        fact_descriptions = tuple(
+            f"{fact.subject_id} {fact.predicate} {fact.object_value}"
+            for fact in relevant_facts
         )
         if not self._has_supported_linked_ingredients(
             candidate_ingredients,
@@ -73,7 +78,7 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         ]
 
         selected_facts = self._select_graph_facts(
-            context.graph_facts,
+            relevant_facts,
             candidate_ingredients,
         )
         for index, fact in enumerate(selected_facts, start=1):
@@ -129,6 +134,67 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
             "label": "has label",
         }
         return mapping.get(predicate, predicate)
+
+    def _facts_for_best_subject(
+        self,
+        graph_facts: tuple[RagGraphFact, ...],
+        ingredient_ids: tuple[str, ...],
+        cuisine_id: str | None,
+    ) -> tuple[RagGraphFact, ...]:
+        """Keeps graph facts for the subject best aligned with the top document."""
+        if not graph_facts:
+            return ()
+
+        normalized_ingredients = {
+            self._normalize_phrase(ingredient_id)
+            for ingredient_id in ingredient_ids
+        }
+        normalized_cuisine = self._normalize_phrase(
+            cuisine_id or ""
+        )
+        grouped: dict[str, list[tuple[int, RagGraphFact]]] = {}
+
+        for index, fact in enumerate(graph_facts):
+            grouped.setdefault(fact.subject_id, []).append(
+                (index, fact)
+            )
+
+        def subject_score(
+            item: tuple[str, list[tuple[int, RagGraphFact]]],
+        ) -> tuple[int, int, int]:
+            _, indexed_facts = item
+            facts = tuple(fact for _, fact in indexed_facts)
+            ingredient_matches = {
+                self._normalize_phrase(fact.object_value)
+                for fact in facts
+                if fact.predicate == "hasIngredient"
+                and self._normalize_phrase(fact.object_value)
+                in normalized_ingredients
+            }
+            cuisine_match = int(
+                bool(normalized_cuisine)
+                and any(
+                    fact.predicate == "belongsToCuisine"
+                    and normalized_cuisine
+                    in self._normalize_phrase(fact.object_value)
+                    for fact in facts
+                )
+            )
+            first_index = min(index for index, _ in indexed_facts)
+            return (
+                len(ingredient_matches),
+                cuisine_match,
+                -first_index,
+            )
+
+        _, best_indexed_facts = max(
+            grouped.items(),
+            key=subject_score,
+        )
+        return tuple(
+            fact
+            for _, fact in sorted(best_indexed_facts)
+        )
 
     def _select_graph_facts(
         self,

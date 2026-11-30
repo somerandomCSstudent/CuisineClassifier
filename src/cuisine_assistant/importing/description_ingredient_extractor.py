@@ -68,6 +68,8 @@ class RuleBasedDescriptionIngredientExtractor(
     )
     _FORBIDDEN_CONTEXT_TOKENS = frozenset(
         {
+            "accompanied",
+            "accompaniments",
             "breakfast",
             "boiled",
             "called",
@@ -75,6 +77,8 @@ class RuleBasedDescriptionIngredientExtractor(
             "eaten",
             "evening",
             "filled",
+            "fried",
+            "ingredients",
             "marinated",
             "molded",
             "part",
@@ -85,6 +89,7 @@ class RuleBasedDescriptionIngredientExtractor(
             "snack",
             "steamed",
             "thoroughly",
+            "together",
             "topped",
             "variants",
             "wrapped",

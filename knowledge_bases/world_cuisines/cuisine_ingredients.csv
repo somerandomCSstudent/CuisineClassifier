@@ -2,7 +2,6 @@ cuisine_id,ingredient_id,typicality_score,evidence_count,source
 acadian,blood,1.000000,1,worldcuisines/food-kb
 acadian,etc,1.000000,1,worldcuisines/food-kb
 acadian,onion,1.000000,1,worldcuisines/food-kb
-acadian,other_ingredients,1.000000,1,worldcuisines/food-kb
 acadian,spinach,1.000000,1,worldcuisines/food-kb
 acadian,such_as_onions,1.000000,1,worldcuisines/food-kb
 african,stew_spooned_on_top,0.333333,1,worldcuisines/food-kb
@@ -52,7 +51,6 @@ american,without_coconut_milk,0.055556,1,worldcuisines/food-kb
 aostan,blood,1.000000,1,worldcuisines/food-kb
 aostan,etc,1.000000,1,worldcuisines/food-kb
 aostan,onion,1.000000,1,worldcuisines/food-kb
-aostan,other_ingredients,1.000000,1,worldcuisines/food-kb
 aostan,spinach,1.000000,1,worldcuisines/food-kb
 aostan,such_as_onions,1.000000,1,worldcuisines/food-kb
 arab_indonesian,clarified_butter_most_often_ghee,1.000000,1,worldcuisines/food-kb
@@ -130,7 +128,6 @@ belgian,fish,0.333333,1,worldcuisines/food-kb
 belgian,fruit,0.333333,1,worldcuisines/food-kb
 belgian,nuts,0.333333,1,worldcuisines/food-kb
 belgian,onion,0.333333,1,worldcuisines/food-kb
-belgian,other_ingredients,0.333333,1,worldcuisines/food-kb
 belgian,pickles,0.333333,1,worldcuisines/food-kb
 belgian,sambals,0.333333,1,worldcuisines/food-kb
 belgian,satay,0.333333,1,worldcuisines/food-kb
@@ -198,7 +195,6 @@ bruneian,liquid_palm_sugar,0.090909,1,worldcuisines/food-kb
 bruneian,minced_meat,0.090909,1,worldcuisines/food-kb
 bruneian,mixture_of_flour,0.181818,2,worldcuisines/food-kb
 bruneian,onion,0.090909,1,worldcuisines/food-kb
-bruneian,pan_fried_crepes_usually_stuffed,0.090909,1,worldcuisines/food-kb
 bruneian,potato_cakes,0.090909,1,worldcuisines/food-kb
 bruneian,potatoes,0.090909,1,worldcuisines/food-kb
 bruneian,red_frozen_food_colouring,0.090909,1,worldcuisines/food-kb
@@ -238,7 +234,6 @@ burmese,fermented_rice,0.052632,1,worldcuisines/food-kb
 burmese,fish,0.105263,2,worldcuisines/food-kb
 burmese,fish_sauce,0.052632,1,worldcuisines/food-kb
 burmese,flat_rice_noodles,0.052632,1,worldcuisines/food-kb
-burmese,flat_rice_noodles_fried,0.052632,1,worldcuisines/food-kb
 burmese,garlic,0.052632,1,worldcuisines/food-kb
 burmese,garlic_garnish,0.052632,1,worldcuisines/food-kb
 burmese,glass_noodles_in_chicken_consomm,0.052632,1,worldcuisines/food-kb
@@ -295,7 +290,6 @@ cagayan,water_buffalo_milk,1.000000,1,worldcuisines/food-kb
 cajun,blood,0.500000,1,worldcuisines/food-kb
 cajun,etc,0.500000,1,worldcuisines/food-kb
 cajun,onion,0.500000,1,worldcuisines/food-kb
-cajun,other_ingredients,0.500000,1,worldcuisines/food-kb
 cajun,spinach,0.500000,1,worldcuisines/food-kb
 cajun,such_as_onions,0.500000,1,worldcuisines/food-kb
 cambodian,bean_sprouts,0.200000,1,worldcuisines/food-kb
@@ -351,7 +345,6 @@ catalan,crab,1.000000,1,worldcuisines/food-kb
 catalan,cuttlefish,1.000000,1,worldcuisines/food-kb
 catalan,garlic,1.000000,1,worldcuisines/food-kb
 catalan,green_cubanelle_peppers,1.000000,1,worldcuisines/food-kb
-catalan,ingredients_like_squid,1.000000,1,worldcuisines/food-kb
 catalan,olive_oil,1.000000,1,worldcuisines/food-kb
 catalan,paprika,1.000000,1,worldcuisines/food-kb
 catalan,seafood_broth,1.000000,1,worldcuisines/food-kb
@@ -366,7 +359,6 @@ central_asian,beef,0.500000,1,worldcuisines/food-kb
 central_asian,spiced_meat_mixture,0.500000,1,worldcuisines/food-kb
 central_asian,usually_lamb,0.500000,1,worldcuisines/food-kb
 chinese,4_components,0.012195,1,worldcuisines/food-kb
-chinese,accompanied_by_chili_sauce,0.012195,1,worldcuisines/food-kb
 chinese,alternatively,0.012195,1,worldcuisines/food-kb
 chinese,baking_soda,0.024390,2,worldcuisines/food-kb
 chinese,bean_sprouts,0.012195,1,worldcuisines/food-kb
@@ -419,7 +411,6 @@ chinese,green_vegetable,0.012195,1,worldcuisines/food-kb
 chinese,hand_pulled_lamian_noodles,0.012195,1,worldcuisines/food-kb
 chinese,honey,0.012195,1,worldcuisines/food-kb
 chinese,hor_fun_wide_rice_noodles,0.012195,1,worldcuisines/food-kb
-chinese,is_often_fried,0.012195,1,worldcuisines/food-kb
 chinese,just_vegetable,0.012195,1,worldcuisines/food-kb
 chinese,kale,0.012195,1,worldcuisines/food-kb
 chinese,lactic_acid,0.012195,1,worldcuisines/food-kb
@@ -449,8 +440,6 @@ chinese,noodles,0.024390,2,worldcuisines/food-kb
 chinese,often,0.012195,1,worldcuisines/food-kb
 chinese,onion,0.109756,9,worldcuisines/food-kb
 chinese,onions,0.024390,2,worldcuisines/food-kb
-chinese,other_ingredients,0.036585,3,worldcuisines/food-kb
-chinese,other_ingredients_as_garnishes,0.012195,1,worldcuisines/food-kb
 chinese,other_meats,0.012195,1,worldcuisines/food-kb
 chinese,oyster_sauce,0.012195,1,worldcuisines/food-kb
 chinese,peanuts,0.012195,1,worldcuisines/food-kb
@@ -504,7 +493,6 @@ chinese,starch,0.012195,1,worldcuisines/food-kb
 chinese,starch_derived_from_peas,0.012195,1,worldcuisines/food-kb
 chinese,sticky_rice,0.012195,1,worldcuisines/food-kb
 chinese,sticky_sweet_texture,0.012195,1,worldcuisines/food-kb
-chinese,stir_fried_wide_rice_noodles,0.012195,1,worldcuisines/food-kb
 chinese,stir_frying_beef,0.012195,1,worldcuisines/food-kb
 chinese,stock,0.012195,1,worldcuisines/food-kb
 chinese,straw_mushrooms,0.012195,1,worldcuisines/food-kb
@@ -522,7 +510,6 @@ chinese,thick_gravy,0.012195,1,worldcuisines/food-kb
 chinese,thin_flour,0.012195,1,worldcuisines/food-kb
 chinese,thin_paper_like,0.012195,1,worldcuisines/food-kb
 chinese,thin_slices_of_ham,0.012195,1,worldcuisines/food-kb
-chinese,three_main_ingredients,0.012195,1,worldcuisines/food-kb
 chinese,threes,0.012195,1,worldcuisines/food-kb
 chinese,tofu,0.024390,2,worldcuisines/food-kb
 chinese,tofu_skin,0.012195,1,worldcuisines/food-kb
@@ -613,7 +600,6 @@ fijian,mung_dal_khichri,0.500000,1,worldcuisines/food-kb
 fijian,numerous_variations,0.500000,1,worldcuisines/food-kb
 fijian,rice,0.500000,1,worldcuisines/food-kb
 filipino,afterwards,0.017857,1,worldcuisines/food-kb
-filipino,among_other_ingredients,0.017857,1,worldcuisines/food-kb
 filipino,angel_hair_pasta,0.017857,1,worldcuisines/food-kb
 filipino,annatto_extract,0.017857,1,worldcuisines/food-kb
 filipino,beef,0.017857,1,worldcuisines/food-kb
@@ -635,7 +621,6 @@ filipino,coloring,0.017857,1,worldcuisines/food-kb
 filipino,corn,0.017857,1,worldcuisines/food-kb
 filipino,cornstarch,0.017857,1,worldcuisines/food-kb
 filipino,crushed_chicharr_n_pork_rinds,0.017857,1,worldcuisines/food-kb
-filipino,deep_fried_tofu,0.017857,1,worldcuisines/food-kb
 filipino,diced,0.017857,1,worldcuisines/food-kb
 filipino,dusted,0.017857,1,worldcuisines/food-kb
 filipino,eggs,0.035714,2,worldcuisines/food-kb
@@ -745,7 +730,6 @@ french,fruit,0.142857,1,worldcuisines/food-kb
 french,is_flavoured,0.142857,1,worldcuisines/food-kb
 french,meats,0.142857,1,worldcuisines/food-kb
 french,onion,0.142857,1,worldcuisines/food-kb
-french,other_ingredients,0.142857,1,worldcuisines/food-kb
 french,rice_cooked_in_milk,0.142857,1,worldcuisines/food-kb
 french,sometimes_nutmeg,0.142857,1,worldcuisines/food-kb
 french,spinach,0.142857,1,worldcuisines/food-kb
@@ -811,7 +795,6 @@ guyanese,lentils_dal,0.500000,1,worldcuisines/food-kb
 guyanese,mung_dal_khichri,0.500000,1,worldcuisines/food-kb
 guyanese,numerous_variations,0.500000,1,worldcuisines/food-kb
 guyanese,rice,0.500000,1,worldcuisines/food-kb
-hainanese,accompanied_by_chili_sauce,1.000000,1,worldcuisines/food-kb
 hainanese,chicken,1.000000,1,worldcuisines/food-kb
 hainanese,cucumber,1.000000,1,worldcuisines/food-kb
 hainanese,usually_garnished,1.000000,1,worldcuisines/food-kb
@@ -873,7 +856,6 @@ indian,black_lentils,0.022222,1,worldcuisines/food-kb
 indian,blend_of_spices,0.022222,1,worldcuisines/food-kb
 indian,bombay_mix,0.022222,1,worldcuisines/food-kb
 indian,brinjal,0.022222,1,worldcuisines/food-kb
-indian,but_frequently_fried,0.022222,1,worldcuisines/food-kb
 indian,cabbage,0.022222,1,worldcuisines/food-kb
 indian,cardamom,0.022222,1,worldcuisines/food-kb
 indian,carrots,0.022222,1,worldcuisines/food-kb
@@ -1010,13 +992,11 @@ indian_subcontinent,numerous_variations,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,rice,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,rice_flour,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,sago,0.111111,1,worldcuisines/food-kb
-indian_subcontinent,sometimes_other_ingredients,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,spiced_minced,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,such_as_chhena,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,tapioca,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,usually_lamb,0.111111,1,worldcuisines/food-kb
 indian_subcontinent,vermicelli,0.111111,1,worldcuisines/food-kb
-indonesian,accompanied_by_various_side_dishes,0.012821,1,worldcuisines/food-kb
 indonesian,along,0.012821,1,worldcuisines/food-kb
 indonesian,anchovy,0.012821,1,worldcuisines/food-kb
 indonesian,asam_tamarind,0.012821,1,worldcuisines/food-kb
@@ -1034,7 +1014,6 @@ indonesian,black_glutinous_rice_porridge,0.012821,1,worldcuisines/food-kb
 indonesian,black_mushroom,0.012821,1,worldcuisines/food-kb
 indonesian,broccoli,0.012821,1,worldcuisines/food-kb
 indonesian,brown_sugar_sauce,0.012821,1,worldcuisines/food-kb
-indonesian,cabbage_as_the_main_ingredients,0.012821,1,worldcuisines/food-kb
 indonesian,cabbages,0.012821,1,worldcuisines/food-kb
 indonesian,candlenut,0.012821,1,worldcuisines/food-kb
 indonesian,cane_sugar,0.012821,1,worldcuisines/food-kb
@@ -1060,10 +1039,7 @@ indonesian,coconut_milk_broth,0.012821,1,worldcuisines/food-kb
 indonesian,coloured_green,0.012821,1,worldcuisines/food-kb
 indonesian,condiments_like_chopped_scallion,0.012821,1,worldcuisines/food-kb
 indonesian,crispy_crackers,0.012821,1,worldcuisines/food-kb
-indonesian,crispy_fried_shallot,0.012821,1,worldcuisines/food-kb
 indonesian,crullers,0.012821,1,worldcuisines/food-kb
-indonesian,cubes_of_pork_fat_fried,0.012821,1,worldcuisines/food-kb
-indonesian,deep_fried_tofu,0.012821,1,worldcuisines/food-kb
 indonesian,deep_frying_process,0.012821,1,worldcuisines/food-kb
 indonesian,desiccated_coconut,0.012821,1,worldcuisines/food-kb
 indonesian,diced,0.012821,1,worldcuisines/food-kb
@@ -1079,7 +1055,6 @@ indonesian,fish_cake_slices,0.012821,1,worldcuisines/food-kb
 indonesian,fish_curry,0.012821,1,worldcuisines/food-kb
 indonesian,fish_mint,0.012821,1,worldcuisines/food-kb
 indonesian,food_colouring,0.012821,1,worldcuisines/food-kb
-indonesian,fried_shrimp_krupuk,0.012821,1,worldcuisines/food-kb
 indonesian,fruit,0.012821,1,worldcuisines/food-kb
 indonesian,galangal,0.012821,1,worldcuisines/food-kb
 indonesian,garlic,0.025641,2,worldcuisines/food-kb
@@ -1096,7 +1071,6 @@ indonesian,grilled_meat,0.012821,1,worldcuisines/food-kb
 indonesian,herbs,0.012821,1,worldcuisines/food-kb
 indonesian,in_a_cow_milk,0.012821,1,worldcuisines/food-kb
 indonesian,indian_bay_leaf,0.012821,1,worldcuisines/food-kb
-indonesian,ingredients_like_fried_chicken,0.012821,1,worldcuisines/food-kb
 indonesian,is_saut_ed,0.012821,1,worldcuisines/food-kb
 indonesian,jaggery,0.012821,1,worldcuisines/food-kb
 indonesian,kale,0.012821,1,worldcuisines/food-kb
@@ -1125,12 +1099,10 @@ indonesian,oil,0.012821,1,worldcuisines/food-kb
 indonesian,oncom,0.012821,1,worldcuisines/food-kb
 indonesian,oncom_fermented_beans,0.012821,1,worldcuisines/food-kb
 indonesian,onion,0.089744,7,worldcuisines/food-kb
-indonesian,other_ingredients,0.012821,1,worldcuisines/food-kb
 indonesian,other_meats,0.012821,1,worldcuisines/food-kb
 indonesian,other_vegetable,0.012821,1,worldcuisines/food-kb
 indonesian,padaek,0.012821,1,worldcuisines/food-kb
 indonesian,palm_sugar,0.025641,2,worldcuisines/food-kb
-indonesian,pan_fried_crepes_usually_stuffed,0.012821,1,worldcuisines/food-kb
 indonesian,pandan_leaves,0.012821,1,worldcuisines/food-kb
 indonesian,pandan_leaves_to_add_aroma,0.012821,1,worldcuisines/food-kb
 indonesian,peanuts,0.012821,1,worldcuisines/food-kb
@@ -1152,7 +1124,6 @@ indonesian,rice,0.038462,3,worldcuisines/food-kb
 indonesian,rice_flour,0.051282,4,worldcuisines/food-kb
 indonesian,rice_flour_based_batter,0.012821,1,worldcuisines/food-kb
 indonesian,rice_mixed,0.012821,1,worldcuisines/food-kb
-indonesian,rice_noodles_stir_fried,0.012821,1,worldcuisines/food-kb
 indonesian,rice_vermicelli,0.012821,1,worldcuisines/food-kb
 indonesian,rich,0.012821,1,worldcuisines/food-kb
 indonesian,ripe_banana,0.012821,1,worldcuisines/food-kb
@@ -1208,7 +1179,6 @@ indonesian,vegetable,0.051282,4,worldcuisines/food-kb
 indonesian,vinegar,0.012821,1,worldcuisines/food-kb
 indonesian,without_coconut_milk,0.012821,1,worldcuisines/food-kb
 indonesian,wonton_dumplings,0.012821,1,worldcuisines/food-kb
-iranian,accompaniments_such_as_butter,0.062500,1,worldcuisines/food-kb
 iranian,basil,0.062500,1,worldcuisines/food-kb
 iranian,beef,0.125000,2,worldcuisines/food-kb
 iranian,butter,0.062500,1,worldcuisines/food-kb
@@ -1244,7 +1214,6 @@ iranian,often_mixed,0.062500,1,worldcuisines/food-kb
 iranian,olive_oil,0.062500,1,worldcuisines/food-kb
 iranian,onion,0.250000,4,worldcuisines/food-kb
 iranian,onions,0.125000,2,worldcuisines/food-kb
-iranian,other_ingredients,0.062500,1,worldcuisines/food-kb
 iranian,pepper,0.062500,1,worldcuisines/food-kb
 iranian,prawn,0.062500,1,worldcuisines/food-kb
 iranian,rice,0.250000,4,worldcuisines/food-kb
@@ -1320,7 +1289,6 @@ japanese,corm_of_the_konjac_plant,0.021277,1,worldcuisines/food-kb
 japanese,corn_starch,0.021277,1,worldcuisines/food-kb
 japanese,cornstarch,0.021277,1,worldcuisines/food-kb
 japanese,dashi,0.042553,2,worldcuisines/food-kb
-japanese,deep_fried_pork_cutlet,0.021277,1,worldcuisines/food-kb
 japanese,dipped_in_tsukejiru_lit,0.021277,1,worldcuisines/food-kb
 japanese,do_not_contain_any_buckwheat,0.021277,1,worldcuisines/food-kb
 japanese,egg,0.021277,1,worldcuisines/food-kb
@@ -1355,7 +1323,6 @@ japanese,noodles,0.021277,1,worldcuisines/food-kb
 japanese,oil,0.021277,1,worldcuisines/food-kb
 japanese,omelette_made,0.021277,1,worldcuisines/food-kb
 japanese,onion,0.085106,4,worldcuisines/food-kb
-japanese,other_ingredients_such_as_meat,0.021277,1,worldcuisines/food-kb
 japanese,others,0.021277,1,worldcuisines/food-kb
 japanese,pickled_ginger,0.021277,1,worldcuisines/food-kb
 japanese,pickled_vegetable,0.021277,1,worldcuisines/food-kb
@@ -1429,11 +1396,9 @@ kashmiri,rice_flour_cooked_in_milk,1.000000,1,worldcuisines/food-kb
 kerala,rice_flour,1.000000,1,worldcuisines/food-kb
 kerala,salt,1.000000,1,worldcuisines/food-kb
 korean,added_flavorings,0.025641,1,worldcuisines/food-kb
-korean,additional_optional_ingredients_vegetable,0.025641,1,worldcuisines/food-kb
 korean,arrowroot_starch_darker_color,0.025641,1,worldcuisines/food-kb
 korean,boiling_water,0.025641,1,worldcuisines/food-kb
 korean,broth,0.025641,1,worldcuisines/food-kb
-korean,brown_rice_cooked_together,0.025641,1,worldcuisines/food-kb
 korean,cabbages,0.025641,1,worldcuisines/food-kb
 korean,carrots,0.051282,2,worldcuisines/food-kb
 korean,chestnuts,0.025641,1,worldcuisines/food-kb
@@ -1444,7 +1409,6 @@ korean,chunjang,0.025641,1,worldcuisines/food-kb
 korean,cinnamon,0.025641,1,worldcuisines/food-kb
 korean,cold,0.025641,1,worldcuisines/food-kb
 korean,cold_broth,0.025641,1,worldcuisines/food-kb
-korean,cooking_together_dried_rice,0.025641,1,worldcuisines/food-kb
 korean,cowpeas,0.025641,1,worldcuisines/food-kb
 korean,diced_pork,0.025641,1,worldcuisines/food-kb
 korean,egg,0.025641,1,worldcuisines/food-kb
@@ -1474,7 +1438,6 @@ korean,noodles_made,0.025641,1,worldcuisines/food-kb
 korean,one,0.025641,1,worldcuisines/food-kb
 korean,onion,0.051282,2,worldcuisines/food-kb
 korean,onions,0.025641,1,worldcuisines/food-kb
-korean,other_ingredients,0.025641,1,worldcuisines/food-kb
 korean,other_meats,0.025641,1,worldcuisines/food-kb
 korean,pork,0.051282,2,worldcuisines/food-kb
 korean,potatoes,0.025641,1,worldcuisines/food-kb
@@ -1502,8 +1465,6 @@ korean,spicy_dish_made,0.025641,1,worldcuisines/food-kb
 korean,spicy_sauce,0.025641,1,worldcuisines/food-kb
 korean,squid,0.051282,2,worldcuisines/food-kb
 korean,starch,0.025641,1,worldcuisines/food-kb
-korean,starch_of_various_ingredients,0.025641,1,worldcuisines/food-kb
-korean,stir_fried_kimchi,0.025641,1,worldcuisines/food-kb
 korean,sugar,0.076923,3,worldcuisines/food-kb
 korean,sweet_mixture,0.025641,1,worldcuisines/food-kb
 korean,sweet_potato_starch,0.025641,1,worldcuisines/food-kb
@@ -1545,7 +1506,6 @@ lao,pounded_chicken,0.166667,1,worldcuisines/food-kb
 lao,ripe_banana,0.166667,1,worldcuisines/food-kb
 lao,shallots,0.166667,1,worldcuisines/food-kb
 lao,sticky_rice,0.166667,1,worldcuisines/food-kb
-lao,stir_fried_wide_rice_noodles,0.166667,1,worldcuisines/food-kb
 lao,straw_mushrooms,0.166667,1,worldcuisines/food-kb
 lao,sugar,0.166667,1,worldcuisines/food-kb
 lao,sweet_soy_sauce,0.166667,1,worldcuisines/food-kb
@@ -1590,14 +1550,12 @@ louisiana_creole,blood,0.500000,1,worldcuisines/food-kb
 louisiana_creole,chicken,0.500000,1,worldcuisines/food-kb
 louisiana_creole,etc,0.500000,1,worldcuisines/food-kb
 louisiana_creole,onion,1.000000,2,worldcuisines/food-kb
-louisiana_creole,other_ingredients,0.500000,1,worldcuisines/food-kb
 louisiana_creole,spinach,0.500000,1,worldcuisines/food-kb
 louisiana_creole,such_as_onions,0.500000,1,worldcuisines/food-kb
 louisiana_creole,white_rice,0.500000,1,worldcuisines/food-kb
 luxembourgish,blood,1.000000,1,worldcuisines/food-kb
 luxembourgish,etc,1.000000,1,worldcuisines/food-kb
 luxembourgish,onion,1.000000,1,worldcuisines/food-kb
-luxembourgish,other_ingredients,1.000000,1,worldcuisines/food-kb
 luxembourgish,spinach,1.000000,1,worldcuisines/food-kb
 luxembourgish,such_as_onions,1.000000,1,worldcuisines/food-kb
 luzon,brown_sugar,0.500000,1,worldcuisines/food-kb
@@ -1614,8 +1572,6 @@ maharashtrian,puffed_rice,0.500000,1,worldcuisines/food-kb
 maharashtrian,tossed,0.500000,1,worldcuisines/food-kb
 maharashtrian,two_chutneys,0.500000,1,worldcuisines/food-kb
 malaysian,4_components,0.025000,1,worldcuisines/food-kb
-malaysian,accompanied,0.025000,1,worldcuisines/food-kb
-malaysian,accompanied_by_various_side_dishes,0.025000,1,worldcuisines/food-kb
 malaysian,array_of_distinct_curries,0.025000,1,worldcuisines/food-kb
 malaysian,asam_tamarind,0.025000,1,worldcuisines/food-kb
 malaysian,baking_soda,0.050000,2,worldcuisines/food-kb
@@ -1629,7 +1585,6 @@ malaysian,blends_of_vegetable,0.025000,1,worldcuisines/food-kb
 malaysian,blue_colored_rice,0.025000,1,worldcuisines/food-kb
 malaysian,broccoli,0.025000,1,worldcuisines/food-kb
 malaysian,cabbage,0.025000,1,worldcuisines/food-kb
-malaysian,cabbage_as_the_main_ingredients,0.025000,1,worldcuisines/food-kb
 malaysian,carrots,0.025000,1,worldcuisines/food-kb
 malaysian,chicken,0.200000,8,worldcuisines/food-kb
 malaysian,chilies,0.025000,1,worldcuisines/food-kb
@@ -1639,7 +1594,6 @@ malaysian,chives,0.025000,1,worldcuisines/food-kb
 malaysian,coated_in_flaked_coconut,0.025000,1,worldcuisines/food-kb
 malaysian,coconut_milk,0.100000,4,worldcuisines/food-kb
 malaysian,combination_of_dried_shrimps,0.025000,1,worldcuisines/food-kb
-malaysian,cubes_of_pork_fat_fried,0.025000,1,worldcuisines/food-kb
 malaysian,dark_soy_sauce,0.025000,1,worldcuisines/food-kb
 malaysian,diced,0.025000,1,worldcuisines/food-kb
 malaysian,egg,0.025000,1,worldcuisines/food-kb
@@ -1651,7 +1605,6 @@ malaysian,fish_cake_slices,0.025000,1,worldcuisines/food-kb
 malaysian,fish_curry,0.025000,1,worldcuisines/food-kb
 malaysian,fish_mint,0.025000,1,worldcuisines/food-kb
 malaysian,fishcake,0.025000,1,worldcuisines/food-kb
-malaysian,flat_rice_noodles_fried,0.025000,1,worldcuisines/food-kb
 malaysian,food_colouring,0.025000,1,worldcuisines/food-kb
 malaysian,galangal,0.025000,1,worldcuisines/food-kb
 malaysian,garlic,0.025000,1,worldcuisines/food-kb
@@ -1682,7 +1635,6 @@ malaysian,often,0.025000,1,worldcuisines/food-kb
 malaysian,onion,0.125000,5,worldcuisines/food-kb
 malaysian,other_meats,0.025000,1,worldcuisines/food-kb
 malaysian,padaek,0.025000,1,worldcuisines/food-kb
-malaysian,pan_fried_crepes_usually_stuffed,0.025000,1,worldcuisines/food-kb
 malaysian,pandan_leaf,0.025000,1,worldcuisines/food-kb
 malaysian,pepper,0.025000,1,worldcuisines/food-kb
 malaysian,pork,0.075000,3,worldcuisines/food-kb
@@ -1697,7 +1649,6 @@ malaysian,prawns,0.125000,5,worldcuisines/food-kb
 malaysian,red_frozen_food_colouring,0.025000,1,worldcuisines/food-kb
 malaysian,rice,0.025000,1,worldcuisines/food-kb
 malaysian,rice_flour,0.050000,2,worldcuisines/food-kb
-malaysian,rice_noodles_stir_fried,0.025000,1,worldcuisines/food-kb
 malaysian,rice_vermicelli,0.025000,1,worldcuisines/food-kb
 malaysian,rich,0.025000,1,worldcuisines/food-kb
 malaysian,sago,0.025000,1,worldcuisines/food-kb
@@ -1763,15 +1714,12 @@ mexican,chicken,0.500000,3,worldcuisines/food-kb
 mexican,chili_peppers,0.166667,1,worldcuisines/food-kb
 mexican,garlic,0.333333,2,worldcuisines/food-kb
 mexican,green_sauce,0.166667,1,worldcuisines/food-kb
-mexican,often_include_other_ingredients,0.166667,1,worldcuisines/food-kb
 mexican,onion,0.333333,2,worldcuisines/food-kb
 mexican,pepper,0.166667,1,worldcuisines/food-kb
-mexican,perhaps_other_ingredients,0.166667,1,worldcuisines/food-kb
 mexican,pork,0.166667,1,worldcuisines/food-kb
 mexican,refried,0.166667,1,worldcuisines/food-kb
 mexican,salsa,0.166667,1,worldcuisines/food-kb
 mexican,salt,0.166667,1,worldcuisines/food-kb
-mexican,savory_ingredients,0.166667,1,worldcuisines/food-kb
 mexican,shredded_cheese,0.166667,1,worldcuisines/food-kb
 mexican,shredded_lettuce,0.166667,1,worldcuisines/food-kb
 mexican,sour_cream,0.166667,1,worldcuisines/food-kb
@@ -1979,7 +1927,6 @@ portuguese,vegetable,0.500000,1,worldcuisines/food-kb
 quebec,blood,1.000000,1,worldcuisines/food-kb
 quebec,etc,1.000000,1,worldcuisines/food-kb
 quebec,onion,1.000000,1,worldcuisines/food-kb
-quebec,other_ingredients,1.000000,1,worldcuisines/food-kb
 quebec,spinach,1.000000,1,worldcuisines/food-kb
 quebec,such_as_onions,1.000000,1,worldcuisines/food-kb
 russian,additions,0.500000,1,worldcuisines/food-kb
@@ -2004,7 +1951,6 @@ saudi_arabian,meat,0.333333,1,worldcuisines/food-kb
 saudi_arabian,minced_meat,0.333333,1,worldcuisines/food-kb
 saudi_arabian,mixture_of_spices,0.333333,1,worldcuisines/food-kb
 saudi_arabian,onion,0.333333,1,worldcuisines/food-kb
-saudi_arabian,pan_fried_crepes_usually_stuffed,0.333333,1,worldcuisines/food-kb
 saudi_arabian,rice_usually_basmati,0.333333,1,worldcuisines/food-kb
 saudi_arabian,vegetable,0.333333,1,worldcuisines/food-kb
 scottish,airy_texture,1.000000,1,worldcuisines/food-kb
@@ -2044,9 +1990,6 @@ sichuan,typically_a_thin,0.250000,1,worldcuisines/food-kb
 sichuan,upper_mustard_stems,0.250000,1,worldcuisines/food-kb
 sichuan,ya_cai,0.250000,1,worldcuisines/food-kb
 singaporean,4_components,0.027778,1,worldcuisines/food-kb
-singaporean,accompanied,0.027778,1,worldcuisines/food-kb
-singaporean,accompanied_by_chili_sauce,0.027778,1,worldcuisines/food-kb
-singaporean,accompanied_by_various_side_dishes,0.027778,1,worldcuisines/food-kb
 singaporean,asam_tamarind,0.027778,1,worldcuisines/food-kb
 singaporean,baking_soda,0.055556,2,worldcuisines/food-kb
 singaporean,basil,0.027778,1,worldcuisines/food-kb
@@ -2057,7 +2000,6 @@ singaporean,belachan,0.027778,1,worldcuisines/food-kb
 singaporean,black_mushroom,0.027778,1,worldcuisines/food-kb
 singaporean,broccoli,0.027778,1,worldcuisines/food-kb
 singaporean,cabbage,0.027778,1,worldcuisines/food-kb
-singaporean,cabbage_as_the_main_ingredients,0.027778,1,worldcuisines/food-kb
 singaporean,candlenut,0.027778,1,worldcuisines/food-kb
 singaporean,chicken,0.194444,7,worldcuisines/food-kb
 singaporean,chilli,0.027778,1,worldcuisines/food-kb
@@ -2065,7 +2007,6 @@ singaporean,chillies,0.027778,1,worldcuisines/food-kb
 singaporean,chives,0.027778,1,worldcuisines/food-kb
 singaporean,coated_in_flaked_coconut,0.027778,1,worldcuisines/food-kb
 singaporean,coconut_milk,0.111111,4,worldcuisines/food-kb
-singaporean,cubes_of_pork_fat_fried,0.027778,1,worldcuisines/food-kb
 singaporean,cucumber,0.027778,1,worldcuisines/food-kb
 singaporean,dark_soy_sauce,0.027778,1,worldcuisines/food-kb
 singaporean,diced,0.027778,1,worldcuisines/food-kb
@@ -2077,7 +2018,6 @@ singaporean,fish_cake,0.027778,1,worldcuisines/food-kb
 singaporean,fish_cake_slices,0.027778,1,worldcuisines/food-kb
 singaporean,fish_mint,0.027778,1,worldcuisines/food-kb
 singaporean,fishcake,0.027778,1,worldcuisines/food-kb
-singaporean,flat_rice_noodles_fried,0.027778,1,worldcuisines/food-kb
 singaporean,food_colouring,0.027778,1,worldcuisines/food-kb
 singaporean,galangal,0.027778,1,worldcuisines/food-kb
 singaporean,garlic,0.027778,1,worldcuisines/food-kb
@@ -2108,7 +2048,6 @@ singaporean,oil,0.027778,1,worldcuisines/food-kb
 singaporean,onion,0.111111,4,worldcuisines/food-kb
 singaporean,other_meats,0.027778,1,worldcuisines/food-kb
 singaporean,padaek,0.027778,1,worldcuisines/food-kb
-singaporean,pan_fried_crepes_usually_stuffed,0.027778,1,worldcuisines/food-kb
 singaporean,pepper,0.027778,1,worldcuisines/food-kb
 singaporean,pork,0.083333,3,worldcuisines/food-kb
 singaporean,pork_bones,0.027778,1,worldcuisines/food-kb
@@ -2122,7 +2061,6 @@ singaporean,preserved_radish,0.027778,1,worldcuisines/food-kb
 singaporean,red_chili,0.027778,1,worldcuisines/food-kb
 singaporean,red_frozen_food_colouring,0.027778,1,worldcuisines/food-kb
 singaporean,rice_flour,0.055556,2,worldcuisines/food-kb
-singaporean,rice_noodles_stir_fried,0.027778,1,worldcuisines/food-kb
 singaporean,rice_vermicelli,0.027778,1,worldcuisines/food-kb
 singaporean,rich,0.027778,1,worldcuisines/food-kb
 singaporean,sago,0.027778,1,worldcuisines/food-kb
@@ -2213,7 +2151,6 @@ south_east_asian,onion,0.250000,1,worldcuisines/food-kb
 south_east_asian,rice,0.250000,1,worldcuisines/food-kb
 south_east_asian,rice_flour,0.250000,1,worldcuisines/food-kb
 south_east_asian,salt,0.250000,1,worldcuisines/food-kb
-south_east_asian,three_main_ingredients,0.250000,1,worldcuisines/food-kb
 south_east_asian,tomato,0.250000,1,worldcuisines/food-kb
 south_indian,along,0.200000,1,worldcuisines/food-kb
 south_indian,blend_of_spices,0.200000,1,worldcuisines/food-kb
@@ -2253,7 +2190,6 @@ spanish,cuttlefish,0.125000,1,worldcuisines/food-kb
 spanish,garlic,0.250000,2,worldcuisines/food-kb
 spanish,green_cubanelle_peppers,0.125000,1,worldcuisines/food-kb
 spanish,ground,0.125000,1,worldcuisines/food-kb
-spanish,ingredients_like_squid,0.125000,1,worldcuisines/food-kb
 spanish,olive_oil,0.125000,1,worldcuisines/food-kb
 spanish,onion,0.125000,1,worldcuisines/food-kb
 spanish,paprika,0.125000,1,worldcuisines/food-kb
@@ -2271,7 +2207,6 @@ spanish,tomato,0.125000,1,worldcuisines/food-kb
 spanish,tomato_sauce,0.125000,1,worldcuisines/food-kb
 spanish,tomatoes,0.125000,1,worldcuisines/food-kb
 spanish,vegetable_oil,0.125000,1,worldcuisines/food-kb
-sri_lankan,but_frequently_fried,0.111111,1,worldcuisines/food-kb
 sri_lankan,coconut_milk,0.111111,1,worldcuisines/food-kb
 sri_lankan,dhal,0.111111,1,worldcuisines/food-kb
 sri_lankan,fermented_rice_batter,0.111111,1,worldcuisines/food-kb
@@ -2302,7 +2237,6 @@ swiss,curry_sauce,0.500000,1,worldcuisines/food-kb
 swiss,etc,0.500000,1,worldcuisines/food-kb
 swiss,fruits,0.500000,1,worldcuisines/food-kb
 swiss,onion,0.500000,1,worldcuisines/food-kb
-swiss,other_ingredients,0.500000,1,worldcuisines/food-kb
 swiss,peaches,0.500000,1,worldcuisines/food-kb
 swiss,pineapples,0.500000,1,worldcuisines/food-kb
 swiss,rice,0.500000,1,worldcuisines/food-kb
@@ -2319,7 +2253,6 @@ taiwanese,fish,0.125000,1,worldcuisines/food-kb
 taiwanese,meat,0.125000,1,worldcuisines/food-kb
 taiwanese,mushrooms,0.125000,1,worldcuisines/food-kb
 taiwanese,often,0.125000,1,worldcuisines/food-kb
-taiwanese,other_ingredients,0.125000,1,worldcuisines/food-kb
 taiwanese,oyster_sauce,0.125000,1,worldcuisines/food-kb
 taiwanese,savory_sauce,0.125000,1,worldcuisines/food-kb
 taiwanese,savory_stuffing,0.125000,1,worldcuisines/food-kb
@@ -2327,7 +2260,6 @@ taiwanese,silken_tofu,0.125000,1,worldcuisines/food-kb
 taiwanese,soy_sauce,0.250000,2,worldcuisines/food-kb
 taiwanese,spices,0.125000,1,worldcuisines/food-kb
 taiwanese,starch,0.125000,1,worldcuisines/food-kb
-taiwanese,stir_fried_glutinous_rice_mixture,0.125000,1,worldcuisines/food-kb
 taiwanese,sweet,0.125000,1,worldcuisines/food-kb
 taiwanese,turkey_drippings,0.125000,1,worldcuisines/food-kb
 taiwanese,type_of_meat,0.125000,1,worldcuisines/food-kb
@@ -2337,10 +2269,7 @@ tamil,rice_flour,0.500000,1,worldcuisines/food-kb
 tamil,salt,0.500000,1,worldcuisines/food-kb
 teochew,preserved_radish,1.000000,1,worldcuisines/food-kb
 thai,4_components,0.034483,1,worldcuisines/food-kb
-thai,accompanied_by_various_side_dishes,0.034483,1,worldcuisines/food-kb
-thai,accompaniments_like_cucumber_slices,0.034483,1,worldcuisines/food-kb
 thai,among_others,0.034483,1,worldcuisines/food-kb
-thai,are_stir_fried_together,0.034483,1,worldcuisines/food-kb
 thai,baking_soda,0.068966,2,worldcuisines/food-kb
 thai,basil,0.068966,2,worldcuisines/food-kb
 thai,bean_sprouts,0.068966,2,worldcuisines/food-kb
@@ -2367,8 +2296,6 @@ thai,cr_pe,0.034483,1,worldcuisines/food-kb
 thai,crab_are_all_common,0.034483,1,worldcuisines/food-kb
 thai,cucumber,0.034483,1,worldcuisines/food-kb
 thai,dark_soy_sauce,0.034483,1,worldcuisines/food-kb
-thai,deep_fried,0.034483,1,worldcuisines/food-kb
-thai,deep_fried_chili_peppers,0.034483,1,worldcuisines/food-kb
 thai,diced,0.034483,1,worldcuisines/food-kb
 thai,diced_green_onion,0.034483,1,worldcuisines/food-kb
 thai,egg,0.068966,2,worldcuisines/food-kb
@@ -2377,7 +2304,6 @@ thai,fish,0.103448,3,worldcuisines/food-kb
 thai,fish_curry,0.034483,1,worldcuisines/food-kb
 thai,fish_mint,0.034483,1,worldcuisines/food-kb
 thai,fish_sauce,0.103448,3,worldcuisines/food-kb
-thai,fried,0.034483,1,worldcuisines/food-kb
 thai,gai_lan,0.034483,1,worldcuisines/food-kb
 thai,galangal,0.034483,1,worldcuisines/food-kb
 thai,garlic,0.206897,6,worldcuisines/food-kb
@@ -2414,12 +2340,10 @@ thai,mutton,0.034483,1,worldcuisines/food-kb
 thai,noodles,0.034483,1,worldcuisines/food-kb
 thai,onion,0.206897,6,worldcuisines/food-kb
 thai,onions,0.034483,1,worldcuisines/food-kb
-thai,other_ingredients,0.034483,1,worldcuisines/food-kb
 thai,other_meats,0.034483,1,worldcuisines/food-kb
 thai,other_spices,0.034483,1,worldcuisines/food-kb
 thai,oyster_sauce,0.034483,1,worldcuisines/food-kb
 thai,padaek,0.034483,1,worldcuisines/food-kb
-thai,pan_fried_crepes_usually_stuffed,0.034483,1,worldcuisines/food-kb
 thai,peanuts,0.034483,1,worldcuisines/food-kb
 thai,phrik_nampla,0.034483,1,worldcuisines/food-kb
 thai,pickled_bean_curd,0.034483,1,worldcuisines/food-kb
@@ -2454,7 +2378,6 @@ thai,spices,0.068966,2,worldcuisines/food-kb
 thai,sprigs_of_green_onion,0.034483,1,worldcuisines/food-kb
 thai,spring_onions,0.034483,1,worldcuisines/food-kb
 thai,sticky_rice,0.034483,1,worldcuisines/food-kb
-thai,stir_fried_wide_rice_noodles,0.034483,1,worldcuisines/food-kb
 thai,stock,0.034483,1,worldcuisines/food-kb
 thai,straw_mushrooms,0.034483,1,worldcuisines/food-kb
 thai,such_as_centella_leaves,0.034483,1,worldcuisines/food-kb
@@ -2528,7 +2451,6 @@ valencian,crab,0.500000,1,worldcuisines/food-kb
 valencian,cuttlefish,0.500000,1,worldcuisines/food-kb
 valencian,garlic,0.500000,1,worldcuisines/food-kb
 valencian,green_cubanelle_peppers,0.500000,1,worldcuisines/food-kb
-valencian,ingredients_like_squid,0.500000,1,worldcuisines/food-kb
 valencian,olive_oil,0.500000,1,worldcuisines/food-kb
 valencian,paprika,0.500000,1,worldcuisines/food-kb
 valencian,seafood_broth,0.500000,1,worldcuisines/food-kb
@@ -2562,7 +2484,6 @@ vietnamese,mung_beans,0.041667,1,worldcuisines/food-kb
 vietnamese,noodles,0.041667,1,worldcuisines/food-kb
 vietnamese,onion,0.083333,2,worldcuisines/food-kb
 vietnamese,other_condiments,0.041667,1,worldcuisines/food-kb
-vietnamese,other_ingredients,0.083333,2,worldcuisines/food-kb
 vietnamese,pork,0.125000,3,worldcuisines/food-kb
 vietnamese,pork_belly,0.041667,1,worldcuisines/food-kb
 vietnamese,prawns,0.041667,1,worldcuisines/food-kb
@@ -2597,7 +2518,6 @@ vietnamese,water_dropwort,0.041667,1,worldcuisines/food-kb
 vietnamese,water_spinach,0.041667,1,worldcuisines/food-kb
 vietnamese,white_bread,0.041667,1,worldcuisines/food-kb
 vietnamese,wide_variety_of_distinct_soups,0.041667,1,worldcuisines/food-kb
-visayan,among_other_ingredients,1.000000,1,worldcuisines/food-kb
 visayan,slices_of_bananas,1.000000,1,worldcuisines/food-kb
 visayan,sweet_potato,1.000000,1,worldcuisines/food-kb
 visayan,taro,1.000000,1,worldcuisines/food-kb
@@ -2621,6 +2541,5 @@ yemeni,meat,0.250000,1,worldcuisines/food-kb
 yemeni,minced_meat,0.250000,1,worldcuisines/food-kb
 yemeni,mixture_of_spices,0.250000,1,worldcuisines/food-kb
 yemeni,onion,0.250000,1,worldcuisines/food-kb
-yemeni,pan_fried_crepes_usually_stuffed,0.250000,1,worldcuisines/food-kb
 yemeni,rice_usually_basmati,0.250000,1,worldcuisines/food-kb
 yemeni,vegetable,0.250000,1,worldcuisines/food-kb
