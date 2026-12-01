@@ -64,7 +64,7 @@ class KnowledgeBaseSelector:
     ) -> str:
         return (
             f"{index} - {summary.name} [{summary.knowledge_base_id}]\n"
-            f"    Version: {summary.version} | Source: {summary.source} | "
+            f"    Source: {summary.source} | "
             f"Language: {summary.language}\n"
             f"    Dishes: {summary.dish_count} | "
             f"Ingredients: {summary.ingredient_count} | "

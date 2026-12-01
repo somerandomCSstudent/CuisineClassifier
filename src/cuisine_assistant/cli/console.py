@@ -60,15 +60,14 @@ class ConsoleApplication:
         print("\nCuisine Assistant")
         print(
             f"Active knowledge base: {self._knowledge_base.name} "
-            f"({self._knowledge_base.version})"
         )
         while True:
-            print("1 - Link recipe ingredients to the knowledge graph")
-            print("2 - Classify a recipe by cultural cuisine")
-            print("3 - Recommend dishes")
-            print("4 - Search recipe documents")
-            print("5 - Ask a grounded cuisine question")
-            print("6 - Exit\n")
+            print("1. Link recipe ingredients to the knowledge graph")
+            print("2. Classify a recipe by cultural cuisine")
+            print("3. Recommend dishes")
+            print("4. Search recipe documents")
+            print("5. Ask a grounded cuisine question")
+            print("6. Exit\n")
 
             choice = input("Select an option: ").strip()
             if choice == "1":
