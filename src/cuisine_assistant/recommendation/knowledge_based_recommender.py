@@ -37,7 +37,7 @@ class KnowledgeBasedDishRecommender(DishRecommender):
         self._validate_weight_pair(
             ingredient_weight,
             inferred_cuisine_weight,
-            "inferred cuisine",
+            "estimated cuisine",
         )
         self._validate_weight_pair(
             explicit_ingredient_weight,

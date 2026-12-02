@@ -73,7 +73,7 @@ class RecommendationResultFormatter:
                 lines.extend(
                     [
                         "",
-                        "Inferred cuisine used for recommendation:",
+                        "Estimated cuisine preference used for recommendation:",
                         f"{best_prediction.cuisine.name}: "
                         f"{best_prediction.score:.2%}",
                     ]

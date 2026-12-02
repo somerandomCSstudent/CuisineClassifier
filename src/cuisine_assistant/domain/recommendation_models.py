@@ -53,7 +53,7 @@ class Dish:
 
 @dataclass(frozen=True)
 class RecommendationRequest:
-    """Contains linked ingredients, inferred cuisines, and an optional user preference."""
+    """Contains linked ingredients, estimated cuisines, and an optional user preference"""
 
     linked_ingredients: tuple[LinkedIngredient, ...]
     cuisine_predictions: tuple[CuisinePrediction, ...] = field(default_factory=tuple)

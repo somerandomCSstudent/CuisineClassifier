@@ -57,7 +57,7 @@ def test_cli_option_five_runs_grounded_question_answering(
     application.run()
 
     output = capsys.readouterr().out
-    assert "5 - Ask a grounded cuisine question" in output
+    assert "5. Ask a grounded cuisine question" in output
     assert "Grounded answer [D1]" in output
     assert qa_use_case.received_question == "What dish uses paprika?"
     assert qa_formatter.received is qa_result
