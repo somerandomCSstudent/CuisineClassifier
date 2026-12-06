@@ -73,9 +73,7 @@ class CuratedKnowledgeBasePackager:
         parent = self._destination.parent
         parent.mkdir(parents=True, exist_ok=True)
 
-        temporary_root = Path(
-            tempfile.mkdtemp(prefix="curated-build-", dir=parent)
-        )
+        temporary_root = Path(tempfile.mkdtemp(prefix="curated-build-", dir=parent))
         try:
             self._copy_bundle_files(
                 source_files,
@@ -86,9 +84,7 @@ class CuratedKnowledgeBasePackager:
                 default_cuisine_rules()
             ).materialize(
                 ontology_path=temporary_root / "cuisine.rdf",
-                inference_report_path=(
-                    temporary_root / "inference_report.csv"
-                ),
+                inference_report_path=(temporary_root / "inference_report.csv"),
                 ontology_base_iri=self._ontology_base_iri,
             )
 
@@ -135,7 +131,11 @@ class CuratedKnowledgeBasePackager:
         for target_name, source_path in source_files.items():
             shutil.copy2(source_path, target / target_name)
 
-    def _create_manifest(self, bundle_root: Path, reasoning_result,) -> dict:
+    def _create_manifest(
+        self,
+        bundle_root: Path,
+        reasoning_result,
+    ) -> dict:
         graph = Graph()
         graph.parse(bundle_root / "cuisine.rdf", format="xml")
         return {
@@ -156,12 +156,8 @@ class CuratedKnowledgeBasePackager:
             "reasoning": {
                 "strategy": reasoning_result.strategy,
                 "materialized": True,
-                "asserted_triple_count": (
-                    reasoning_result.asserted_triple_count
-                ),
-                "inferred_triple_count": (
-                    reasoning_result.inferred_triple_count
-                ),
+                "asserted_triple_count": (reasoning_result.asserted_triple_count),
+                "inferred_triple_count": (reasoning_result.inferred_triple_count),
                 "report": "inference_report.csv",
             },
             "files": {

@@ -6,16 +6,10 @@ from pathlib import Path
 
 from rdflib import Graph, Literal, Namespace, OWL, RDF, RDFS
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 ONTOLOGY_PATH = PROJECT_ROOT / "ontology" / "cuisine.rdf"
 DATA_ROOT = PROJECT_ROOT / "data" / "processed"
-MANIFEST_PATH = (
-    PROJECT_ROOT
-    / "knowledge_bases"
-    / "curated"
-    / "knowledge_base.json"
-)
+MANIFEST_PATH = PROJECT_ROOT / "knowledge_bases" / "curated" / "knowledge_base.json"
 
 
 def read_rows(file_name: str) -> list[dict[str, str]]:
@@ -31,9 +25,7 @@ def load_base_iri() -> str:
     base_iri = document["ontology_base_iri"]
 
     if "<a " in base_iri or "</a>" in base_iri:
-        raise ValueError(
-            "The curated ontology_base_iri contains HTML markup."
-        )
+        raise ValueError("The curated ontology_base_iri contains HTML markup.")
 
     return base_iri
 
@@ -73,18 +65,9 @@ def main() -> None:
     dish_rows = read_rows("dishes.csv")
     relation_rows = read_rows("dish_ingredients.csv")
 
-    ingredients = {
-        row["ingredient_id"]: row
-        for row in ingredient_rows
-    }
-    cuisines = {
-        row["cuisine_id"]: row
-        for row in cuisine_rows
-    }
-    dishes = {
-        row["dish_id"]: row
-        for row in dish_rows
-    }
+    ingredients = {row["ingredient_id"]: row for row in ingredient_rows}
+    cuisines = {row["cuisine_id"]: row for row in cuisine_rows}
+    dishes = {row["dish_id"]: row for row in dish_rows}
 
     for row in ingredient_rows:
         class_id = row.get("ingredient_category") or "Ingredient"

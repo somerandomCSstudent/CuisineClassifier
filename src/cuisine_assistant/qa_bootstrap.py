@@ -29,9 +29,7 @@ class QuestionAnswerSettings:
             if getattr(self, field_name) < 1:
                 raise ValueError(f"{field_name} must be at least 1")
         if self.maximum_rag_excerpt_characters < 50:
-            raise ValueError(
-                "maximum_rag_excerpt_characters must be at least 50"
-            )
+            raise ValueError("maximum_rag_excerpt_characters must be at least 50")
 
 
 class QuestionAnswerUseCaseFactory:
@@ -53,9 +51,7 @@ class QuestionAnswerUseCaseFactory:
             fact_provider=fact_provider,
             maximum_documents=settings.maximum_rag_documents,
             maximum_graph_facts=settings.maximum_rag_graph_facts,
-            maximum_excerpt_characters=(
-                settings.maximum_rag_excerpt_characters
-            ),
+            maximum_excerpt_characters=(settings.maximum_rag_excerpt_characters),
         )
         answer_generator = TemplateGroundedAnswerGenerator(
             maximum_graph_facts=settings.maximum_answer_graph_facts,

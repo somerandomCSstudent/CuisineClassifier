@@ -60,9 +60,7 @@ class ApplicationSettings:
     maximum_rag_excerpt_characters: int = 700
     maximum_answer_graph_facts: int = 4
     recipe_retrieval_strategy: str = RecipeRetrievalStrategy.BM25.value
-    recipe_embedding_model_name: str = (
-        "sentence-transformers/all-MiniLM-L6-v2"
-    )
+    recipe_embedding_model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
     recipe_embedding_device: str | None = None
     recipe_embedding_minimum_similarity: float = 0.0
     recipe_rrf_constant: int = 60
@@ -78,9 +76,7 @@ class ApplicationSettings:
         self._validate_embedding_settings()
         self._validate_hybrid_settings()
         if self.maximum_rag_excerpt_characters < 50:
-            raise ValueError(
-                "maximum_rag_excerpt_characters must be at least 50"
-            )
+            raise ValueError("maximum_rag_excerpt_characters must be at least 50")
 
     def _validate_result_limits(self) -> None:
         """Validates positive result-count settings."""
@@ -108,9 +104,7 @@ class ApplicationSettings:
         ):
             value = getattr(self, field_name)
             if not 0.0 <= value <= 1.0:
-                raise ValueError(
-                    f"{field_name} must be between 0.0 and 1.0"
-                )
+                raise ValueError(f"{field_name} must be between 0.0 and 1.0")
 
     def _validate_bm25_settings(self) -> None:
         """Validates BM25-specific parameters."""
@@ -129,30 +123,20 @@ class ApplicationSettings:
     def _validate_embedding_settings(self) -> None:
         """Validates embedding-model settings."""
         if not self.recipe_embedding_model_name.strip():
-            raise ValueError(
-                "recipe_embedding_model_name must not be empty"
-            )
+            raise ValueError("recipe_embedding_model_name must not be empty")
 
     def _validate_hybrid_settings(self) -> None:
         """Validates Reciprocal Rank Fusion settings."""
         if self.recipe_rrf_constant < 1:
             raise ValueError("recipe_rrf_constant must be at least 1")
         if self.recipe_lexical_weight < 0:
-            raise ValueError(
-                "recipe_lexical_weight must not be negative"
-            )
+            raise ValueError("recipe_lexical_weight must not be negative")
         if self.recipe_embedding_weight < 0:
-            raise ValueError(
-                "recipe_embedding_weight must not be negative"
-            )
+            raise ValueError("recipe_embedding_weight must not be negative")
         if self.recipe_lexical_weight + self.recipe_embedding_weight == 0:
-            raise ValueError(
-                "at least one recipe retriever weight must be positive"
-            )
+            raise ValueError("at least one recipe retriever weight must be positive")
         if self.recipe_candidate_multiplier < 1:
-            raise ValueError(
-                "recipe_candidate_multiplier must be at least 1"
-            )
+            raise ValueError("recipe_candidate_multiplier must be at least 1")
 
 
 @dataclass(frozen=True)
@@ -167,15 +151,13 @@ class ApplicationContainer:
     ask_cuisine_question: AskCuisineQuestionUseCase
     explain_semantic_inference: ExplainSemanticInferenceUseCase
 
+
 def _bundle_source_path(
     bundle: KnowledgeBaseBundle,
     file_name: str,
 ) -> str:
     """Returns a portable display path for one active bundle file."""
-    return (
-        f"knowledge_bases/{bundle.metadata.knowledge_base_id}/"
-        f"{file_name}"
-    )
+    return f"knowledge_bases/{bundle.metadata.knowledge_base_id}/" f"{file_name}"
 
 
 def build_application_container(
@@ -208,9 +190,7 @@ def build_application_container(
         linker=entity_linker,
     )
     cuisine_catalog = CsvCuisineCatalog(paths.cuisines)
-    typicality_repository = CsvCuisineTypicalityRepository(
-        paths.cuisine_ingredients
-    )
+    typicality_repository = CsvCuisineTypicalityRepository(paths.cuisine_ingredients)
     classifier = TypicalityCuisineClassifier(
         cuisine_catalog=cuisine_catalog,
         typicality_repository=typicality_repository,
@@ -233,9 +213,7 @@ def build_application_container(
         dish_catalog=dish_catalog,
         ingredient_catalog=ingredient_catalog,
         knowledge_graph=knowledge_graph,
-        maximum_recommendations=(
-            effective_settings.maximum_recommendations
-        ),
+        maximum_recommendations=(effective_settings.maximum_recommendations),
         minimum_score=effective_settings.minimum_recommendation_score,
     )
     recommend_dishes = RecommendDishesUseCase(
@@ -252,9 +230,7 @@ def build_application_container(
         link_ingredients=link_ingredients,
         cuisine_preference_extractor=cuisine_preference_extractor,
         recipe_retriever=recipe_retriever,
-        maximum_results=(
-            effective_settings.maximum_recipe_search_results
-        ),
+        maximum_results=(effective_settings.maximum_recipe_search_results),
     )
     rag_fact_provider = RdfLibRagFactProvider(
         ontology_path=paths.ontology,
@@ -264,19 +240,13 @@ def build_application_container(
             bundle,
             paths.ontology.name,
         ),
-        inference_report_path=(
-            paths.root / "inference_report.csv"
-        ),
+        inference_report_path=(paths.root / "inference_report.csv"),
     )
     rag_context_builder = RagContextBuilder(
         fact_provider=rag_fact_provider,
         maximum_documents=effective_settings.maximum_rag_documents,
-        maximum_graph_facts=(
-            effective_settings.maximum_rag_graph_facts
-        ),
-        maximum_excerpt_characters=(
-            effective_settings.maximum_rag_excerpt_characters
-        ),
+        maximum_graph_facts=(effective_settings.maximum_rag_graph_facts),
+        maximum_excerpt_characters=(effective_settings.maximum_rag_excerpt_characters),
         document_source_path=_bundle_source_path(
             bundle,
             paths.recipes.name,
@@ -290,27 +260,19 @@ def build_application_container(
         context_builder=rag_context_builder,
         answer_generator=grounded_answer_generator,
     )
-    semantic_inference_explainer = (
-        RdfLibSemanticInferenceExplainer(
-            ontology_path=paths.ontology,
-            dishes_csv=paths.dishes,
-            ontology_base_iri=(
-                bundle.metadata.ontology_base_iri
-            ),
-            inference_report_path=(
-                paths.root / "inference_report.csv"
-            ),
-            local_source_path=_bundle_source_path(
-                bundle,
-                paths.ontology.name,
-            ),
-        )
+    semantic_inference_explainer = RdfLibSemanticInferenceExplainer(
+        ontology_path=paths.ontology,
+        dishes_csv=paths.dishes,
+        ontology_base_iri=(bundle.metadata.ontology_base_iri),
+        inference_report_path=(paths.root / "inference_report.csv"),
+        local_source_path=_bundle_source_path(
+            bundle,
+            paths.ontology.name,
+        ),
     )
 
-    explain_semantic_inference = (
-        ExplainSemanticInferenceUseCase(
-            semantic_inference_explainer
-        )
+    explain_semantic_inference = ExplainSemanticInferenceUseCase(
+        semantic_inference_explainer
     )
     return ApplicationContainer(
         knowledge_base=bundle,

@@ -17,9 +17,7 @@ def main() -> None:
     examples = JsonGroundedQaDatasetLoader().load(
         project_root / "data/evaluation/grounded_qa_examples.json"
     )
-    evaluation = GroundedQaEvaluator(
-        container.ask_cuisine_question
-    ).evaluate(examples)
+    evaluation = GroundedQaEvaluator(container.ask_cuisine_question).evaluate(examples)
     print(
         f"Knowledge base: {container.knowledge_base.metadata.name} "
         f"({container.knowledge_base.metadata.version})"

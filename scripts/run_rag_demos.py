@@ -14,7 +14,6 @@ from cuisine_assistant.knowledge_base import (
     JsonKnowledgeBaseManifestLoader,
 )
 
-
 DEMO_QUESTIONS: tuple[tuple[str, str], ...] = (
     (
         "Multi-ingredient dish query (world_cuisines/hybrid)",
@@ -101,14 +100,9 @@ def main(argv: list[str] | None = None) -> int:
     arguments = parser.parse_args(argv)
     project_root = Path(__file__).resolve().parents[1]
     manifest_path = (
-        project_root
-        / "knowledge_bases"
-        / arguments.kb
-        / "knowledge_base.json"
+        project_root / "knowledge_bases" / arguments.kb / "knowledge_base.json"
     )
-    bundle = JsonKnowledgeBaseManifestLoader().load(
-        manifest_path
-    )
+    bundle = JsonKnowledgeBaseManifestLoader().load(manifest_path)
     container = build_application_container(
         bundle=bundle,
         settings=ApplicationSettings(),

@@ -3,10 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from cuisine_assistant.application import SelectKnowledgeBaseUseCase
-from cuisine_assistant.bootstrap import (
-    ApplicationSettings,
-    build_application_container
-)
+from cuisine_assistant.bootstrap import ApplicationSettings, build_application_container
 from cuisine_assistant.cli import (
     ClassificationResultFormatter,
     ConsoleApplication,
@@ -56,14 +53,9 @@ def main() -> None:
         recommendation_formatter=RecommendationResultFormatter(),
         recipe_search_formatter=RecipeSearchResultFormatter(),
         grounded_answer_formatter=GroundedAnswerFormatter(),
-        explain_semantic_inference=(
-        container.explain_semantic_inference
-    ),
-semantic_inference_formatter=(
-    SemanticInferenceFormatter()
-),
+        explain_semantic_inference=(container.explain_semantic_inference),
+        semantic_inference_formatter=(SemanticInferenceFormatter()),
     ).run()
-
 
 
 if __name__ == "__main__":

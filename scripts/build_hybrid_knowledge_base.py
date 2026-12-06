@@ -12,7 +12,9 @@ from cuisine_assistant.knowledge_base import (
 def main() -> None:
     """Builds the hybrid bundle from curated and imported local bundles."""
     parser = argparse.ArgumentParser()
-    parser.add_argument("--project-root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument(
+        "--project-root", type=Path, default=Path(__file__).resolve().parents[1]
+    )
     parser.add_argument("--ontology-base-iri", default="urn:cuisine:hybrid#")
     parser.add_argument("--version", default="1.0")
     arguments = parser.parse_args()
@@ -33,4 +35,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
