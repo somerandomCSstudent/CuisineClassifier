@@ -1,0 +1,7 @@
+fact_id,rule_id,subject_id,predicate,object_id,supporting_facts
+I1,R1,ChickenPaprikash,type,SpiceBasedDish,ChickenPaprikash hasIngredient Paprika | Paprika type Spice
+I2,R1,ThaiChickenCurry,type,SpiceBasedDish,ThaiChickenCurry hasIngredient Garlic | Garlic type Spice
+I3,R2,ChickenPaprikash,type,MeatContainingDish,ChickenPaprikash hasIngredient Chicken | Chicken type Meat
+I4,R2,ThaiChickenCurry,type,MeatContainingDish,ThaiChickenCurry hasIngredient Chicken | Chicken type Meat
+I5,R3,ChickenPaprikash,type,DairyContainingDish,ChickenPaprikash hasIngredient SourCream | SourCream type DairyProduct
+I6,R3,MargheritaPizza,type,DairyContainingDish,MargheritaPizza hasIngredient Mozzarella | Mozzarella type DairyProduct

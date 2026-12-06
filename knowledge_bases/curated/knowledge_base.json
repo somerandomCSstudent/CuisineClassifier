@@ -9,7 +9,14 @@
     "dish_count": 4,
     "ingredient_count": 13,
     "cuisine_count": 5,
-    "triple_count": 216
+    "triple_count": 226
+  },
+  "reasoning": {
+    "strategy": "rdf_rule_based",
+    "materialized": true,
+    "asserted_triple_count": 216,
+    "inferred_triple_count": 6,
+    "report": "inference_report.csv"
   },
   "files": {
     "ontology": "cuisine.rdf",

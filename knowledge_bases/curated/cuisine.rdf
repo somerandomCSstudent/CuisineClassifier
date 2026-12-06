@@ -5,156 +5,21 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Onion">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CapreseSalad">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable"/>
-    <rdfs:label xml:lang="en">Onion</rdfs:label>
-    <rdfs:label xml:lang="en">onion</rdfs:label>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Salad"/>
+    <rdfs:label xml:lang="en">Caprese Salad</rdfs:label>
+    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#originatesFrom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Garlic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Spice"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable"/>
-    <rdfs:label xml:lang="en">garlic</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lemongrass">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb"/>
-    <rdfs:label xml:lang="en">lemongrass</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiChickenCurry">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
-    <rdfs:label xml:lang="en">Thai Chicken Curry</rdfs:label>
-    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiCuisine"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CoconutMilk"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Garlic"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lemongrass"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Goose">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Goose</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
-    <rdfs:label xml:lang="en">Thai cuisine</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N73d512af65b14519b009795b31891572">
+  <rdf:Description rdf:nodeID="Ncf07bce382024de48e1055a104fd7bc9">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:onProperty rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasIngredient"/>
     <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CoconutMilk">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyAlternative"/>
-    <rdfs:label xml:lang="en">coconut milk</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ChickenPaprikash">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
-    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HungarianCuisine"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Onion"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Paprika"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SourCream"/>
-    <rdfs:label xml:lang="en">ChickenPaprikash</rdfs:label>
-    <rdfs:label xml:lang="en">Chicken Paprikash</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Chicken</rdfs:label>
-    <rdfs:label xml:lang="en">chicken</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasIngredient">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SourCream">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct"/>
-    <rdfs:label xml:lang="en">sour cream</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Pork">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Pork</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AmericanCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Basil">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb"/>
-    <rdfs:label xml:lang="en">Basil</rdfs:label>
-    <rdfs:label xml:lang="en">basil</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Oil">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Duck">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Duck</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:equivalentClass rdf:nodeID="Nfc4e0643265b4f1e8c3fcd4aaa635a02"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Grain">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Region">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Legume">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lamb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Lamb</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasTypicalIngredient">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Beef">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
-    <rdfs:label xml:lang="en">Beef</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasName">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -163,91 +28,17 @@
     <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#isIngredientOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasConfidence">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#belongsToCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HungarianCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine"/>
-    <rdfs:label xml:lang="en">HungarianCuisine</rdfs:label>
-    <rdfs:label xml:lang="en">Hungarian cuisine</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyAlternative">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyContainingDish">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HortobagyPancake">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiChickenCurry">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
-    <rdfs:label xml:lang="en">HortobagyPancake</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#JapaneseCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
-    <rdfs:label xml:lang="en">JapaneseCuisine</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chickpea">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Legume"/>
-    <rdfs:label xml:lang="en">chickpea</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#OliveOil">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Oil"/>
-    <rdfs:label xml:lang="en">OliveOil</rdfs:label>
-    <rdfs:label xml:lang="en">olive oil</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasDescription">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MargheritaPizza">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
-    <rdfs:label xml:lang="en">Margherita Pizza</rdfs:label>
-    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Tomato"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Mozzarella"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Basil"/>
-    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#OliveOil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Appetizer">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#IndianCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
-    <rdfs:label xml:lang="en">Indian cuisine</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Fruit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AfricanCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SpiceBasedDish"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MeatContainingDish"/>
+    <rdfs:label xml:lang="en">Thai Chicken Curry</rdfs:label>
+    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiCuisine"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CoconutMilk"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Garlic"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lemongrass"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EggProduct">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
@@ -259,26 +50,87 @@
     <rdfs:label xml:lang="en">grain</rdfs:label>
     <rdfs:label xml:lang="en">rice</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine"/>
-    <rdfs:label xml:lang="en">ItalianCuisine</rdfs:label>
-    <rdfs:label xml:lang="en">Italian cuisine</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CapreseSalad">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Salad"/>
-    <rdfs:label xml:lang="en">Caprese Salad</rdfs:label>
-    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Salad">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#IndianCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+    <rdfs:label xml:lang="en">Indian cuisine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyContainingDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ChickenPaprikash">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SpiceBasedDish"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MeatContainingDish"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyContainingDish"/>
+    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HungarianCuisine"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Onion"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Paprika"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SourCream"/>
+    <rdfs:label xml:lang="en">ChickenPaprikash</rdfs:label>
+    <rdfs:label xml:lang="en">Chicken Paprikash</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AfricanCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#StreetFood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lamb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Lamb</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasTypicalIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Beef">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Beef</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chickpea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Legume"/>
+    <rdfs:label xml:lang="en">chickpea</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Seafood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Legume">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#originatesFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Paprika">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -289,35 +141,113 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Mozzarella">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Basil">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct"/>
-    <rdfs:label xml:lang="en"></rdfs:label>
-    <rdfs:label>Mozzarella</rdfs:label>
-    <rdfs:label xml:lang="en">mozzarella</rdfs:label>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb"/>
+    <rdfs:label xml:lang="en">Basil</rdfs:label>
+    <rdfs:label xml:lang="en">basil</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MiddleEasternCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Chicken">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Chicken</rdfs:label>
+    <rdfs:label xml:lang="en">chicken</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfc4e0643265b4f1e8c3fcd4aaa635a02">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Na6e3a149bce2434287cf50d02751fd8b"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Onion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable"/>
+    <rdfs:label xml:lang="en">Onion</rdfs:label>
+    <rdfs:label xml:lang="en">onion</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MeatContainingDish">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#KoreanCuisine">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#StreetFood">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Appetizer">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Salad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ThaiCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+    <rdfs:label xml:lang="en">Thai cuisine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Garlic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Spice"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable"/>
+    <rdfs:label xml:lang="en">garlic</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MargheritaPizza">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyContainingDish"/>
+    <rdfs:label xml:lang="en">Margherita Pizza</rdfs:label>
+    <cuisine:belongsToCuisine rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Tomato"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Mozzarella"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Basil"/>
+    <cuisine:hasIngredient rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#OliveOil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SourCream">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct"/>
+    <rdfs:label xml:lang="en">sour cream</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SideDish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#isIngredientOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Soup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#JapaneseCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+    <rdfs:label xml:lang="en">JapaneseCuisine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Fruit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Goose">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Goose</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HungarianCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine"/>
+    <rdfs:label xml:lang="en">HungarianCuisine</rdfs:label>
+    <rdfs:label xml:lang="en">Hungarian cuisine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#OliveOil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Oil"/>
+    <rdfs:label xml:lang="en">OliveOil</rdfs:label>
+    <rdfs:label xml:lang="en">olive oil</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Tomato">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -325,48 +255,132 @@
     <rdfs:comment xml:lang="en">Tomato</rdfs:comment>
     <rdfs:label xml:lang="en">tomato</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Soup">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AmericanCuisine">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SideDish">
+  <rdf:Description rdf:nodeID="Nfa055d79c028428db526219ff727dba4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <rdf:rest rdf:nodeID="Nc0cc55bb069243189b9a78d956d4f4ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Grain">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Region">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Mozzarella">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyProduct"/>
+    <rdfs:label xml:lang="en"></rdfs:label>
+    <rdfs:label>Mozzarella</rdfs:label>
+    <rdfs:label xml:lang="en">mozzarella</rdfs:label>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MexicanCuisine">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AmericanCuisine"/>
     <rdfs:label xml:lang="en">Mexican cuisine</rdfs:label>
   </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#HortobagyPancake">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse"/>
+    <rdfs:label xml:lang="en">HortobagyPancake</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Pork">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Pork</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasIngredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Oil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Vegetable">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#belongsToCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#ItalianCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine"/>
+    <rdfs:label xml:lang="en">ItalianCuisine</rdfs:label>
+    <rdfs:label xml:lang="en">Italian cuisine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fc928d18c944f62ae5d4c86886c1e6d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nfa055d79c028428db526219ff727dba4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Duck">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat"/>
+    <rdfs:label xml:lang="en">Duck</rdfs:label>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MainCourse">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Country">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Lemongrass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Herb"/>
+    <rdfs:label xml:lang="en">lemongrass</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Seafood">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#KoreanCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#AsianCuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0cc55bb069243189b9a78d956d4f4ff">
+    <rdf:first rdf:nodeID="Ncf07bce382024de48e1055a104fd7bc9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyAlternative">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Meat">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#SpiceBasedDish">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#EuropeanCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N3fc928d18c944f62ae5d4c86886c1e6d"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#MiddleEasternCuisine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Cuisine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#CoconutMilk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#DairyAlternative"/>
+    <rdfs:label xml:lang="en">coconut milk</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#hasConfidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Spice">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
     <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Ingredient"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Na6e3a149bce2434287cf50d02751fd8b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish"/>
-    <rdf:rest rdf:nodeID="N0a3d1fd543dd4ddd9e78fdb62044dc67"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0a3d1fd543dd4ddd9e78fdb62044dc67">
-    <rdf:first rdf:nodeID="N73d512af65b14519b009795b31891572"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Place">
+  <rdf:Description rdf:about="http://www.semanticweb.org/peter/ontologies/2026/10/untitled-ontology-25#Dish">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
   </rdf:Description>
 </rdf:RDF>

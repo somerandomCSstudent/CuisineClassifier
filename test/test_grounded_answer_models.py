@@ -29,3 +29,19 @@ def test_rejects_unknown_citation_type() -> None:
     """Verifies citation types stay within supported grounded evidence kinds."""
     with pytest.raises(ValueError, match="reference_type"):
         GroundedCitation("X1", "unknown", "Unsupported")
+        
+def test_accepts_inferred_graph_fact_citation() -> None:
+    """Verifies rule-derived graph facts have a dedicated citation type."""
+    citation = GroundedCitation(
+        reference_id="G1",
+        reference_type="inferred_graph_fact",
+        description=(
+            "ChickenPaprikash type SpiceBasedDish"
+        ),
+    )
+
+    assert citation.reference_id == "G1"
+    assert (
+        citation.reference_type
+        == "inferred_graph_fact"
+    )

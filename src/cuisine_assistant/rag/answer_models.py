@@ -14,9 +14,17 @@ class GroundedCitation:
     def __post_init__(self) -> None:
         if not self.reference_id or not self.reference_id.strip():
             raise ValueError("reference_id must not be empty")
-        if self.reference_type not in {"document", "graph_fact", "source"}:
+        allowed_reference_types = {
+            "document",
+            "graph_fact",
+            "inferred_graph_fact",
+            "source",
+        }
+
+        if self.reference_type not in allowed_reference_types:
             raise ValueError(
-                "reference_type must be document, graph_fact, or source"
+                "reference_type must be document, graph_fact, "
+                "inferred_graph_fact, or source"
             )
         if not self.description or not self.description.strip():
             raise ValueError("description must not be empty")

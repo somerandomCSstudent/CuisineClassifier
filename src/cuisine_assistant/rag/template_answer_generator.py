@@ -73,11 +73,7 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         citations = [
             GroundedCitation(
                 reference_id="D1",
-                reference_type=(
-                    "inferred_graph_fact"
-                    if fact.origin == "inferred"
-                    else "graph_fact"
-                ),
+                reference_type="document",
                 description=best_document.title,
             )
         ]
@@ -86,28 +82,41 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
             relevant_facts,
             candidate_ingredients,
         )
-        for index, fact in enumerate(selected_facts, start=1):
+
+        for index, fact in enumerate(
+            selected_facts,
+            start=1,
+        ):
             reference_id = f"G{index}"
+
             if fact.origin == "inferred":
-               statements.append(
-                    f"The semantic rule {fact.rule_id} infers that "
-                    f"{fact.subject_id} "
+                statements.append(
+                    f"The semantic rule {fact.rule_id} "
+                    f"infers that {fact.subject_id} "
                     f"{self._humanize_predicate(fact.predicate)} "
-                    f"{fact.object_value}. [{reference_id}]"
+                    f"{fact.object_value}. "
+                    f"[{reference_id}]"
                 )
             else:
                 statements.append(
                     f"The knowledge graph states that "
                     f"{fact.subject_id} "
                     f"{self._humanize_predicate(fact.predicate)} "
-                    f"{fact.object_value}. [{reference_id}]"
+                    f"{fact.object_value}. "
+                    f"[{reference_id}]"
                 )
+
             citations.append(
                 GroundedCitation(
                     reference_id=reference_id,
-                    reference_type="graph_fact",
+                    reference_type=(
+                        "inferred_graph_fact"
+                        if fact.origin == "inferred"
+                        else "graph_fact"
+                    ),
                     description=(
-                        f"{fact.subject_id} {fact.predicate} "
+                        f"{fact.subject_id} "
+                        f"{fact.predicate} "
                         f"{fact.object_value}"
                     ),
                 )
