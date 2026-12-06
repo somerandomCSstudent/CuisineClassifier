@@ -28,6 +28,7 @@ class RagContextBuilder:
         maximum_documents: int = 3,
         maximum_graph_facts: int = 20,
         maximum_excerpt_characters: int = 700,
+        document_source_path: str | None = None,
     ) -> None:
         if maximum_documents < 1:
             raise ValueError("maximum_documents must be at least 1")
@@ -37,10 +38,13 @@ class RagContextBuilder:
             raise ValueError(
                 "maximum_excerpt_characters must be at least 50"
             )
+        if document_source_path is not None and not document_source_path.strip():
+            raise ValueError("document_source_path must not be blank")
         self._fact_provider = fact_provider
         self._maximum_documents = maximum_documents
         self._maximum_graph_facts = maximum_graph_facts
         self._maximum_excerpt_characters = maximum_excerpt_characters
+        self._document_source_path = document_source_path
 
     def build(self, result: SearchRecipesResult) -> RagContext:
         """Converts top retrieval hits and linked entities into prompt context."""
@@ -55,6 +59,7 @@ class RagContextBuilder:
                 ),
                 cuisine_id=hit.document.cuisine_id,
                 retrieval_score=hit.score,
+                local_source_path=self._document_source_path,
             )
             for hit in selected_hits
         )

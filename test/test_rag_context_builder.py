@@ -69,6 +69,9 @@ def test_builds_grounded_bounded_rag_context() -> None:
         provider,
         maximum_documents=1,
         maximum_graph_facts=10,
+        document_source_path=(
+            "knowledge_bases/test_bundle/recipes.csv"
+        ),
     )
 
     context = builder.build(search_result())
@@ -81,6 +84,9 @@ def test_builds_grounded_bounded_rag_context() -> None:
         "onion",
         "sour cream",
     )
+    assert context.documents[0].local_source_path == (
+        "knowledge_bases/test_bundle/recipes.csv"
+    )
     assert context.sources[0].source_url == "https://example.org/r001"
     assert context.linked_ingredient_ids == ("paprika",)
     assert context.cuisine_id == "hungarian"
@@ -91,7 +97,12 @@ def test_builds_grounded_bounded_rag_context() -> None:
 
 def test_renders_prompt_context_with_document_graph_and_source_ids() -> None:
     """Verifies deterministic labels can be referenced by an answer generator."""
-    context = RagContextBuilder(StubFactProvider()).build(search_result())
+    context = RagContextBuilder(
+        StubFactProvider(),
+        document_source_path=(
+            "knowledge_bases/test_bundle/recipes.csv"
+        ),
+    ).build(search_result())
 
     rendered = context.to_prompt_context()
 
@@ -100,6 +111,10 @@ def test_renders_prompt_context_with_document_graph_and_source_ids() -> None:
     assert "[S1] Traditional Chicken Paprikash" in rendered
     assert "Linked ingredients: paprika" in rendered
     assert "Cuisine preference: hungarian" in rendered
+    assert (
+        "Local source: knowledge_bases/test_bundle/recipes.csv"
+        in rendered
+    )
 
 
 def test_truncates_long_excerpt_at_word_boundary() -> None:

@@ -10,6 +10,7 @@ from cuisine_assistant.rag import (
     GroundedCitation,
     RagContext,
     RagDocumentEvidence,
+    RagGraphFact,
     RagSourceReference,
 )
 
@@ -26,6 +27,20 @@ def grounded_result():
                 ingredients=("chicken", "paprika", "sour cream"),
                 cuisine_id="hungarian",
                 retrieval_score=0.95,
+                local_source_path=(
+                    "knowledge_bases/curated/recipes.csv"
+                ),
+            ),
+        ),
+        graph_facts=(
+            RagGraphFact(
+                subject_id="ChickenPaprikash",
+                predicate="belongsToCuisine",
+                object_value="Hungarian cuisine",
+                source_iri="urn:test#ChickenPaprikash",
+                local_source_path=(
+                    "knowledge_bases/curated/cuisine.rdf"
+                ),
             ),
         ),
         sources=(
@@ -68,6 +83,15 @@ def test_formats_answer_evidence_sources_and_entities() -> None:
     assert "Grounded cuisine answer:" in output
     assert "[D1] document: Traditional Chicken Paprikash" in output
     assert "[G1] graph_fact:" in output
+    assert (
+        "Local source: knowledge_bases/curated/recipes.csv"
+        in output
+    )
+    assert "Record ID: r001" in output
+    assert (
+        "Local source: knowledge_bases/curated/cuisine.rdf"
+        in output
+    )
     assert "[S1] Traditional Chicken Paprikash" in output
     assert "License: CC BY 4.0" in output
     assert "chicken, paprika" in output

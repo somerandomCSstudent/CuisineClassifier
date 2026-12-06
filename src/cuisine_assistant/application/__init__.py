@@ -27,7 +27,10 @@ from .ask_cuisine_question import (
     AskCuisineQuestionResult,
     AskCuisineQuestionUseCase,
 )
-
+from cuisine_assistant.application.explain_semantic_inference import (
+    ExplainSemanticInferenceResult,
+    ExplainSemanticInferenceUseCase,
+)
 
 __all__ = [
     "ClassifyRecipeResult",
@@ -45,4 +48,6 @@ __all__ = [
     "SelectKnowledgeBaseUseCase",
     "AskCuisineQuestionResult",
     "AskCuisineQuestionUseCase",
+    "ExplainSemanticInferenceResult",
+    "ExplainSemanticInferenceUseCase",
 ]

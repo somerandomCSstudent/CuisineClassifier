@@ -15,6 +15,11 @@ from rdflib import Graph
 
 from cuisine_assistant.importing.models import TextualImportBatch
 
+from cuisine_assistant.reasoning import (
+    RdfLibSemanticRuleReasoner,
+    default_cuisine_rules,
+)
+
 
 @dataclass(frozen=True)
 class BundleBuildConfiguration:
@@ -62,12 +67,28 @@ class ImportedKnowledgeBaseBundleBuilder:
             normalized = self._collect(batch)
             self._write_csv_files(temporary, normalized, batch)
             triple_count = self._write_rdf(temporary, normalized, configuration)
+            reasoning_result = RdfLibSemanticRuleReasoner(
+                default_cuisine_rules()
+            ).materialize(
+                ontology_path=temporary / "cuisine.rdf",
+                inference_report_path=(
+                    temporary / "inference_report.csv"
+                ),
+                ontology_base_iri=(
+                    configuration.ontology_base_iri
+                ),
+            )
+
+            triple_count = (
+                reasoning_result.materialized_triple_count
+            )
             self._write_manifest(
                 temporary,
                 normalized,
                 batch,
                 configuration,
                 triple_count,
+                reasoning_result,
             )
             self._validate_complete_bundle(temporary)
             self._install_atomically(temporary, destination)
@@ -471,10 +492,11 @@ class ImportedKnowledgeBaseBundleBuilder:
     def _write_manifest(
         self,
         root: Path,
-        data: dict,
+        normalized,
         batch: TextualImportBatch,
         configuration: BundleBuildConfiguration,
         triple_count: int,
+        reasoning_result,
     ) -> None:
         document = {
             "knowledge_base_id": configuration.knowledge_base_id,
@@ -496,10 +518,21 @@ class ImportedKnowledgeBaseBundleBuilder:
                 "images_included": False,
             },
             "counts": {
-                "dish_count": len(data["dishes"]),
-                "ingredient_count": len(data["ingredients"]),
-                "cuisine_count": len(data["cuisines"]),
+                "dish_count": len(normalized["dishes"]),
+                "ingredient_count": len(normalized["ingredients"]),
+                "cuisine_count": len(normalized["cuisines"]),
                 "triple_count": triple_count,
+            },
+            "reasoning": {
+                "strategy": reasoning_result.strategy,
+                "materialized": True,
+                "asserted_triple_count": (
+                    reasoning_result.asserted_triple_count
+                ),
+                "inferred_triple_count": (
+                    reasoning_result.inferred_triple_count
+                ),
+                "report": "inference_report.csv",
             },
             "files": {
                 "ontology": "cuisine.rdf",
@@ -533,7 +566,7 @@ class ImportedKnowledgeBaseBundleBuilder:
             "knowledge_base.json", "cuisine.rdf", "ingredients.csv",
             "ingredient_aliases.csv", "cuisines.csv", "cuisine_aliases.csv",
             "cuisine_ingredients.csv", "dishes.csv", "dish_ingredients.csv",
-            "recipes.csv", "search_index.csv",
+            "recipes.csv", "search_index.csv", "inference_report.csv",
         }
         actual = {path.name for path in root.iterdir() if path.is_file()}
         missing = required - actual

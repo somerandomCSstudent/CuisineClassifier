@@ -9,6 +9,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 from uuid import uuid4
 
+from cuisine_assistant.reasoning import (
+    RdfLibSemanticRuleReasoner,
+    default_cuisine_rules,
+)
+
 from rdflib import Graph, Namespace, OWL, RDF, RDFS, URIRef
 
 from cuisine_assistant.knowledge_base.models import KnowledgeBaseBundle
@@ -47,7 +52,35 @@ class HybridKnowledgeBaseBuilder:
         temporary = Path(tempfile.mkdtemp(prefix="hybrid-build-", dir=destination.parent))
         try:
             counts = self._merge_csv_files(curated, imported, temporary)
-            triple_count = self._generate_rdf(temporary, ontology_base_iri)
+            triple_count = self._generate_rdf(
+                temporary,
+                ontology_base_iri,
+            )
+            
+            self._copy_curated_ingredient_types(
+                source_ontology=curated.paths.ontology,
+                destination_ontology=(
+                    temporary / "cuisine.rdf"
+                ),
+                source_base_iri=(
+                    curated.metadata.ontology_base_iri
+                ),
+                destination_base_iri=ontology_base_iri,
+            )
+
+            reasoning_result = RdfLibSemanticRuleReasoner(
+                default_cuisine_rules()
+            ).materialize(
+                ontology_path=temporary / "cuisine.rdf",
+                inference_report_path=(
+                    temporary / "inference_report.csv"
+                ),
+                ontology_base_iri=ontology_base_iri,
+            )
+
+            triple_count = (
+                reasoning_result.materialized_triple_count
+            )
             self._write_manifest(
                 temporary,
                 curated,
@@ -56,6 +89,7 @@ class HybridKnowledgeBaseBuilder:
                 version,
                 counts,
                 triple_count,
+                reasoning_result,
             )
             self._validate_files(temporary)
             self._install_atomically(temporary, destination)
@@ -189,7 +223,7 @@ class HybridKnowledgeBaseBuilder:
         return len(graph)
 
     def _write_manifest(
-        self, root, curated, imported, base_iri, version, counts, triple_count
+        self, root, curated, imported, base_iri, version, counts, triple_count, reasoning_result,
     ) -> None:
         document = {
             "knowledge_base_id": "hybrid",
@@ -210,6 +244,17 @@ class HybridKnowledgeBaseBuilder:
                 "ingredient_count": counts["ingredients.csv"],
                 "cuisine_count": counts["cuisines.csv"],
                 "triple_count": triple_count,
+            },
+            "reasoning": {
+                "strategy": reasoning_result.strategy,
+                "materialized": True,
+                "asserted_triple_count": (
+                    reasoning_result.asserted_triple_count
+                ),
+                "inferred_triple_count": (
+                    reasoning_result.inferred_triple_count
+                ),
+                "report": "inference_report.csv",
             },
             "files": {
                 "ontology": "cuisine.rdf",
@@ -258,7 +303,7 @@ class HybridKnowledgeBaseBuilder:
             "knowledge_base.json", "cuisine.rdf", "ingredients.csv",
             "ingredient_aliases.csv", "cuisines.csv", "cuisine_aliases.csv",
             "cuisine_ingredients.csv", "dishes.csv", "dish_ingredients.csv",
-            "recipes.csv", "search_index.csv",
+            "recipes.csv", "search_index.csv", "inference_report.csv",
         }
         missing = required - {path.name for path in root.iterdir() if path.is_file()}
         if missing:
@@ -280,3 +325,89 @@ class HybridKnowledgeBaseBuilder:
             raise
         if backup.exists():
             shutil.rmtree(backup, ignore_errors=True)
+            
+    @staticmethod
+    def _copy_curated_ingredient_types(
+        source_ontology: Path,
+        destination_ontology: Path,
+        source_base_iri: str,
+        destination_base_iri: str,
+    ) -> None:
+        """Copies curated ingredient category types into the hybrid graph."""
+        source_graph = Graph()
+        source_graph.parse(
+            source_ontology,
+            format="xml",
+        )
+
+        destination_graph = Graph()
+        destination_graph.parse(
+            destination_ontology,
+            format="xml",
+        )
+
+        source_namespace = Namespace(source_base_iri)
+        destination_namespace = Namespace(
+            destination_base_iri
+        )
+
+        excluded_types = {
+            OWL.NamedIndividual,
+            source_namespace.Ingredient,
+        }
+
+        for subject, category in source_graph.subject_objects(
+            RDF.type
+        ):
+            if category in excluded_types:
+                continue
+            if not isinstance(subject, URIRef):
+                continue
+            if not isinstance(category, URIRef):
+                continue
+
+            subject_id = HybridKnowledgeBaseBuilder._local_name(
+                str(subject)
+            )
+            category_id = HybridKnowledgeBaseBuilder._local_name(
+                str(category)
+            )
+            destination_subject = destination_namespace[
+                subject_id
+            ]
+
+            if not any(
+                destination_graph.triples(
+                    (destination_subject, None, None)
+                )
+            ):
+                continue
+
+            destination_graph.add(
+                (
+                    destination_namespace[category_id],
+                    RDF.type,
+                    OWL.Class,
+                )
+            )
+            destination_graph.add(
+                (
+                    destination_subject,
+                    RDF.type,
+                    destination_namespace[category_id],
+                )
+            )
+
+        destination_graph.serialize(
+            destination_ontology,
+            format="xml",
+        )
+
+
+    @staticmethod
+    def _local_name(iri: str) -> str:
+        """Returns the local identifier of one RDF IRI."""
+        if "#" in iri:
+            return iri.rsplit("#", 1)[1]
+        return iri.rstrip("/").rsplit("/", 1)[-1]
+

@@ -5,7 +5,7 @@ from pathlib import Path
 from cuisine_assistant.application import SelectKnowledgeBaseUseCase
 from cuisine_assistant.bootstrap import (
     ApplicationSettings,
-    build_application_container,
+    build_application_container
 )
 from cuisine_assistant.cli import (
     ClassificationResultFormatter,
@@ -14,7 +14,8 @@ from cuisine_assistant.cli import (
     LinkIngredientsResultFormatter,
     RecipeSearchResultFormatter,
     RecommendationResultFormatter,
-    GroundedAnswerFormatter
+    GroundedAnswerFormatter,
+    SemanticInferenceFormatter,
 )
 from cuisine_assistant.knowledge_base import (
     FileKnowledgeBaseRegistry,
@@ -55,6 +56,12 @@ def main() -> None:
         recommendation_formatter=RecommendationResultFormatter(),
         recipe_search_formatter=RecipeSearchResultFormatter(),
         grounded_answer_formatter=GroundedAnswerFormatter(),
+        explain_semantic_inference=(
+        container.explain_semantic_inference
+    ),
+semantic_inference_formatter=(
+    SemanticInferenceFormatter()
+),
     ).run()
 
 

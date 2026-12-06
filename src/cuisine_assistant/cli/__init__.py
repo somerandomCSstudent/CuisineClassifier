@@ -7,6 +7,9 @@ from .recommendation_result_formatter import RecommendationResultFormatter
 from .grounded_answer_formatter import (
     GroundedAnswerFormatter,
 )
+from cuisine_assistant.cli.semantic_inference_formatter import (
+    SemanticInferenceFormatter,
+)
 
 __all__ = [
     "ClassificationResultFormatter",
@@ -16,4 +19,5 @@ __all__ = [
     "RecipeSearchResultFormatter",
     "RecommendationResultFormatter",
     "GroundedAnswerFormatter",
+    "SemanticInferenceFormatter",
 ]

@@ -9,6 +9,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from uuid import uuid4
 from rdflib import Graph
+from cuisine_assistant.reasoning import (
+    RdfLibSemanticRuleReasoner,
+    default_cuisine_rules,
+)
 
 
 @dataclass(frozen=True)
@@ -73,8 +77,25 @@ class CuratedKnowledgeBasePackager:
             tempfile.mkdtemp(prefix="curated-build-", dir=parent)
         )
         try:
-            self._copy_bundle_files(source_files, temporary_root)
-            manifest = self._create_manifest(temporary_root)
+            self._copy_bundle_files(
+                source_files,
+                temporary_root,
+            )
+
+            reasoning_result = RdfLibSemanticRuleReasoner(
+                default_cuisine_rules()
+            ).materialize(
+                ontology_path=temporary_root / "cuisine.rdf",
+                inference_report_path=(
+                    temporary_root / "inference_report.csv"
+                ),
+                ontology_base_iri=self._ontology_base_iri,
+            )
+
+            manifest = self._create_manifest(
+                temporary_root,
+                reasoning_result,
+            )
             (temporary_root / "knowledge_base.json").write_text(
                 json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
                 encoding="utf-8",
@@ -114,7 +135,7 @@ class CuratedKnowledgeBasePackager:
         for target_name, source_path in source_files.items():
             shutil.copy2(source_path, target / target_name)
 
-    def _create_manifest(self, bundle_root: Path) -> dict:
+    def _create_manifest(self, bundle_root: Path, reasoning_result,) -> dict:
         graph = Graph()
         graph.parse(bundle_root / "cuisine.rdf", format="xml")
         return {
@@ -131,6 +152,17 @@ class CuratedKnowledgeBasePackager:
                 ),
                 "cuisine_count": self._csv_record_count(bundle_root / "cuisines.csv"),
                 "triple_count": len(graph),
+            },
+            "reasoning": {
+                "strategy": reasoning_result.strategy,
+                "materialized": True,
+                "asserted_triple_count": (
+                    reasoning_result.asserted_triple_count
+                ),
+                "inferred_triple_count": (
+                    reasoning_result.inferred_triple_count
+                ),
+                "report": "inference_report.csv",
             },
             "files": {
                 "ontology": "cuisine.rdf",
@@ -159,6 +191,7 @@ class CuratedKnowledgeBasePackager:
             "cuisine.rdf",
             "search_index.csv",
             *cls.REQUIRED_CSV_FILES,
+            "inference_report.csv",
         )
         missing = tuple(name for name in required if not (bundle_root / name).is_file())
         if missing:

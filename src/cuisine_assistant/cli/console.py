@@ -3,6 +3,7 @@ from __future__ import annotations
 from cuisine_assistant.application import (
     AskCuisineQuestionUseCase,
     ClassifyRecipeUseCase,
+    ExplainSemanticInferenceUseCase,
     LinkIngredientsUseCase,
     RecommendDishesUseCase,
     SearchRecipesUseCase,
@@ -21,6 +22,9 @@ from cuisine_assistant.cli.recommendation_result_formatter import (
 )
 from cuisine_assistant.cli.grounded_answer_formatter import (
     GroundedAnswerFormatter,
+)
+from cuisine_assistant.cli.semantic_inference_formatter import (
+    SemanticInferenceFormatter,
 )
 from cuisine_assistant.knowledge_base.models import KnowledgeBaseMetadata
 
@@ -41,6 +45,8 @@ class ConsoleApplication:
         recipe_search_formatter: RecipeSearchResultFormatter,
         ask_cuisine_question: AskCuisineQuestionUseCase,
         grounded_answer_formatter: GroundedAnswerFormatter,
+        explain_semantic_inference: ExplainSemanticInferenceUseCase,
+        semantic_inference_formatter: SemanticInferenceFormatter,
     ) -> None:
         self._knowledge_base = knowledge_base
         self._link_ingredients = link_ingredients
@@ -55,6 +61,12 @@ class ConsoleApplication:
         self._grounded_answer_formatter = (
             grounded_answer_formatter
         )
+        self._explain_semantic_inference = (
+        explain_semantic_inference
+        )
+        self._semantic_inference_formatter = (
+            semantic_inference_formatter
+        )
 
     def run(self) -> None:
         print("\nCuisine Assistant")
@@ -67,7 +79,8 @@ class ConsoleApplication:
             print("3. Recommend dishes")
             print("4. Search recipe documents")
             print("5. Ask a grounded cuisine question")
-            print("6. Exit\n")
+            print("6. Explain semantic inference")
+            print("7. Exit\n")
 
             choice = input("Select an option: ").strip()
             if choice == "1":
@@ -80,12 +93,14 @@ class ConsoleApplication:
                 self._run_recipe_search()
             elif choice == "5":
                 self._run_grounded_question_answering()
-            elif choice in {"6", "exit", "quit"}:
+            elif choice == "6":
+                self._run_semantic_inference_explanation()
+            elif choice in {"7", "exit", "quit"}:
                 return
             else:
                 print(
-                    "Unknown option. "
-                    "Please choose 1, 2, 3, 4, 5, or 6.\n"
+                    "Unknown option"
+                    "Please choose 1, 2, 3, 4, 5, 6, or 7.\n"
                 )
 
     def _run_linking(self) -> None:
@@ -140,3 +155,18 @@ class ConsoleApplication:
     @staticmethod
     def _read_recipe_text() -> str:
         return input("Enter a recipe or ingredient list:\n> ").strip()
+    
+    def _run_semantic_inference_explanation(self) -> None:
+        """Explains asserted and rule-derived facts for one dish."""
+        dish_query = input(
+            "Enter a dish name:\n> "
+        ).strip()
+        result = self._explain_semantic_inference.execute(
+            dish_query
+        )
+        print(
+            self._semantic_inference_formatter.format(
+                result
+            )
+        )
+        print()

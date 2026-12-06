@@ -3,6 +3,15 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 
+def _validate_optional_source_path(
+    field_name: str,
+    value: str | None,
+) -> None:
+    """Validates one optional portable local-source path."""
+    if value is not None and not value.strip():
+        raise ValueError(f"{field_name} must not be blank")
+
+
 @dataclass(frozen=True)
 class RagSourceReference:
     """Identifies one recipe document used as grounded RAG evidence."""
@@ -32,6 +41,10 @@ class RagGraphFact:
     predicate: str
     object_value: str
     source_iri: str
+    local_source_path: str | None = None
+    origin: str = "asserted"
+    rule_id: str | None = None
+    supporting_fact_descriptions: tuple[str, ...] = ()
 
     def __post_init__(self) -> None:
         for field_name in (
@@ -43,6 +56,29 @@ class RagGraphFact:
             value = getattr(self, field_name)
             if not value or not value.strip():
                 raise ValueError(f"{field_name} must not be empty")
+        _validate_optional_source_path(
+            "local_source_path",
+            self.local_source_path,
+        )
+        if self.origin not in {"asserted", "inferred"}:
+            raise ValueError(
+                "origin must be asserted or inferred"
+            )
+        if self.origin == "inferred" and not self.rule_id:
+            raise ValueError(
+                "inferred graph facts require a rule_id"
+            )
+        if self.origin == "asserted" and self.rule_id is not None:
+            raise ValueError(
+                "asserted graph facts must not have a rule_id"
+            )
+        if any(
+            not description.strip()
+            for description in self.supporting_fact_descriptions
+        ):
+            raise ValueError(
+                "supporting fact descriptions must not be blank"
+            )
 
 
 @dataclass(frozen=True)
@@ -55,6 +91,7 @@ class RagDocumentEvidence:
     ingredients: tuple[str, ...]
     cuisine_id: str | None
     retrieval_score: float
+    local_source_path: str | None = None
 
     def __post_init__(self) -> None:
         if not self.recipe_id.strip():
@@ -65,6 +102,10 @@ class RagDocumentEvidence:
             raise ValueError("excerpt must not be empty")
         if not 0.0 <= self.retrieval_score <= 1.0:
             raise ValueError("retrieval_score must be between 0.0 and 1.0")
+        _validate_optional_source_path(
+            "local_source_path",
+            self.local_source_path,
+        )
 
 
 @dataclass(frozen=True)
@@ -103,7 +144,6 @@ class RagContext:
             )
         if self.cuisine_id:
             sections.append(f"Cuisine preference: {self.cuisine_id}")
-
         if self.documents:
             sections.append("\nRetrieved recipe documents:")
             for index, document in enumerate(self.documents, start=1):
@@ -112,6 +152,10 @@ class RagContext:
                     f"(recipe_id={document.recipe_id}, "
                     f"score={document.retrieval_score:.4f})"
                 )
+                if document.local_source_path:
+                    sections.append(
+                        f"Local source: {document.local_source_path}"
+                    )
                 if document.cuisine_id:
                     sections.append(f"Cuisine: {document.cuisine_id}")
                 if document.ingredients:
@@ -119,7 +163,6 @@ class RagContext:
                         "Ingredients: " + ", ".join(document.ingredients)
                     )
                 sections.append(f"Excerpt: {document.excerpt}")
-
         if self.graph_facts:
             sections.append("\nKnowledge graph facts:")
             for index, fact in enumerate(self.graph_facts, start=1):
@@ -127,7 +170,10 @@ class RagContext:
                     f"[G{index}] {fact.subject_id} "
                     f"{fact.predicate} {fact.object_value}"
                 )
-
+                if fact.local_source_path:
+                    sections.append(
+                        f"Local source: {fact.local_source_path}"
+                    )
         if self.sources:
             sections.append("\nSources:")
             for index, source in enumerate(self.sources, start=1):

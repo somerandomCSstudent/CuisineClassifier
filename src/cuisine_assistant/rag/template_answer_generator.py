@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from operator import index
 import re
 
 from cuisine_assistant.rag.answer_models import (
@@ -72,7 +73,11 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         citations = [
             GroundedCitation(
                 reference_id="D1",
-                reference_type="document",
+                reference_type=(
+                    "inferred_graph_fact"
+                    if fact.origin == "inferred"
+                    else "graph_fact"
+                ),
                 description=best_document.title,
             )
         ]
@@ -83,11 +88,20 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
         )
         for index, fact in enumerate(selected_facts, start=1):
             reference_id = f"G{index}"
-            statements.append(
-                f"The knowledge graph states that {fact.subject_id} "
-                f"{self._humanize_predicate(fact.predicate)} "
-                f"{fact.object_value}. [{reference_id}]"
-            )
+            if fact.origin == "inferred":
+               statements.append(
+                    f"The semantic rule {fact.rule_id} infers that "
+                    f"{fact.subject_id} "
+                    f"{self._humanize_predicate(fact.predicate)} "
+                    f"{fact.object_value}. [{reference_id}]"
+                )
+            else:
+                statements.append(
+                    f"The knowledge graph states that "
+                    f"{fact.subject_id} "
+                    f"{self._humanize_predicate(fact.predicate)} "
+                    f"{fact.object_value}. [{reference_id}]"
+                )
             citations.append(
                 GroundedCitation(
                     reference_id=reference_id,
@@ -217,18 +231,20 @@ class TemplateGroundedAnswerGenerator(GroundedAnswerGenerator):
 
             if fact.predicate == "belongsToCuisine":
                 return 0, index
+            if fact.origin == "inferred":
+                return 1, index
             if (
                 fact.predicate == "hasIngredient"
                 and object_value in normalized_ingredients
             ):
-                return 1, index
-            if fact.predicate == "hasIngredient":
                 return 2, index
-            if fact.predicate == "type":
+            if fact.predicate == "hasIngredient":
                 return 3, index
-            if fact.predicate == "label":
+            if fact.predicate == "type":
                 return 4, index
-            return 5, index
+            if fact.predicate == "label":
+                return 5, index
+            return 6, index
 
         ordered = sorted(
             enumerate(graph_facts),

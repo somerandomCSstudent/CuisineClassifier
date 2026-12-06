@@ -34,7 +34,14 @@ def test_returns_deterministic_dish_graph_facts(tmp_path: Path) -> None:
             }
         )
 
-    provider = RdfLibRagFactProvider(ontology, dishes, base)
+    provider = RdfLibRagFactProvider(
+        ontology,
+        dishes,
+        base,
+        local_source_path=(
+            "knowledge_bases/test_bundle/cuisine.rdf"
+        ),
+    )
     facts = provider.facts_for_dishes(("chicken_paprikash",), 10)
 
     assert any(
@@ -45,6 +52,11 @@ def test_returns_deterministic_dish_graph_facts(tmp_path: Path) -> None:
     assert any(
         fact.predicate == "hasIngredient"
         and fact.object_value == "paprika"
+        for fact in facts
+    )
+    assert all(
+        fact.local_source_path
+        == "knowledge_bases/test_bundle/cuisine.rdf"
         for fact in facts
     )
     assert any(
