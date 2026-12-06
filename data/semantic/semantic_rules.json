@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "rules": [
+    {"rule_id":"R1","name":"Spice-based dish","enabled":true,"description":"Infers dishes containing spice ingredients.","body":[{"type":"class","predicate":"Dish","arguments":["?dish"]},{"type":"object_property","predicate":"hasIngredient","arguments":["?dish","?ingredient"]},{"type":"class","predicate":"Spice","arguments":["?ingredient"]}],"head":[{"type":"class","predicate":"SpiceBasedDish","arguments":["?dish"]}]},
+    {"rule_id":"R2","name":"Meat-containing dish","enabled":true,"description":"Infers dishes containing meat ingredients.","body":[{"type":"class","predicate":"Dish","arguments":["?dish"]},{"type":"object_property","predicate":"hasIngredient","arguments":["?dish","?ingredient"]},{"type":"class","predicate":"Meat","arguments":["?ingredient"]}],"head":[{"type":"class","predicate":"MeatContainingDish","arguments":["?dish"]}]},
+    {"rule_id":"R3","name":"Dairy-containing dish","enabled":true,"description":"Infers dishes containing dairy products.","body":[{"type":"class","predicate":"Dish","arguments":["?dish"]},{"type":"object_property","predicate":"hasIngredient","arguments":["?dish","?ingredient"]},{"type":"class","predicate":"DairyProduct","arguments":["?ingredient"]}],"head":[{"type":"class","predicate":"DairyContainingDish","arguments":["?dish"]}]}
+  ]
+}

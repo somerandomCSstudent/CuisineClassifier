@@ -1,132 +1,201 @@
 from __future__ import annotations
-
 from pathlib import Path
-
-from rdflib import Graph, Namespace, OWL, RDF, RDFS, URIRef
-
-from cuisine_assistant.reasoning.inference_report import (
-    CsvInferenceReportRepository,
-)
+from rdflib import Graph, Namespace, RDF, RDFS, URIRef
+from cuisine_assistant.reasoning.inference_report import CsvInferenceReportRepository
 from cuisine_assistant.reasoning.models import (
     InferredFact,
     ReasoningResult,
+    SemanticAtom,
+    SemanticAtomType,
     SemanticRule,
 )
 from cuisine_assistant.reasoning.ports import KnowledgeGraphReasoner
 
 
 class RdfLibSemanticRuleReasoner(KnowledgeGraphReasoner):
-    """Materializes a controlled positive SWRL-style rule subset with RDFLib."""
+    """Evaluates general positive DL-safe class and object-property rules to a fixed point."""
 
     STRATEGY = "rdf_rule_based"
 
-    def __init__(
-        self,
-        rules: tuple[SemanticRule, ...],
-        report_repository: CsvInferenceReportRepository | None = None,
-    ) -> None:
+    def __init__(self, rules: tuple[SemanticRule, ...], report_repository=None) -> None:
         if not rules:
             raise ValueError("rules must not be empty")
-        rule_ids = tuple(rule.rule_id for rule in rules)
-        if len(rule_ids) != len(set(rule_ids)):
-            raise ValueError("rule IDs must be unique")
-        self._rules = rules
-        self._report_repository = (
-            report_repository or CsvInferenceReportRepository()
-        )
+        self._rules = tuple(r for r in rules if r.enabled)
+        self._report = report_repository or CsvInferenceReportRepository()
 
     def materialize(
-        self,
-        ontology_path: str | Path,
-        inference_report_path: str | Path,
-        ontology_base_iri: str,
+        self, ontology_path, inference_report_path, ontology_base_iri
     ) -> ReasoningResult:
-        """Adds inferred dish types and records the supporting fact chain."""
-        if not ontology_base_iri.endswith(("#", "/")):
-            raise ValueError("ontology_base_iri must end with '#' or '/'")
-        graph_path = Path(ontology_path)
         graph = Graph()
-        graph.parse(graph_path, format="xml")
-        asserted_triple_count = len(graph)
+        graph.parse(Path(ontology_path), format="xml")
+        asserted = len(graph)
         namespace = Namespace(ontology_base_iri)
-        inferred_facts = self._infer(graph, namespace)
-        graph.serialize(graph_path, format="xml")
-        self._report_repository.write(
-            inference_report_path,
-            inferred_facts,
-        )
+        facts = []
+        seen = set()
+        changed = True
+        while changed:
+            changed = False
+            for rule in self._rules:
+                for binding, support in self._match_body(graph, namespace, rule.body):
+                    for atom in rule.head:
+                        triple = self._instantiate(namespace, atom, binding)
+                        if triple in graph:
+                            continue
+                        graph.add(triple)
+                        changed = True
+                        signature = (rule.rule_id, triple)
+                        if signature in seen:
+                            continue
+                        seen.add(signature)
+                        facts.append(
+                            (
+                                rule.rule_id,
+                                self._local(triple[0]),
+                                self._local(triple[1]),
+                                self._local(triple[2]),
+                                support,
+                            )
+                        )
+        ordered = []
+        for index, fact in enumerate(
+            sorted(facts, key=lambda x: (x[0], x[1], x[2], x[3])), 1
+        ):
+            ordered.append(
+                InferredFact(f"I{index}", fact[0], fact[1], fact[2], fact[3], fact[4])
+            )
+        graph.serialize(Path(ontology_path), format="xml")
+        self._report.write(inference_report_path, tuple(ordered))
         return ReasoningResult(
-            strategy=self.STRATEGY,
-            asserted_triple_count=asserted_triple_count,
-            inferred_triple_count=len(inferred_facts),
-            materialized_triple_count=len(graph),
-            inferred_facts=inferred_facts,
+            self.STRATEGY, asserted, len(ordered), len(graph), tuple(ordered)
         )
 
-    def _infer(
+    def _match_body(self, graph, ns, atoms):
+        states = [({}, ())]
+        for atom in atoms:
+            next_states = []
+            for binding, support in states:
+                for triple, new_binding in self._matches(graph, ns, atom, binding):
+                    text = f"{self._local(triple[0])} {self._local(triple[1])} {self._local(triple[2])}"
+                    next_states.append((new_binding, support + (text,)))
+            states = next_states
+            if not states:
+                break
+        return states
+
+    def _matches(
         self,
         graph: Graph,
         namespace: Namespace,
-    ) -> tuple[InferredFact, ...]:
-        has_ingredient = namespace.hasIngredient
-        dish_class = namespace.Dish
-        results: list[InferredFact] = []
-        candidates: list[tuple[str, str, str, str, tuple[str, ...]]] = []
-        for dish, ingredient in graph.subject_objects(has_ingredient):
-            if not isinstance(dish, URIRef) or not isinstance(
-                ingredient,
-                URIRef,
-            ):
-                continue
-            if not self._is_instance_of(graph, dish, dish_class):
-                continue
-            for rule in self._rules:
-                ingredient_type = namespace[rule.ingredient_type_id]
-                if not self._is_instance_of(
-                    graph,
-                    ingredient,
-                    ingredient_type,
-                ):
-                    continue
-                inferred_type = namespace[rule.inferred_dish_type_id]
-                if (dish, RDF.type, inferred_type) in graph:
-                    continue
-                dish_id = self._local_name(dish)
-                ingredient_id = self._local_name(ingredient)
-                support = (
-                    f"{dish_id} hasIngredient {ingredient_id}",
-                    f"{ingredient_id} type {rule.ingredient_type_id}",
-                )
-                candidates.append(
-                    (
-                        rule.rule_id,
-                        dish_id,
-                        rule.inferred_dish_type_id,
-                        str(dish),
-                        support,
+        atom: SemanticAtom,
+        binding: dict[str, URIRef],
+    ):
+        """Yields graph matches that consistently extend one binding"""
+        if atom.atom_type is SemanticAtomType.CLASS:
+            expected_class = namespace[atom.predicate_id]
+            bound_subject = self._resolved(
+                namespace,
+                atom.arguments[0],
+                binding,
+            )
+
+            if bound_subject is not None:
+                candidates = (
+                    (bound_subject,)
+                    if self._is_instance_of(
+                        graph,
+                        bound_subject,
+                        expected_class,
                     )
+                    else ()
                 )
-        for index, candidate in enumerate(
-            sorted(candidates),
-            start=1,
+            else:
+                candidates = self._instances_of(
+                    graph,
+                    expected_class,
+                )
+
+            for candidate in candidates:
+                updated = self._bind(
+                    atom.arguments[0],
+                    candidate,
+                    binding,
+                )
+
+                if updated is not None:
+                    yield (
+                        candidate,
+                        RDF.type,
+                        expected_class,
+                    ), updated
+
+            return
+
+        subject = self._resolved(
+            namespace,
+            atom.arguments[0],
+            binding,
+        )
+        obj = self._resolved(
+            namespace,
+            atom.arguments[1],
+            binding,
+        )
+        predicate = namespace[atom.predicate_id]
+
+        for matched_subject, _, matched_object in graph.triples(
+            (
+                subject,
+                predicate,
+                obj,
+            )
         ):
-            rule_id, dish_id, object_id, dish_iri, support = candidate
-            dish = URIRef(dish_iri)
-            inferred_type = namespace[object_id]
-            graph.add((inferred_type, RDF.type, OWL.Class))
-            graph.add((inferred_type, RDFS.subClassOf, dish_class))
-            graph.add((dish, RDF.type, inferred_type))
-            results.append(
-                InferredFact(
-                    fact_id=f"I{index}",
-                    rule_id=rule_id,
-                    subject_id=dish_id,
-                    predicate="type",
-                    object_id=object_id,
-                    supporting_facts=support,
+            updated = self._bind(
+                atom.arguments[0],
+                matched_subject,
+                binding,
+            )
+
+            if updated is not None:
+                updated = self._bind(
+                    atom.arguments[1],
+                    matched_object,
+                    updated,
+                )
+
+            if updated is not None:
+                yield (
+                    matched_subject,
+                    predicate,
+                    matched_object,
+                ), updated
+
+    @classmethod
+    def _instances_of(
+        cls,
+        graph: Graph,
+        expected_class: URIRef,
+    ) -> tuple[URIRef, ...]:
+        """Returns direct and inherited instances of one RDF class."""
+        instances = {
+            subject
+            for subject, direct_type in graph.subject_objects(RDF.type)
+            if (
+                isinstance(subject, URIRef)
+                and isinstance(direct_type, URIRef)
+                and cls._is_class_or_subclass_of(
+                    graph,
+                    direct_type,
+                    expected_class,
                 )
             )
-        return tuple(results)
+        }
+
+        return tuple(
+            sorted(
+                instances,
+                key=str,
+            )
+        )
 
     @classmethod
     def _is_instance_of(
@@ -135,33 +204,83 @@ class RdfLibSemanticRuleReasoner(KnowledgeGraphReasoner):
         individual: URIRef,
         expected_class: URIRef,
     ) -> bool:
-        direct_types = {
-            value
-            for value in graph.objects(individual, RDF.type)
-            if isinstance(value, URIRef)
-        }
-        if expected_class in direct_types:
-            return True
+        """Checks direct and inherited RDF class membership."""
+        return any(
+            isinstance(direct_type, URIRef)
+            and cls._is_class_or_subclass_of(
+                graph,
+                direct_type,
+                expected_class,
+            )
+            for direct_type in graph.objects(
+                individual,
+                RDF.type,
+            )
+        )
+
+    @staticmethod
+    def _is_class_or_subclass_of(
+        graph: Graph,
+        candidate_class: URIRef,
+        expected_class: URIRef,
+    ) -> bool:
+        """Checks the transitive rdfs:subClassOf hierarchy."""
+        pending = [candidate_class]
         visited: set[URIRef] = set()
-        pending = list(direct_types)
+
         while pending:
             current = pending.pop()
+
+            if current == expected_class:
+                return True
+
             if current in visited:
                 continue
+
             visited.add(current)
-            parents = {
-                value
-                for value in graph.objects(current, RDFS.subClassOf)
-                if isinstance(value, URIRef)
-            }
-            if expected_class in parents:
-                return True
-            pending.extend(parents - visited)
+
+            pending.extend(
+                parent
+                for parent in graph.objects(
+                    current,
+                    RDFS.subClassOf,
+                )
+                if (isinstance(parent, URIRef) and parent not in visited)
+            )
+
         return False
 
     @staticmethod
-    def _local_name(value: URIRef) -> str:
+    def _resolved(ns, arg, binding):
+        return binding.get(arg) if arg.startswith("?") else ns[arg]
+
+    @staticmethod
+    def _bind(arg, value, binding):
+        if not arg.startswith("?"):
+            return binding
+        current = binding.get(arg)
+        if current is not None and current != value:
+            return None
+        result = dict(binding)
+        result[arg] = value
+        return result
+
+    @classmethod
+    def _instantiate(cls, ns, atom, binding):
+        values = tuple(cls._resolved(ns, a, binding) for a in atom.arguments)
+        if any(v is None for v in values):
+            raise ValueError("Unbound head variable")
+        return (
+            (values[0], RDF.type, ns[atom.predicate_id])
+            if atom.atom_type is SemanticAtomType.CLASS
+            else (values[0], ns[atom.predicate_id], values[1])
+        )
+
+    @staticmethod
+    def _local(value):
         text = str(value)
-        if "#" in text:
-            return text.rsplit("#", 1)[1]
-        return text.rstrip("/").rsplit("/", 1)[-1]
+        return (
+            text.rsplit("#", 1)[-1]
+            if "#" in text
+            else text.rstrip("/").rsplit("/", 1)[-1]
+        )

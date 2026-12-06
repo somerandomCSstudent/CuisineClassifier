@@ -1,0 +1,10 @@
+term_id,term,target_kind,target_id,language,priority,enabled
+Q001,meat,ingredient_category,Meat,en,100,true
+Q002,seafood,ingredient_category,Seafood,en,100,true
+Q003,fish,ingredient_category,Seafood,en,95,true
+Q004,grain,ingredient_category,Grain,en,100,true
+Q005,dairy,ingredient_category,DairyProduct,en,100,true
+Q006,legume,ingredient_category,Legume,en,100,true
+Q007,spicy,dish_type,SpiceBasedDish,en,90,true
+Q008,meat-containing,dish_type,MeatContainingDish,en,90,true
+Q009,dairy-containing,dish_type,DairyContainingDish,en,90,true

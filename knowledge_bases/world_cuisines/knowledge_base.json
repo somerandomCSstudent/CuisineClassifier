@@ -5,7 +5,7 @@
   "source": "worldcuisines/food-kb",
   "language": "en",
   "ontology_base_iri": "http://example.org/world-cuisines#",
-  "created_at": "2026-12-04T22:01:29.075885+00:00",
+  "created_at": "2026-12-06T14:48:22.899276+00:00",
   "import": {
     "source_id": "worldcuisines/food-kb",
     "dataset_name": "default",
@@ -22,6 +22,13 @@
     "ingredient_count": 889,
     "cuisine_count": 207,
     "triple_count": 6926
+  },
+  "reasoning": {
+    "strategy": "rdf_rule_based",
+    "materialized": true,
+    "asserted_triple_count": 6926,
+    "inferred_triple_count": 0,
+    "report": "inference_report.csv"
   },
   "files": {
     "ontology": "cuisine.rdf",

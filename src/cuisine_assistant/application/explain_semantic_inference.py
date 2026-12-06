@@ -27,5 +27,5 @@ class ExplainSemanticInferenceUseCase:
             raise ValueError("dish_query must not be empty")
         return ExplainSemanticInferenceResult(
             query=normalized_query,
-            explanation=self._explainer.explain(normalized_query),
+            explanation=self._explainer.explain_dish(normalized_query),
         )

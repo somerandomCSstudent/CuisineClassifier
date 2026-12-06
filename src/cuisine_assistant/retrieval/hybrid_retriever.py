@@ -94,9 +94,7 @@ class HybridRecipeRetriever(RecipeRetriever):
             )
             for recipe_id, score in accumulated_scores.items()
         ]
-        candidates.sort(
-            key=lambda item: (-item.score, item.document.recipe_id)
-        )
+        candidates.sort(key=lambda item: (-item.score, item.document.recipe_id))
         hits = tuple(
             RecipeSearchHit(
                 document=candidate.document,
@@ -143,9 +141,7 @@ class HybridRecipeRetriever(RecipeRetriever):
             return current
         return RecipeSearchEvidence(
             matched_terms=tuple(
-                dict.fromkeys(
-                    (*previous.matched_terms, *current.matched_terms)
-                )
+                dict.fromkeys((*previous.matched_terms, *current.matched_terms))
             ),
             matched_ingredient_ids=tuple(
                 dict.fromkeys(

@@ -42,7 +42,7 @@ class RdfLibRagFactProvider(RagKnowledgeGraphFactProvider):
                 fact.object_id,
             ): fact
             for fact in (
-                CsvInferenceReportRepository().load(
+                CsvInferenceReportRepository().read(
                     inference_report_path
                 )
                 if inference_report_path is not None

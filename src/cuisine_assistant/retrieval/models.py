@@ -1,20 +1,10 @@
 from __future__ import annotations
-
 from dataclasses import dataclass, field
 
 
-def _require_text(field_name: str, value: str) -> None:
-    """Validates that a required text field is not empty."""
+def _text(name, value):
     if not value or not value.strip():
-        raise ValueError(f"{field_name} must not be empty")
-
-
-def _require_score(field_name: str, value: float) -> None:
-    """Validates that a normalized score remains between zero and one."""
-    if not 0.0 <= value <= 1.0:
-        raise ValueError(
-            f"{field_name} must be between 0.0 and 1.0"
-        )
+        raise ValueError(f"{name} must not be empty")
 
 
 @dataclass(frozen=True)
@@ -32,47 +22,39 @@ class RecipeDocument:
     source_url: str | None = None
     license_name: str | None = None
 
-    def __post_init__(self) -> None:
-        _require_text("recipe_id", self.recipe_id)
-        _require_text("dish_id", self.dish_id)
-        _require_text("title", self.title)
-        _require_text("raw_text", self.raw_text)
-        _require_text("source", self.source)
+    def __post_init__(self):
+        for n in ("recipe_id", "dish_id", "title", "raw_text", "source"):
+            _text(n, getattr(self, n))
 
     @property
-    def searchable_text(self) -> str:
-        """Returns document fields used by lexical and embedding retrieval."""
+    def searchable_text(self):
         return " ".join(
-            part.strip()
-            for part in (
+            x.strip()
+            for x in (
                 self.title,
                 self.raw_text,
                 self.ingredient_text,
                 self.instruction_text,
                 self.cuisine_id or "",
             )
-            if part and part.strip()
+            if x and x.strip()
         )
 
 
 @dataclass(frozen=True)
 class RecipeSearchQuery:
-    """Contains one textual retrieval request and semantic filters."""
+    """Contains textual retrieval and mandatory graph-derived filters."""
 
     text: str
     maximum_results: int = 5
     cuisine_id: str | None = None
-    required_ingredient_ids: tuple[str, ...] = field(
-        default_factory=tuple
-    )
+    required_ingredient_ids: tuple[str, ...] = field(default_factory=tuple)
+    allowed_dish_ids: frozenset[str] | None = None
 
-    def __post_init__(self) -> None:
-        _require_text("text", self.text)
-
+    def __post_init__(self):
+        _text("text", self.text)
         if self.maximum_results < 1:
-            raise ValueError(
-                "maximum_results must be at least 1"
-            )
+            raise ValueError("maximum_results must be at least 1")
 
 
 @dataclass(frozen=True)
@@ -85,32 +67,17 @@ class RecipeSearchEvidence:
     content_match_score: float
     cuisine_match_score: float
 
-    def __post_init__(self) -> None:
-        _require_score(
-            "title_match_score",
-            self.title_match_score,
-        )
-        _require_score(
-            "content_match_score",
-            self.content_match_score,
-        )
-        _require_score(
-            "cuisine_match_score",
-            self.cuisine_match_score,
-        )
-
 
 @dataclass(frozen=True)
 class RecipeSearchHit:
-    """Represents one ranked and explainable recipe retrieval result."""
-
     document: RecipeDocument
     score: float
     rank: int
     evidence: RecipeSearchEvidence
 
-    def __post_init__(self) -> None:
-        _require_score("score", self.score)
+    def __post_init__(self):
+        if not 0.0 <= self.score <= 1.0:
+            raise ValueError("score must be between 0.0 and 1.0")
 
         if self.rank < 1:
             raise ValueError("rank must be at least 1")
@@ -118,42 +85,47 @@ class RecipeSearchHit:
 
 @dataclass(frozen=True)
 class RecipeSearchResult:
-    """Contains ranked recipe documents returned for one search query."""
-
     query: RecipeSearchQuery
-    hits: tuple[RecipeSearchHit, ...] = field(
-        default_factory=tuple
-    )
+    hits: tuple[RecipeSearchHit, ...] = field(default_factory=tuple)
 
-    def __post_init__(self) -> None:
-        ranks = tuple(hit.rank for hit in self.hits)
-        expected_ranks = tuple(
-            range(1, len(self.hits) + 1)
-        )
+    def __post_init__(self):
+        if not self.hits:
+            return
 
-        if ranks != expected_ranks:
-            raise ValueError(
-                "hit ranks must be consecutive and start at 1"
-            )
+        expected_rank = 1
 
-        scores = tuple(
-            hit.score for hit in self.hits
-        )
-        expected_scores = tuple(
-            sorted(scores, reverse=True)
-        )
+        for hit in self.hits:
+            if hit.rank != expected_rank:
+                raise ValueError("ranks must be consecutive")
 
-        if scores != expected_scores:
-            raise ValueError(
-                "hits must be ordered by descending score"
-            )
+            expected_rank += 1
 
-        if len(self.hits) > self.query.maximum_results:
-            raise ValueError(
-                "hits exceed query maximum_results"
-            )
+        previous_score = self.hits[0].score
+
+        for hit in self.hits[1:]:
+            if hit.score > previous_score:
+                raise ValueError("scores must be sorted descending")
+
+            previous_score = hit.score
 
     @property
-    def best_hit(self) -> RecipeSearchHit | None:
-        """Returns the highest-ranked recipe when available."""
+    def best_hit(self):
         return self.hits[0] if self.hits else None
+
+
+@dataclass(frozen=True)
+class RecipeSearchEvidence:
+    matched_terms: tuple[str, ...]
+    matched_ingredient_ids: tuple[str, ...]
+    title_match_score: float
+    content_match_score: float
+    cuisine_match_score: float
+
+    def __post_init__(self):
+        for score in (
+            self.title_match_score,
+            self.content_match_score,
+            self.cuisine_match_score,
+        ):
+            if not 0.0 <= score <= 1.0:
+                raise ValueError("scores must be between 0.0 and 1.0")

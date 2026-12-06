@@ -1,4 +1,6 @@
-from cuisine_assistant.reasoning.default_rules import default_cuisine_rules
+from cuisine_assistant.reasoning.default_rules import (
+    default_cuisine_rules,
+)
 from cuisine_assistant.reasoning.explainer import (
     RdfLibSemanticInferenceExplainer,
 )
@@ -8,6 +10,8 @@ from cuisine_assistant.reasoning.inference_report import (
 from cuisine_assistant.reasoning.models import (
     InferredFact,
     ReasoningResult,
+    SemanticAtom,
+    SemanticAtomType,
     SemanticInferenceExplanation,
     SemanticRule,
 )
@@ -21,15 +25,21 @@ from cuisine_assistant.reasoning.ports import (
 from cuisine_assistant.reasoning.rdflib_reasoner import (
     RdfLibSemanticRuleReasoner,
 )
+from cuisine_assistant.reasoning.rule_repository import (
+    JsonSemanticRuleRepository,
+)
 
 __all__ = [
     "CsvInferenceReportRepository",
     "InferredFact",
+    "JsonSemanticRuleRepository",
     "KnowledgeGraphReasoner",
     "NoOpKnowledgeGraphReasoner",
     "RdfLibSemanticInferenceExplainer",
     "RdfLibSemanticRuleReasoner",
     "ReasoningResult",
+    "SemanticAtom",
+    "SemanticAtomType",
     "SemanticInferenceExplainer",
     "SemanticInferenceExplanation",
     "SemanticRule",

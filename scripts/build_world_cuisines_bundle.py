@@ -44,9 +44,7 @@ class WorldCuisinesBuildCommand:
         timeout_seconds: float,
     ) -> Path:
         """Imports bounded text rows and atomically installs the generated bundle."""
-        curated_container = self._build_curated_container(
-            curated_knowledge_base_id
-        )
+        curated_container = self._build_curated_container(curated_knowledge_base_id)
         record_source = HuggingFaceTextualRecordSource(
             HuggingFaceDatasetServerClient(
                 timeout_seconds=timeout_seconds,
@@ -54,16 +52,10 @@ class WorldCuisinesBuildCommand:
             )
         )
         source_mapper = WorldCuisinesRecordMapper(
-            ingredient_extractor=(
-                curated_container.link_ingredients._extractor
-            ),
-            imported_ingredient_extractor=(
-                RuleBasedDescriptionIngredientExtractor()
-            ),
+            ingredient_extractor=(curated_container.link_ingredients._extractor),
+            imported_ingredient_extractor=(RuleBasedDescriptionIngredientExtractor()),
         )
-        mapper = CuisineAliasEnrichingRecordMapper(
-            source_mapper
-        )
+        mapper = CuisineAliasEnrichingRecordMapper(source_mapper)
         importer = DefaultTextualKnowledgeImporter(
             record_source=record_source,
             record_mapper=mapper,
@@ -87,15 +79,9 @@ class WorldCuisinesBuildCommand:
         batch = importer.import_records(source, options)
 
         if not batch.records:
-            raise RuntimeError(
-                "The World Cuisines import returned no usable records"
-            )
+            raise RuntimeError("The World Cuisines import returned no usable records")
 
-        destination = (
-            self._project_root
-            / "knowledge_bases"
-            / "world_cuisines"
-        )
+        destination = self._project_root / "knowledge_bases" / "world_cuisines"
         built_path = WorldCuisinesBundleBuilder(
             ImportedKnowledgeBaseBundleBuilder()
         ).build(
@@ -136,19 +122,12 @@ class WorldCuisinesBuildCommand:
         """Rejects an incomplete generated knowledge-base bundle."""
         loader = JsonKnowledgeBaseManifestLoader()
         validator = FileKnowledgeBaseValidator()
-        bundle = loader.load(
-            bundle_root / "knowledge_base.json"
-        )
+        bundle = loader.load(bundle_root / "knowledge_base.json")
         result = validator.validate(bundle)
 
         if not result.is_valid:
-            missing = ", ".join(
-                str(path)
-                for path in result.missing_files
-            )
-            raise RuntimeError(
-                f"Generated bundle is incomplete: {missing}"
-            )
+            missing = ", ".join(str(path) for path in result.missing_files)
+            raise RuntimeError(f"Generated bundle is incomplete: {missing}")
 
     @staticmethod
     def _print_summary(
@@ -156,18 +135,10 @@ class WorldCuisinesBuildCommand:
         built_path: Path,
     ) -> None:
         """Prints deterministic image-free import statistics."""
-        print(
-            f"World Cuisines bundle created: {built_path}"
-        )
+        print(f"World Cuisines bundle created: {built_path}")
         print(f"Imported records: {len(batch.records)}")
-        print(
-            "Skipped records: "
-            f"{batch.skipped_record_count}"
-        )
-        print(
-            "Duplicate records: "
-            f"{batch.duplicate_record_count}"
-        )
+        print("Skipped records: " f"{batch.skipped_record_count}")
+        print("Duplicate records: " f"{batch.duplicate_record_count}")
         print("Images downloaded: 0")
         print("Images processed: 0")
 
@@ -212,19 +183,13 @@ def main() -> None:
     arguments = parse_arguments()
 
     if arguments.maximum_records < 1:
-        raise ValueError(
-            "maximum_records must be at least 1"
-        )
+        raise ValueError("maximum_records must be at least 1")
 
-    command = WorldCuisinesBuildCommand(
-        arguments.project_root.resolve()
-    )
+    command = WorldCuisinesBuildCommand(arguments.project_root.resolve())
     command.run(
         maximum_records=arguments.maximum_records,
         ontology_base_iri=arguments.ontology_base_iri,
-        curated_knowledge_base_id=(
-            arguments.curated_knowledge_base_id
-        ),
+        curated_knowledge_base_id=(arguments.curated_knowledge_base_id),
         version=arguments.version,
         timeout_seconds=arguments.timeout_seconds,
     )

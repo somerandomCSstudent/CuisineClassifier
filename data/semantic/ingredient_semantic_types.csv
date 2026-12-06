@@ -1,0 +1,19 @@
+rule_id,pattern,match_mode,category_id,confidence,priority,enabled
+T001,beef,token,Meat,0.99,100,true
+T002,pork,token,Meat,0.99,100,true
+T003,chicken,token,Meat,0.99,100,true
+T004,lamb,token,Meat,0.99,100,true
+T005,fish,token,Seafood,0.98,100,true
+T006,shrimp,token,Seafood,0.98,100,true
+T007,rice,token,Grain,0.98,95,true
+T008,wheat,token,Grain,0.98,95,true
+T009,flour,suffix,Grain,0.90,90,true
+T010,bean,token,Legume,0.95,90,true
+T011,beans,token,Legume,0.95,90,true
+T012,pea,suffix,Legume,0.93,90,true
+T013,milk,suffix,DairyProduct,0.92,85,true
+T014,cheese,suffix,DairyProduct,0.95,90,true
+T015,coconut milk,exact,DairyAlternative,0.99,110,true
+T016,oil,suffix,Oil,0.95,90,true
+T017,water,abstain,,1.0,1000,true
+T018,sauce,abstain,,1.0,1000,true

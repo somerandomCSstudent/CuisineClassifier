@@ -87,17 +87,34 @@ def test_result_rejects_non_consecutive_ranks() -> None:
 
 def test_result_rejects_unsorted_scores() -> None:
     """Verifies retrieval results are sorted before reaching the application."""
-    query = RecipeSearchQuery("chicken", maximum_results=2)
 
-    with pytest.raises(ValueError, match="descending"):
+    query = RecipeSearchQuery(
+        "chicken",
+        maximum_results=2,
+    )
+
+    first_hit = RecipeSearchHit(
+        create_document("r1"),
+        0.4,
+        1,
+        create_evidence(),
+    )
+
+    second_hit = RecipeSearchHit(
+        create_document("r2"),
+        0.8,
+        2,
+        create_evidence(),
+    )
+
+    with pytest.raises(
+        ValueError,
+        match="descending",
+    ):
         RecipeSearchResult(
             query=query,
-            hits=(
-                RecipeSearchHit(create_document("r1"), 0.4, 1, create_evidence()),
-                RecipeSearchHit(create_document("r2"), 0.8, 2, create_evidence()),
-            ),
+            hits=(first_hit, second_hit),
         )
-
 
 def test_rejects_invalid_query_limit_and_scores() -> None:
     """Verifies invalid retrieval configuration fails at the domain boundary."""
